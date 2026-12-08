@@ -16,14 +16,16 @@ interface Props {
 
 const { lang } = Astro.props;
 const STATUSES = ['active', 'in-progress', 'archived'] as const;
-const items = (await getCollection('personal')).sort((a, b) => a.data.order - b.data.order);
+const items = (await getCollection('personal'))
+  .map(({ data }) => ({ ...data, status: data.site ? ('active' as const) : data.status }))
+  .sort((a, b) => a.order - b.order);
 const github = (await getEntry('profile', 'profile'))!.data.contact.github;
 const filters = [
   { key: 'all', label: t(lang, 'all'), n: items.length },
   ...STATUSES.map((s) => ({
     key: s,
     label: t(lang, `status_${s}`),
-    n: items.filter((p) => p.data.status === s).length,
+    n: items.filter((p) => p.status === s).length,
   })),
 ].filter((f) => f.n > 0);
 const num = (i: number) => String(i + 1).padStart(2, '0');
@@ -53,7 +55,7 @@ const num = (i: number) => String(i + 1).padStart(2, '0');
   <p class="sr-only" role="status"></p>
 
   <ol class="pidx" id="pp-list">
-    {items.map(({ data: p }, i) => (
+    {items.map((p, i) => (
       <li data-st={p.status}>
         <span class="n num" aria-hidden="true">
           {num(i)}
@@ -81,7 +83,7 @@ const num = (i: number) => String(i + 1).padStart(2, '0');
               {t(lang, 'website')}
             </ChipLink>
           )}
-          {p.repo && (
+          {!p.site && p.repo && (
             <ChipLink href={p.repo} icon="gh" name={p.name[lang]}>
               {t(lang, 'repository')}
             </ChipLink>

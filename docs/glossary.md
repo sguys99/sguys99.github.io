@@ -575,9 +575,9 @@ UI 문구의 원본은 `src/i18n/ui.ts`다. 이 표는 표기 기준이며, 문�
 | AI Wiki | AI Wiki |
 | AI Daybook | AI Daybook |
 | pyRoad | pyRoad |
-| Seoul founder | 서울 창업가 |
+| Seoul Founder | 서울 창업가 |
 | LunchMate | 런치메이트 |
-| Commute racer | 출근길 |
+| Commute Racer | 출근길 |
 | Euro digest | 유로 다이제스트 |
 | Oathkeeper | Oathkeeper |
 | LinkDigest | 링크 다이제스트 |
