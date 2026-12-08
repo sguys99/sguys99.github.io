@@ -99,6 +99,8 @@
   --main: 960px;
   --header-h: 56px;
   --header-blur: saturate(1.2) blur(8px);
+  /* Home profile aligns with the About label below the header, main inset and card edge. */
+  --sb-home-top: calc(var(--header-h) + 1px + var(--sp-6) + 1px + var(--sp-6));
   --sb-photo-w: 132px;
   --sb-photo-w-sm: 64px;
   --sb-key: 64px;

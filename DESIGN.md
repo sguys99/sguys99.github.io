@@ -304,7 +304,7 @@ sguys99.github.io의 디자인 명세. 구현은 이 문서를 따르고, 여기
 | `--sp-4` | 16px | 기본 행 패딩, 열 간격, 모바일 좌우 여백 |
 | `--sp-5` | 24px | 카드 사이, 섹션 머리 아래, 기간 열 간격 |
 | `--sp-6` | 32px | 카드 안쪽 패딩, 데스크톱 탭 간격(332-a2) |
-| `--sp-7` | 48px | 본문 좌우 패딩, 사이드바 상단 |
+| `--sp-7` | 48px | 본문 좌우 패딩, 프로필 사이드바 하단 |
 | `--sp-8` | 64px | 본문 열 하단 여백 (푸터 아래, 모든 폭) |
 
 3px·5px(기준선 맞춤 `padding-top`, `.st` gap)은 정렬 보정값이라 토큰으로 만들지 않는다.
@@ -522,7 +522,7 @@ sguys99.github.io의 디자인 명세. 구현은 이 문서를 따르고, 여기
 |---|---|
 | `.shell` | `display: grid; grid-template-columns: var(--sidebar) minmax(0, 1fr); grid-template-rows: calc(var(--header-h) + 1px) 1fr; min-height: 100vh; max-width: calc(var(--sidebar) + var(--main)); margin: 0 auto` |
 | 중앙 정렬 | 넓은 화면에서 사이드바와 본문이 한 덩어리로 가운데 온다. 양옆 빈 곳은 `body`의 `--bg`. 최대 폭 = 320 + 960 = 1280px |
-| `aside.sidebar` | `position: sticky; top: 0; height: 100vh; overflow-y: auto; border-right: 1px solid var(--line); padding: var(--sp-7) var(--sp-6); display: flex; flex-direction: column; gap: var(--sp-5)`. 바탕은 `--bg` (카드가 아님). 내부 → 5장 |
+| `aside.sidebar` | `position: sticky; top: 0; height: 100vh; overflow-y: auto; border-right: 1px solid var(--line); padding: var(--sp-7) var(--sp-6); display: flex; flex-direction: column; gap: var(--sp-5)`. 홈 상단 패딩은 `--sb-home-top` (11.19). 바탕은 `--bg` (카드가 아님). 내부 → 5장 |
 | 자리 지정 | `.sidebar`: `grid-column: 1; grid-row: 1 / -1`. `.topbar`: `grid-column: 2; grid-row: 1 / -1; align-self: start` (모든 행에 걸쳐야 sticky가 페이지 끝까지 유지된다. 첫 행이 바 높이 + 아래 선 1px을 비워 둔다). `main`: `grid-column: 2; grid-row: 2`. 오른쪽 열 요소는 `min-width: 0` (긴 내용이 그리드 열을 넓히지 않게) |
 | `.topbar` | 오른쪽 열에 있다. 사이드바 위로 걸치지 않는다. `position: sticky; top: 0; z-index: var(--z-header); background: var(--header-bg); backdrop-filter: var(--header-blur); border-bottom: 1px solid var(--line)` |
 | `.topbar .bar` | `max-width: var(--main); height: var(--header-h); padding: 0 var(--sp-7)`. 좌우 패딩은 항상 `main`의 좌우 패딩과 같게 둔다(탭 왼쪽 끝 = 카드 왼쪽 끝). 탭·토글 내부 → 5장 |
@@ -682,7 +682,7 @@ sguys99.github.io의 디자인 명세. 구현은 이 문서를 따르고, 여기
 |---|---|---|
 | `--sidebar` | 320 / ≤1100: 280 | 340 / ≤1100: 280 (탭 6개 + 토글이 들어가게, 11.8) |
 | 사이드바 내용 | 프로필 기록 | 프로젝트 기록표: `.who`(작은 사진 + 이름) → 경로(`← Selected Work` / `← 대표 프로젝트` + `01 / 05`) + 제목 h1 → `.rec`(키-값) → `.toc`(번호 목차) → `.side-foot`(이전·다음, `margin-top: auto`로 바닥에 붙음). 내부 → 5장 |
-| 사이드바 패딩 | `--sp-7` `--sp-6` | `--sp-6` `--sp-6` `--sp-5` |
+| 사이드바 패딩 (상/좌우/하) | `--sb-home-top` `--sp-6` `--sp-7` | `--sp-6` `--sp-6` `--sp-5` |
 | 상단 메뉴 | 홈 섹션 탭 | 같은 탭 6개, Work 표시, 링크는 홈 섹션으로. 언어·테마 토글은 상단 메뉴에만 (사이드바에 없음) |
 | `main` 내용 | 섹션별 카드 여러 개 | `article.card.doc` **하나**. 안에 요약(`.lede`) + 번호 붙은 절(`.d-sec`)들 |
 | 카드 패딩 | `--sp-6` | `.doc` `--sp-7` / ≤1100: `--sp-6` / ≤860: `--sp-5` `--sp-4` |
@@ -749,7 +749,7 @@ sguys99.github.io의 디자인 명세. 구현은 이 문서를 따르고, 여기
 
 | 요소 | 속성 → 토큰 |
 |---|---|
-| `aside.sidebar` | `position: sticky; top: 0; height: 100vh; overflow-y: auto`, 폭 `--sidebar`, 패딩 `--sp-7` `--sp-6`, 세로 간격 `--sp-5`, 오른쪽 선 1px `--line`, 바탕 `--bg` |
+| `aside.sidebar` | `position: sticky; top: 0; height: 100vh; overflow-y: auto`, 폭 `--sidebar`, 홈 패딩 `--sb-home-top` `--sp-6` `--sp-7`, 세로 간격 `--sp-5`, 오른쪽 선 1px `--line`, 바탕 `--bg` |
 | `.photo` | 폭 `--sb-photo-w`, `aspect-ratio: 4/5; object-fit: cover`, 모서리 `--radius-sm`, 테두리 1px `--photo-ring`, 바탕 `--chip`, `filter: var(--photo-filter)` |
 | `.name` | `--font-display`, `--fs-xl`, `--fw-name`, `--ls-name`, 행간 1.25(컴포넌트 값) |
 | `.headline` | `--accent`, `--fw-medium`, `--fs-md`, 위 여백 `--sp-1` |
@@ -3396,3 +3396,11 @@ Gate 기록 아래 있던 "이후로 넘긴 것 / 구현 시 처리할 것"은 1
 | 영문 형식 세부: About 궤적 단계 이름(`h3`)과 역량 표 머리(`dt`)는 Title Case 유지 (`Control & Automation`, `Serving & Infrastructure`), 따옴표는 곧은 따옴표 `"`로 통일 | 두 자리는 용어집 9.4의 제목형 라벨이라 목록 문장의 sentence case 규칙 밖이다. 곡선 따옴표는 genp에만 섞여 있다 (보고서 7장 8번) |
 
 반영한 명세: 1장 어조 표(그림 설명과 결정 근거 행, 시제, 궤적과 역량 표 머리 행, 섹션 제목 예시), 5.2, 5.3, 5.7, 5.13, 5.15, 5.18, 5.19, 5.20, 5.21, 5.22, 5.24.1, 5.24.3, 5.24.4, 5.24.7, 5.24.12, 5.24.17, 6.2~6.6, 7장 줄바꿈과 구두점·기호, 10장. 5.17(삭제된 숫자 표)과 11.1~11.17은 기록이라 그대로 둔다. 구현은 계획서 단계 3, 콘텐츠 문구는 단계 4~5.
+
+### 11.19 홈 프로필 시작 높이 (2026-12-08)
+
+[선택한 시안 2](docs/design-drafts/sidebar-position/option-2.png)
+
+| 결정 | 이유 |
+|---|---|
+| 데스크톱 홈에서 사진 윗선을 About 카드의 섹션 라벨과 맞춘다. 프로필 전체가 74px 내려간다. | 사용자가 2안을 선택했다. 사진 위에 여백을 두고 양쪽 열의 내용을 같은 높이에서 읽기 시작할 수 있다. |

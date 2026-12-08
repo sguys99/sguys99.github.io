@@ -33,7 +33,7 @@ const side = Astro.slots.has('sidebar') && (await Astro.slots.render('sidebar'))
 <a class="skip" href="#main">
   {t(lang, 'skip')}
 </a>
-<div class:list={['shell', { case: current }]}>
+<div class:list={['shell', { case: current, home: !current && !notFound }]}>
   <Topbar lang={lang} current={current} curLabel={curLabel} notFound={notFound} />
   {side ? <Fragment set:html={side} /> : <Sidebar lang={lang} nameTag={notFound ? 'p' : 'h1'} />}
   <main id="main" tabindex="-1">
@@ -108,6 +108,12 @@ const side = Astro.slots.has('sidebar') && (await Astro.slots.render('sidebar'))
   /* Case file sidebar is wider (DESIGN.md 4장 케이스 스터디 골격). */
   .shell.case {
     --sidebar: 340px;
+  }
+
+  @media screen and (width > 860px) {
+    .shell.home > :global(.sidebar) {
+      padding-top: var(--sb-home-top);
+    }
   }
 
   main:focus {
