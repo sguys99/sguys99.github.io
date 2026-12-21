@@ -37,3 +37,33 @@
 사례명과 쪽 번호를 묶어 각각 첫 장으로 연결한다. 예를 들어 ‘SCM 09–10’을 누르면 09장에서 역할을 확인하고 다음 장에서 파인튜닝 근거를 읽는다. 04–14장에는 ‘02 경력 요약’으로 돌아가는 링크를 둔다.
 
 국문과 영문 PPTX 및 PDF에서 여섯 링크가 각각 04, 07, 09, 11, 13, 14장으로 이동하는지, 사례의 어느 장에서든 한 번에 02장으로 돌아오는지 확인한다. 인쇄본은 표지를 01장으로 세고 요약의 쪽 번호와 각 장에 표시한 번호를 대조한다.
+
+## 사이드 프로젝트 12건과 대표 화면
+
+[개인 프로젝트 원본](../src/content/personal/)과 대조해 세 주제에 네 건씩 배정했다. 한 장에 대표 화면 하나를 크게 싣고 나머지 세 건에는 한 줄 소개와 링크를 붙인다. 아래 번호는 21장 기본안 기준이다.
+
+| 주제 | 대표 화면과 선정 이유 | 함께 소개할 세 건 |
+|---|---|---|
+| 16 지식 관리와 발행 | [AI Daybook](../src/content/personal/ai-daybook.md)의 하루치 뉴스와 논문 선별 결과. 날짜와 요약을 함께 보여주면 매일 무엇을 발행하는지 알 수 있다. | [AI Wiki](../src/content/personal/ai-wiki.md)의 자료 검색, [링크 다이제스트](../src/content/personal/link-digest.md)의 주간 뉴스레터, [유로 다이제스트](../src/content/personal/euro-digest.md)의 축구 브리핑 |
+| 17 개발과 학습 | [MCP Connectors](../src/content/personal/mcp-connectors.md)의 로컬 Inspector에서 테스트 도구를 호출한 직후. 입력과 반환값을 한 화면에서 대조할 수 있다. | [Oathkeeper](../src/content/personal/oathkeeper.md)의 AI 프로젝트 수주 검토(개발 중), [pyRoad](../src/content/personal/pyroad.md)의 파이썬 실습, [The Startup CTO's Handbook](../src/content/personal/startup-cto-handbook.md) 링크 |
+| 18 커뮤니티와 생활 앱, 게임 | [자랑터](../src/content/personal/jarangter.md)의 작품 소개와 제작 과정. 제작자가 다른 사람에게 어떤 경험을 공유하는지 보여준다. | [런치메이트](../src/content/personal/lunchmate.md)의 메뉴 투표, [서울 창업가](../src/content/personal/seoul-founder.md)의 창업 시뮬레이션, [출근길](../src/content/personal/commute-racer.md)의 경로 선택 |
+
+**세 화면 모두 선정만 마쳤다.** 2단계에서 캡처와 공개 가능 범위를 확인한다. 대체 화면으로 바꾸면 해당 장을 다시 검토받는다.
+
+- [AI Daybook 제198호](https://sguys99.github.io/global-ai-news/edition/2026-12-21/)에서 날짜와 선별 결과를 함께 담기 어려우면 [AI Wiki의 검색 결과](https://sguys99.github.io/ai-wiki/)를 검토한다.
+- [MCP Connectors 저장소](https://github.com/sguys99/mcp-connectors)를 기준으로 실제 계정이나 사내 데이터가 없는 테스트용 Inspector 화면을 요청한다. 확보가 어려우면 [pyRoad](https://pyroad.vercel.app/)에서 예제 코드와 실행 결과를 함께 보여준다.
+- [자랑터 작품 게시판](https://jarangter.co.kr/b/showcase)에서 게시 허가를 받은 작품만 사용한다. 작성자 정보와 댓글을 제외하기 어려우면 [출근길](https://commute-racer.vercel.app/)의 경로 선택 장면을 검토한다.
+
+## 본문과 부록 비교
+
+두 안 모두 01–03장에 표지, 요약, 경력 흐름을 둔다. 대표 사례는 GenP 3장(04–06), legalQ 2장(07–08), SCM 2장(09–10), 온라인 상담 2장(11–12)으로 총 9장이다. 산업용 머신러닝 2장(13–14)과 기술 리더십 1장(15)까지 순서가 같다.
+
+| 구성 | 21장 기본안 | 본문 16장과 부록 5장 |
+|---|---|---|
+| 연락처 | 21 | 16 |
+| 사이드 프로젝트 세 주제 | 16–18 | 부록 17–19 |
+| 연구와 지식재산 | 19 | 부록 20 |
+| 지식 공유와 이력 | 20 | 부록 21 |
+| 읽는 흐름 | 개인 작업과 연구까지 이어 읽고 연락처에 도달한다. 핵심 경력만 보려면 다섯 장을 건너뛴다. | 리더십 다음에 연락처가 나온다. 본문만 제출하면 개인 작업과 연구 실적이 빠진다. |
+
+분량 제한이 있을 때는 부록을 제외한 16장으로도 끝맺을 수 있다. 이때는 부록으로 향하는 링크를 빼고 02장의 여섯 이동 경로는 유지한다.
