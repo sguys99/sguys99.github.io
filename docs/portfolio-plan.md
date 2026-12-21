@@ -23,7 +23,7 @@
 - [x] [PptxGenJS](https://github.com/gitbrent/PptxGenJS) 4.0.1을 사이트와 분리한 `_workspace/portfolio-tools/`에 설치하고 로딩 확인. 로컬에 Inter, Pretendard, LibreOffice와 PDF 검사 도구 확보
 - [x] [Slides 스킬](https://github.com/JetBrains/skills/tree/main/slides)의 넘침과 글꼴 검사 기능 조사. 연결된 Figma와 Canva, 추가 후보 SlidesGPT의 용도 비교
 - [x] [Slides 검수 환경과 실행법](portfolio-tools.md) 기록. Apache-2.0과 의존성을 확인한 뒤 격리 설치하고 정상 파일과 오류 파일로 장 경계 넘침과 글꼴 누락 탐지 확인
-- [ ] Figma와 Canva에서 사진 중심 포트폴리오와 기술 발표 자료를 비교해 여백, 서체 크기, 도식 배치 참고. 출처와 이용 조건 기록
+- [x] [Figma와 Canva용 공개 사례 4건](portfolio-design-references.md)의 여백, 글자 크기, 사진과 도식 배치를 비교하고 출처와 이용 조건 기록. 국문과 영문 제목 너비를 측정해 시안 기준 제안
 - [ ] 외부 도구에는 공개 자료만 사용. SlidesGPT는 공동 편집이 필요할 때 검토하고 기능이 겹치는 플러그인은 설치 보류
 
 ## 1. 목차 확정
