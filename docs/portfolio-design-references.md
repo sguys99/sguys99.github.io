@@ -37,3 +37,15 @@ SlidesCarnival이 배포한 Canva용 16:9 템플릿의 공개 미리보기(1,200
 | GenP 설계 | 제목 아래 864pt에서 열 사이 24pt를 비우고 관제 화면 480pt, 도식 360pt를 배정한다. C안에서는 서버와 로봇의 경계를 표시하고 명령과 확인 신호의 방향을 구분한다. | 화면에 없는 설계 판단을 도식에서 읽을 수 있는가. 선이 교차하면 단계를 줄이고 이유는 경계 옆에 남긴다. |
 
 [온라인 상담 사례 원문](../src/content/projects/samsung-consultation-assistant.md)의 양쪽 제목으로 폭을 확인했다. 영문 Inter Bold는 약 595pt, 국문 Pretendard Bold는 약 649pt였다(Pillow, 36pt를 4배로 측정 후 환산, 상자 안쪽 여백 제외). 두 제목 모두 480pt 열을 넘고 864pt 상단에 들어간다. 사진 옆으로 제목을 옮길 때는 글꼴을 줄이기 전에 의미 단위로 두 줄을 시험한다. 실제 줄바꿈은 PPTX와 PDF에서 다시 확인한다.
+
+## 2차 시안의 편집 기준
+
+2026-12-22에 사진 없이 본문을 더 담는 방향으로 다시 조사했다. 앞의 사진 배치와 36pt 제목은 1차 검토 기록이다. 외부의 로고나 그림, 템플릿은 사용하지 않았다.
+
+| 참고 자료 | 적용한 방식 |
+|---|---|
+| [IBM 2x Grid](https://www.ibm.com/design/language/2x-grid/)와 [기술 도식](https://www.ibm.com/design/language/infographics/technical-diagrams/design/) | 표의 기간과 회사, 업무를 각각 같은 시작선에 맞춘다. 제어 경로와 비상정지 경로를 분리하고 같은 역할은 국영문에서 같은 자리에 둔다. |
+| [Carbon 차트 구성](https://v10.carbondesignsystem.com/data-visualization/chart-anatomy/) | 오차 두 값에 같은 기준선을 쓰고 규칙 기반 방식과 PoC 값을 막대 곁에 직접 쓴다. |
+| [Pentagram의 MIT Media Lab 시각 체계](https://www.pentagram.com/work/mit-media-lab) | 표지의 조형 원리를 기술 설명에 연결한다. E는 반복하는 곡선, F는 등각 투영, G는 접힌 면, H는 신호 파형을 활용한다. |
+
+숫자, 영문 약어와 도식에도 Pretendard를 쓴다. 상단 제목 20pt, 헤드라인 16pt, 본문 14pt 이하에서 위치와 굵기로 정보의 순서를 구분한다.
