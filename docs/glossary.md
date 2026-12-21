@@ -175,6 +175,7 @@
 | depth sensor / depth camera | 깊이 센서 / 깊이 카메라 | 국문에 `Depth`를 남기지 않는다 (docent 안전 그림의 `Depth 카메라`도 `깊이 카메라`, 진단 보고서 4.1 K6) |
 | experiment environment | 실험 환경 | |
 | raw-material price forecasting | 원자재 가격 예측 | |
+| forecast error (MAPE) | 예측 오차(MAPE) | mean absolute percentage error. 원자재 가격 예측 PoC는 규칙 기반 방식과 비교 |
 | market analysis dashboard | 시황 분석 대시보드 | |
 | market dashboard | 시황 대시보드 | 제목 등 짧게 쓸 때 |
 | cotton linter / viscose | 린터 / 비스코스 | 면 펄프 원료 가격. 영문 문장에서 "linter"만 쓰면 코드 도구로 읽히므로 처음엔 cotton linter |
@@ -275,6 +276,9 @@
 | query rewrite | 질의 재작성 | |
 | fine-tuning / fine-tuned | 파인튜닝 | |
 | evaluation set | 평가셋 | |
+| SQL generation accuracy | SQL 생성 정확도 | SCM 평가셋 기준. 응답 전체의 정확도와 구분 |
+| average response time | 평균 응답 시간 | 상담 서비스는 비교한 두 버전과 초 단위를 함께 표기 |
+| Reconstructed example | 재구성 화면 | 실제 대화나 업무 데이터 대신 가상 사례로 설명할 때 사용. 실측값과 구분 |
 | entity extraction / code mapping | 엔티티 추출 / 코드 매핑 | |
 | pseudo query | Pseudo Query | 국문은 영문 표기 유지 |
 | view (DB) | View | 국문은 영문 표기 유지 (`View 식별`, `View 스키마`) |
