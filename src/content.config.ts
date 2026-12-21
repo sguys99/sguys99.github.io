@@ -873,6 +873,25 @@ const education = defineCollection({
   }),
 });
 
+// Approved slide text only. Photos and review notes stay outside the collection.
+const portfolio = defineCollection({
+  loader: data('portfolio'),
+  schema: z.strictObject({
+    title: localized,
+    body: z.array(localized).min(1),
+    visual: z.array(localized).min(1),
+    caption: localized,
+    links: z
+      .array(
+        z.strictObject({
+          label: localized,
+          href: z.union([z.url(), z.string().regex(/^#p[0-9]{2}$/)]),
+        }),
+      )
+      .optional(),
+  }),
+});
+
 export const collections = {
   profile,
   experience,
@@ -885,4 +904,5 @@ export const collections = {
   teaching,
   awards,
   education,
+  portfolio,
 };

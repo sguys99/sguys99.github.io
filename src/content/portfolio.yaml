@@ -1,0 +1,573 @@
+# Portfolio manuscript, English and Korean. Page keys match the internal links.
+
+p01:
+  title:
+    en: 'Kwang Myung Yu'
+    ko: '유광명'
+  body:
+    - en: 'AI Engineer'
+      ko: 'AI Engineer'
+    - en: 'Lead development of the GenP humanoid robot as Product Owner (PO).'
+      ko: '휴머노이드 로봇 GenP 제품 총괄(PO).'
+  visual:
+    - en: 'Director, R&D Group, GenON'
+      ko: 'GenON R&D그룹 Director'
+  caption:
+    en: 'Building industrial AI, from control rooms to humanoid robots.'
+    ko: '제어실에서 휴머노이드 로봇까지, 산업 현장의 AI 구현.'
+
+p02:
+  title:
+    en: 'Career summary'
+    ko: '경력 요약'
+  body:
+    - en: 'Define GenP’s scope and lead its development.'
+      ko: 'GenP 제품 정의와 개발 총괄.'
+    - en: 'Led a seven-person supply chain management (SCM) team and built the query pipeline.'
+      ko: '7명 규모 공급망 관리(SCM) 프로젝트 총괄과 데이터 조회 파이프라인 직접 개발.'
+    - en: 'Cut raw material price forecast error (MAPE) from a rule-based baseline of 5.9% to 1.3% in a PoC.'
+      ko: '원자재 가격 예측 PoC에서 오차(MAPE)를 규칙 기반 방식의 5.9%에서 1.3%로 축소.'
+  visual:
+    - en: 'Product design'
+      ko: '제품 설계'
+    - en: 'Service development'
+      ko: '서비스 개발'
+    - en: 'Industrial machine learning'
+      ko: '산업용 머신러닝'
+  caption:
+    en: 'Selected work from 20 projects'
+    ko: '업무 프로젝트 20건 중 대표 사례'
+  links:
+    - label:
+        en: 'GenP 04–06'
+        ko: 'GenP 04–06'
+      href: '#p04'
+    - label:
+        en: 'legalQ 07–08'
+        ko: 'legalQ(리걸큐) 07–08'
+      href: '#p07'
+    - label:
+        en: 'SCM 09–10'
+        ko: 'SCM 09–10'
+      href: '#p09'
+    - label:
+        en: 'Customer service 11–12'
+        ko: '온라인 상담 11–12'
+      href: '#p11'
+    - label:
+        en: 'Purchasing and production 13'
+        ko: '구매와 생산 13'
+      href: '#p13'
+    - label:
+        en: 'Diagnostics and inspection 14'
+        ko: '설비 진단과 검사 14'
+      href: '#p14'
+
+p03:
+  title:
+    en: 'From plant controls to Physical AI'
+    ko: '플랜트 제어에서 Physical AI까지'
+  body:
+    - en: 'Designed power plant controls, then built models for equipment diagnostics and price forecasting.'
+      ko: '발전소 제어 시스템 설계에 이어 설비 진단과 가격 예측 모델 개발.'
+  visual:
+    - en: 'Jan 2008 – Jul 2010 / POSCO E&C / Plant automation'
+      ko: '2008.01 – 2010.07 / 포스코이앤씨 / 플랜트 자동화'
+    - en: 'Jul 2010 – Jun 2020 / KEPCO (Korea Electric Power Corporation) / Anomaly detection and forecasting'
+      ko: '2010.07 – 2020.06 / 한국전력 / 이상탐지/예측'
+    - en: 'Mar 2021 – May 2022 / Samsung Electro-Mechanics / Predictive maintenance'
+      ko: '2021.03 – 2022.05 / 삼성전기 / 예지보전'
+    - en: 'Apr 2023 – Apr 2024 / MakinaRocks / Control optimization and RAG'
+      ko: '2023.04 – 2024.04 / 마키나락스 / 제어 최적화/RAG'
+    - en: 'Mar 2024 – Aug 2025 / PwC Consulting / Gen AI services'
+      ko: '2024.03 – 2025.08 / PwC 컨설팅 / 생성형 AI 서비스'
+    - en: 'Jul 2026 – Present / GenON / Humanoid product development'
+      ko: '2026.07 – 현재 / GenON / 휴머노이드 제품 개발'
+  caption:
+    en: 'Six employers by start date'
+    ko: '근무지 6곳, 입사일 순'
+
+p04:
+  title:
+    en: 'GenP’s shared core and site profiles'
+    ko: 'GenP 공통 코어와 현장별 프로파일'
+  body:
+    - en: 'Defined which functions all sites share and which tasks each site can customize.'
+      ko: '모든 현장에서 쓸 공통 기능과 현장마다 바꿀 과업 구분'
+    - en: 'Wrote the product definition, specifications, and commercialization roadmap as PO.'
+      ko: 'PO로서 제품 정의서와 사양서 작성, 상용화 로드맵 수립'
+  visual:
+    - en: 'Jul 2026 – Present / In progress'
+      ko: '2026.07 – 현재 / 진행 중'
+    - en: 'Common core / Voice interaction, autonomous navigation, manipulation, and whole-body control'
+      ko: '공통 코어 / 음성 대화/자율주행/조작/전신 제어'
+    - en: 'Domain profiles / Task packs, content, and sensor options'
+      ko: '도메인 프로파일 / 태스크 팩/콘텐츠/센서 옵션'
+  caption:
+    en: 'The team demonstrated the basic living-support pack and implemented localization and path planning.'
+    ko: '개발팀이 생활 지원 기본 팩을 시연하고 위치추정과 경로계획 구현'
+  links:
+    - label:
+        en: '02 Career summary'
+        ko: '02 경력 요약'
+      href: '#p02'
+
+p05:
+  title:
+    en: 'GenP keeps real-time control onboard'
+    ko: 'GenP 실시간 제어는 로봇에서'
+  body:
+    - en: 'Designed on-site inference to keep video local. Kept real-time control on the robot so it can stop if planning stalls.'
+      ko: '영상 반출을 막기 위해 로컬 서버에서 모델 추론. 계획이 늦어져도 로봇이 정지할 수 있도록 실시간 제어 분리.'
+    - en: 'Lead VLA training with Teleop data and oversee evaluation offline, in simulation, and on the robot.'
+      ko: 'Teleop 조작 데이터로 VLA 학습과 단계별 평가 총괄. 오프라인, 시뮬레이션, 실기 순으로 평가.'
+  visual:
+    - en: 'Voice command → Local server / Model inference → Robot / Real-time control → Control panel / Motion check'
+      ko: '음성 명령 → 로컬 서버 / 모델 추론 → 로봇 / 실시간 제어 → 관제시스템 / 동작 확인'
+    - en: 'Voice / Physical button / Control panel → Emergency stop (E-Stop)'
+      ko: '음성/물리 버튼/관제시스템 → 비상정지(E-Stop)'
+  caption:
+    en: 'Emergency stops bypass the planning layer.'
+    ko: '계획 계층과 독립된 비상정지'
+  links:
+    - label:
+        en: '02 Career summary'
+        ko: '02 경력 요약'
+      href: '#p02'
+
+p06:
+  title:
+    en: 'GenP docent safety during tours'
+    ko: 'GenP 도슨트의 관람객 안전 설계'
+  body:
+    - en: 'Designed two-stage collision avoidance with LiDAR and depth sensors as the site’s Project Manager (PM).'
+      ko: '현장 PM으로서 LiDAR와 깊이 센서로 2단계 충돌 방지 설계'
+    - en: 'Built dashboard controls to run scenarios, switch languages, and trigger an E-Stop.'
+      ko: '관제 대시보드에 시나리오 실행, 언어 전환, 비상정지 기능 구현'
+  visual:
+    - en: 'Docent robot / In progress'
+      ko: '도슨트 로봇 / 진행 중'
+    - en: 'Welcome → Name check → Souvenir handout → Photo time'
+      ko: '환영 인사 → 성함 확인 → 기념품 전달 → 포토타임'
+    - en: 'Three emergency stop paths → Whole-body control'
+      ko: '비상정지 3개 경로 → 전신 제어'
+  caption:
+    en: 'Proposed acceptance checks / Repeated runs, name recognition, and language switching'
+    ko: '검수 기준안 / 반복 수행/성함 인식/언어 전환'
+  links:
+    - label:
+        en: '02 Career summary'
+        ko: '02 경력 요약'
+      href: '#p02'
+
+p07:
+  title:
+    en: 'legalQ pairs answers with source text'
+    ko: 'legalQ 답변과 근거 조문'
+  body:
+    - en: 'Designed legalQ’s search architecture and agent prompts as an ML engineer. Deployed the service.'
+      ko: 'ML 엔지니어로서 검색 구조와 에이전트 프롬프트 설계, 서비스 배포 담당'
+    - en: 'The public beta answers everyday questions by quoting statutes and linking to the sources.'
+      ko: '공개 베타에서 일상어 질문에 조문 원문과 출처 링크로 답변'
+  visual:
+    - en: 'Mar 2026 – Jun 2026 / Public beta released'
+      ko: '2026.03 – 2026.06 / 베타 공개'
+    - en: 'I was just told I’m fired. Can I seek relief for unfair dismissal?'
+      ko: '회사에서 갑자기 해고 통보를 받았는데 부당해고로 구제받을 방법이 있을까요?'
+    - en: 'Labor Standards Act / Article 23'
+      ko: '근로기준법 / 제23조'
+  caption:
+    en: 'Opening of a mobile answer. Page 08 shows the ending, with the middle omitted.'
+    ko: '모바일 답변 앞부분. 중간을 생략하고 08장에 뒷부분 수록.'
+  links:
+    - label:
+        en: '02 Career summary'
+        ko: '02 경력 요약'
+      href: '#p02'
+
+p08:
+  title:
+    en: 'legalQ checks the current statute text'
+    ko: 'legalQ 의미 검색 후 현행 원문 확인'
+  body:
+    - en: 'Expanded search coverage from 12 statutes to about 3,046 in the repository.'
+      ko: '검색 범위를 법령 12개에서 저장소의 약 3,046개로 확대'
+    - en: 'Designed an MCP server to check current text and amendments. The vector index lacked revision history.'
+      ko: '벡터 DB에 개정 이력이 없어 MCP 서버로 현행 조문과 개정 이력을 조회하도록 설계'
+  visual:
+    - en: 'Semantic search → Relevant articles'
+      ko: '의미 검색 → 관련 조문'
+    - en: 'MCP lookup → Current text and revision history → Quotation and source'
+      ko: 'MCP 조회 → 현행 원문/개정 이력 → 원문 인용/출처'
+  caption:
+    en: 'End of the same answer, with the middle omitted. The table lists relief steps and deadlines.'
+    ko: '같은 답변의 뒷부분, 중간 생략. 구제 절차와 기한을 표로 정리.'
+  links:
+    - label:
+        en: '02 Career summary'
+        ko: '02 경력 요약'
+      href: '#p02'
+
+p09:
+  title:
+    en: 'Planners query SCM data directly'
+    ko: '계획 담당자가 직접 조회하는 SCM 데이터'
+  body:
+    - en: 'Led a seven-person team at PwC Consulting for Samsung Electronics (Feb 2025 – Aug 2025).'
+      ko: 'PwC 컨설팅에서 7명 규모의 삼성전자 SCM 프로젝트 총괄(2025.02 – 2025.08)'
+    - en: 'Built a pipeline so planners could ask questions in plain language and get charts without writing SQL.'
+      ko: '계획 담당자가 SQL 없이 일상어로 질문하고 차트를 확인할 수 있도록 조회 파이프라인 개발'
+  visual:
+    - en: 'Reconstructed example'
+      ko: '재구성 화면'
+    - en: 'How many units of Product A are planned for each of the next three weeks?'
+      ko: '앞으로 3주간 제품 A의 주별 계획 수량은 얼마인가요?'
+    - en: 'Week 1 / 120 units'
+      ko: '1주 차 / 120개'
+    - en: 'Week 2 / 180 units'
+      ko: '2주 차 / 180개'
+    - en: 'Week 3 / 150 units'
+      ko: '3주 차 / 150개'
+  caption:
+    en: 'Weekly plan for Product A using fictional data.'
+    ko: '가상 데이터로 구성한 제품 A의 주별 계획 수량'
+  links:
+    - label:
+        en: '02 Career summary'
+        ko: '02 경력 요약'
+      href: '#p02'
+
+p10:
+  title:
+    en: 'Code mapping errors prompted fine-tuning'
+    ko: '코드 매핑 오류를 줄이기 위한 파인튜닝'
+  body:
+    - en: 'A general-purpose model confused entity codes when guided by prompts alone.'
+      ko: '프롬프트만 사용한 범용 모델에서 엔티티 코드 혼동 확인'
+    - en: 'Prepared the dataset and wrote scripts to fine-tune Qwen 8B for entity extraction and Text-to-SQL.'
+      ko: '엔티티 추출과 Text-to-SQL에 Qwen 8B 적용. 파인튜닝용 데이터셋 구축과 학습 스크립트 작성.'
+  visual:
+    - en: 'Reconstructed example'
+      ko: '재구성 화면'
+    - en: 'Question → Select a view → Extract Product A → Map it to a code'
+      ko: '질문 → View 식별 → 제품 A 추출 → 코드 매핑'
+    - en: 'Pseudo query → BI engine → SQL → Weekly plan'
+      ko: 'Pseudo Query → BI 엔진 → SQL → 주별 계획'
+  caption:
+    en: 'The team achieved at least 95% SQL generation accuracy on the evaluation set.'
+    ko: '팀 성과 / 평가셋 기준 SQL 생성 정확도 95% 이상 달성'
+  links:
+    - label:
+        en: '02 Career summary'
+        ko: '02 경력 요약'
+      href: '#p02'
+
+p11:
+  title:
+    en: 'Defined 18 customer service scenarios'
+    ko: '온라인 상담 응대 시나리오 18개 정의'
+  body:
+    - en: 'Led a team of about 30 at PwC Consulting on Samsung Electronics’ online support project (Dec 2024 – Feb 2025).'
+      ko: 'PwC 컨설팅에서 약 30명 규모의 삼성전자 온라인 상담 프로젝트 총괄(2024.12 – 2025.02)'
+    - en: 'Built the orchestrator and guardrails. The team automated responses for all 18 scenarios.'
+      ko: '오케스트레이터와 가드레일 직접 개발. 팀에서 18개 시나리오의 답변 자동화.'
+  visual:
+    - en: 'Reconstructed example'
+      ko: '재구성 화면'
+    - en: 'Which laptop is easier to carry to class, A or B?'
+      ko: '수업에 들고 다닐 노트북으로 A와 B 중 어느 쪽이 나을까요?'
+    - en: 'Laptop A / 1.2 kg'
+      ko: '노트북 A / 1.2kg'
+    - en: 'Laptop B / 1.6 kg'
+      ko: '노트북 B / 1.6kg'
+    - en: 'I’d recommend A. It weighs 400 g less than B.'
+      ko: 'A를 추천합니다. B보다 400g 가볍습니다.'
+  caption:
+    en: 'A product comparison and recommendation using fictional specifications.'
+    ko: '가상 사양으로 제품 비교와 추천'
+  links:
+    - label:
+        en: '02 Career summary'
+        ko: '02 경력 요약'
+      href: '#p02'
+
+p12:
+  title:
+    en: 'Ran three searches in parallel'
+    ko: '세 가지 검색을 병렬로 처리한 3차 버전'
+  body:
+    - en: 'Split questions into subqueries and routed simple requests separately in version 3.'
+      ko: '3차 버전에서 질문을 하위 질의로 나누고 단순 질문은 별도 처리'
+    - en: 'Automated RAG evaluation with Ragas.'
+      ko: 'Ragas로 RAG 평가 자동화'
+  visual:
+    - en: 'Reconstructed example'
+      ko: '재구성 화면'
+    - en: 'Version 2 / Separate structured and unstructured searches → Reranking'
+      ko: '2차 / 정형과 비정형 검색 분리 → 재순위화'
+    - en: 'Version 3 / Laptop weight → Parallel searches of structured data, unstructured content, and the web → Recommendation'
+      ko: '3차 / 노트북 무게 → 정형/비정형/웹 병렬 검색 → 추천'
+  caption:
+    en: 'Average response time fell from 10 s in version 2 to 5 s in version 3.'
+    ko: '평균 응답 시간 2차 버전 10초에서 3차 버전 5초로 단축'
+  links:
+    - label:
+        en: '02 Career summary'
+        ko: '02 경력 요약'
+      href: '#p02'
+
+p13:
+  title:
+    en: 'Forecasting prices and planning blends'
+    ko: '원자재 가격 예측과 믹싱 계획 자동화'
+  body:
+    - en: 'Led two PoCs at LOTTE Fine Chemical. Designed forecasting experiments and built the price model and dashboard.'
+      ko: '롯데정밀화학 PoC 2건 주도. 가격 예측 실험을 설계하고 모델과 대시보드 개발.'
+    - en: 'Chose tree ensembles with lagged prices. With limited price history, they gave more stable forecasts than deep learning.'
+      ko: '가격 이력이 짧아 딥러닝보다 예측이 안정적인 과거 가격 기반 트리 앙상블 선택'
+    - en: 'Managed the mix planning PoC and built a viscosity model and an algorithm to find blends.'
+      ko: '믹싱 계획 과제 PM으로 점도 예측 모델과 조합 탐색 알고리즘 개발'
+  visual:
+    - en: 'Raw-material price forecasting PoC / Mar 2024 – Nov 2024'
+      ko: '원자재 가격 예측 PoC / 2024.03 – 2024.11'
+    - en: 'Forecast error (MAPE) / 5.9% with rules → 1.3% with ML'
+      ko: '예측 오차(MAPE) / 규칙 기반 5.9% → 머신러닝 1.3%'
+    - en: 'Mix planning PoC / Mar 2024 – Sep 2024'
+      ko: '믹싱 계획 PoC / 2024.03 – 2024.09'
+    - en: 'Time per plan / About 20 min by hand → About 10 s with automation'
+      ko: '계획 한 건당 소요 시간 / 수작업 약 20분 → 자동화 약 10초'
+  caption:
+    en: 'The algorithm found blends for 18 of 20 simulated plans based on 2023 records.'
+    ko: '2023년 실적으로 진행한 모의시험 20건 중 18건에서 조합 산출'
+  links:
+    - label:
+        en: '02 Career summary'
+        ko: '02 경력 요약'
+      href: '#p02'
+
+p14:
+  title:
+    en: 'Transformer diagnosis and factory checks'
+    ko: '변압기 이상탐지와 제조 외관검사'
+  body:
+    - en: 'Led development of semi-supervised models to detect transformer anomalies from dissolved gas analysis (DGA) of insulating oil.'
+      ko: '변압기 절연유 DGA 데이터로 이상을 찾는 준지도학습 모델 개발 총괄'
+    - en: 'Designed a visual inspection platform and its interface. Automated on-premises software deployment.'
+      ko: '외관검사 플랫폼과 사용자 인터페이스 설계. 온프레미스 환경에서 소프트웨어 배포 자동화.'
+  visual:
+    - en: 'KEPCO / Nov 2019 – Jun 2020'
+      ko: '한전 / 2019.11 – 2020.06'
+    - en: 'Oil DGA data → Automated feature engineering → Deep SVDD and autoencoders'
+      ko: '절연유 DGA 데이터 → 피처 엔지니어링 자동화 → Deep SVDD와 Autoencoder'
+    - en: 'Samsung Electro-Mechanics / Mar 2021 – May 2022'
+      ko: '삼성전기 / 2021.03 – 2022.05'
+    - en: 'On-site deployment → Inspection equipment → Model execution'
+      ko: '현장 배포 → 검사 장비 → 모델 구동'
+  caption:
+    en: 'The inspection platform ran machine vision algorithms and deep learning models on factory equipment.'
+    ko: '공장 검사 장비에서 머신비전 알고리즘과 딥러닝 모델 구동'
+  links:
+    - label:
+        en: '02 Career summary'
+        ko: '02 경력 요약'
+      href: '#p02'
+
+p15:
+  title:
+    en: 'A three-year roadmap for 26 AI tasks'
+    ko: 'AI 과제 26건의 3개년 로드맵'
+  body:
+    - en: 'Rated 163 AI ideas from LOTTE Fine Chemical on strategic importance and feasibility. Led three PoCs in price forecasting, mixing optimization, and LLM services.'
+      ko: '롯데정밀화학이 발굴한 AI 과제 163건을 전략적 중요성과 수행 용이성으로 평가. 가격 예측, 믹싱 최적화, LLM 서비스 PoC 3건 총괄.'
+    - en: 'Transferred Samsung Electronics’ customer service assistant to the online and in-store operations teams.'
+      ko: '삼성전자 고객 상담 어시스턴트를 온라인과 오프라인 매장 운영팀에 이관'
+    - en: 'Define GenP’s scope and commercialization roadmap as product owner.'
+      ko: 'GenP 제품 총괄로서 제품 범위 정의와 상용화 로드맵 수립'
+  visual:
+    - en: 'LOTTE Fine Chemical roadmap / 2024 – 2026'
+      ko: '롯데정밀화학 로드맵 / 2024 – 2026'
+    - en: '24 shortlisted tasks + 2 enabling tasks → 26 tasks'
+      ko: '선별 과제 24건 + 기반 과제 2건 → 총 26건'
+  caption:
+    en: 'Added data governance and a data lake to support the 24 shortlisted tasks.'
+    ko: '선별 과제 24건을 뒷받침할 데이터 거버넌스와 데이터 레이크 추가'
+
+p16:
+  title:
+    en: 'What AI Daybook selected on December 21'
+    ko: 'AI Daybook이 12월 21일에 고른 소식'
+  body:
+    - en: 'Built AI Daybook, a daily digest that uses an LLM to select, rank, and summarize AI news, open-source projects, and papers.'
+      ko: 'AI Daybook 개발. 매일 AI 뉴스, 오픈소스 프로젝트, 논문을 LLM으로 선별하고 중요도순으로 정리해 요약.'
+  visual:
+    - en: 'AI Wiki / Search collected sources'
+      ko: 'AI Wiki / 수집 자료 검색'
+    - en: 'LinkDigest / Get a weekly digest of saved links'
+      ko: '링크 다이제스트 / 저장한 링크를 요약한 주간 뉴스레터'
+    - en: 'Euro digest / Read overnight European football news in Korean'
+      ko: '유로 다이제스트 / 밤사이 유럽 축구 소식을 한국어로 브리핑'
+  caption:
+    en: 'AI Daybook, issue 198 (Dec 21, 2026) / 16 news items, 2 repositories, 7 papers'
+    ko: 'AI Daybook 제198호(2026.12.21) / 뉴스 16건, 저장소 2건, 논문 7건'
+  links:
+    - label:
+        en: 'AI Daybook'
+        ko: 'AI Daybook'
+      href: 'https://sguys99.github.io/global-ai-news/'
+    - label:
+        en: 'AI Wiki'
+        ko: 'AI Wiki'
+      href: 'https://sguys99.github.io/ai-wiki/'
+    - label:
+        en: 'LinkDigest'
+        ko: '링크 다이제스트'
+      href: 'https://github.com/sguys99/link-digest'
+    - label:
+        en: 'Euro digest'
+        ko: '유로 다이제스트'
+      href: 'https://sguys99.github.io/euro-digest/'
+
+p17:
+  title:
+    en: 'Testing MCP tools in a local Inspector'
+    ko: '로컬 Inspector에서 MCP 도구 검증'
+  body:
+    - en: 'Built MCP Connectors to develop and test MCP servers in one repository.'
+      ko: '한 저장소에서 MCP 서버를 개발하고 테스트하는 MCP Connectors 구축'
+    - en: 'Verified that the starter server’s echo tool returned the original input.'
+      ko: 'starter 서버의 echo 도구가 입력값을 그대로 반환하는지 확인'
+  visual:
+    - en: 'Oathkeeper / Evaluate AI project bids (in progress)'
+      ko: 'Oathkeeper / AI 프로젝트 수주 검토(진행 중)'
+    - en: 'pyRoad / Practice Python in a browser'
+      ko: 'pyRoad / 브라우저에서 파이썬 실습'
+    - en: "The Startup CTO's Handbook"
+      ko: "The Startup CTO's Handbook"
+  caption:
+    en: 'Local Inspector / Input “Hello, MCP!” → output “Hello, MCP!” (11 characters)'
+    ko: '로컬 Inspector / 입력 “안녕하세요, MCP!” → 반환 “안녕하세요, MCP!”(11자)'
+  links:
+    - label:
+        en: 'MCP Connectors'
+        ko: 'MCP Connectors'
+      href: 'https://github.com/sguys99/mcp-connectors'
+    - label:
+        en: 'Oathkeeper'
+        ko: 'Oathkeeper'
+      href: 'https://github.com/sguys99/oathkeeper'
+    - label:
+        en: 'pyRoad'
+        ko: 'pyRoad'
+      href: 'https://pyroad.vercel.app/'
+    - label:
+        en: "The Startup CTO's Handbook"
+        ko: "The Startup CTO's Handbook"
+      href: 'https://sguys99.github.io/Startup-CTO-Handbook/'
+
+p18:
+  title:
+    en: 'Sharing project notes on Jarangter'
+    ko: '자랑터에 공유한 작품과 제작 과정'
+  body:
+    - en: 'Built Jarangter so makers can share games and apps, explain their process, and get feedback.'
+      ko: '제작자가 앱과 게임을 소개하고 제작 과정을 공유하며 의견을 주고받는 자랑터 개발'
+  visual:
+    - en: 'LunchMate / Vote on lunch with coworkers'
+      ko: '런치메이트 / 동료와 점심 메뉴 투표'
+    - en: 'Seoul Founder / Hire a team and raise funding in a startup simulation'
+      ko: '서울 창업가 / 팀을 꾸리고 투자를 유치하는 창업 시뮬레이션'
+    - en: 'Commute Racer / Pick a route through Seoul and race the clock'
+      ko: '출근길 / 서울 도로에서 경로를 고르고 기록 경쟁'
+  caption:
+    en: 'Two excerpts from the same Commute Racer post. Game introduction → middle section omitted → development notes.'
+    ko: '‘출근길’ 게시물 한 편에서 두 구간 발췌. 게임 소개 → 중간 생략 → 제작기.'
+  links:
+    - label:
+        en: 'Jarangter'
+        ko: '자랑터'
+      href: 'https://jarangter.co.kr/'
+    - label:
+        en: 'LunchMate'
+        ko: '런치메이트'
+      href: 'https://lunchmate-kr.vercel.app/'
+    - label:
+        en: 'Seoul Founder'
+        ko: '서울 창업가'
+      href: 'https://www.seoulfounders.com/'
+    - label:
+        en: 'Commute Racer'
+        ko: '출근길'
+      href: 'https://commute-racer.vercel.app/'
+
+p19:
+  title:
+    en: 'Research and intellectual property'
+    ko: '연구와 지식재산'
+  body:
+    - en: 'Developed control algorithms for energy storage systems (ESS) to regulate grid frequency.'
+      ko: '전력계통 주파수 조정용 에너지저장장치(ESS) 제어 알고리즘 개발'
+    - en: 'Coauthored a paper on ESS demonstrations for primary frequency control (2018).'
+      ko: '1차 주파수 제어용 ESS 실증 사례 논문 공저(2018)'
+  visual:
+    - en: 'Related patent application / Frequency control system (2017)'
+      ko: '관련 특허 출원 / 주파수 제어시스템(2017)'
+    - en: 'Report / LOTTE Fine Chemical AI roadmap and Gen AI PoC (2025)'
+      ko: '보고서 / 롯데정밀화학 AI 로드맵과 생성형 AI PoC(2025)'
+    - en: 'Patents / 7 registered, 8 filed'
+      ko: '특허 / 등록 7건, 출원 8건'
+    - en: 'Software / 8 registered, 2 pending'
+      ko: '프로그램 / 등록 8건, 등록 진행 중 2건'
+  caption:
+    en: 'Patent and software counts across all projects as of Dec 21, 2026.'
+    ko: '2026.12.21 기준 전체 프로젝트의 특허와 프로그램 건수'
+
+p20:
+  title:
+    en: 'Teaching and advising on applied AI'
+    ko: 'AI 활용 강의와 기술 자문'
+  body:
+    - en: 'Taught LLMs and agents to undergraduate and master’s researchers at Incheon National University in 2026.'
+      ko: '2026년 인천대학교 학부와 석사 과정 연구원 대상 LLM과 에이전트 강의'
+    - en: 'Advised the university’s Department of Safety Engineering on RAG and agent workflows.'
+      ko: '인천대학교 안전공학과에 RAG와 에이전트 워크플로우 설계 자문'
+  visual:
+    - en: 'Book / Learning Git & GitHub with Python Code (2022)'
+      ko: '저서 / 파이썬 코드로 배우는 Git&Github(2022)'
+    - en: 'Education / M.S. in Electrical Engineering, KAIST (2008)'
+      ko: '학력 / KAIST (한국과학기술원) 전기 및 전자공학 공학석사(2008)'
+    - en: "Award / President's Award (Excellence Prize), Big Data & AI Competition, Korea East-West Power (2020)"
+      ko: '수상 / 한국동서발전 빅데이터 AI 경진대회 사장표창(우수상, 2020)'
+  caption:
+    en: 'KAIST concentration / Control optimization'
+    ko: 'KAIST 세부전공 / 제어 최적화'
+
+p21:
+  title:
+    en: 'Contact'
+    ko: '연락처'
+  body:
+    - en: 'Kwang Myung Yu / AI Engineer'
+      ko: '유광명 / AI Engineer'
+  visual:
+    - en: 'sguys99.github.io'
+      ko: 'sguys99.github.io'
+    - en: 'github.com/sguys99'
+      ko: 'github.com/sguys99'
+    - en: 'linkedin.com/in/kmyu99'
+      ko: 'linkedin.com/in/kmyu99'
+  caption:
+    en: 'Project case studies, source code, and professional profile.'
+    ko: '프로젝트 사례, 소스 코드, 경력 소개'
+  links:
+    - label:
+        en: 'Website'
+        ko: '웹사이트'
+      href: 'https://sguys99.github.io/'
+    - label:
+        en: 'GitHub'
+        ko: 'GitHub'
+      href: 'https://github.com/sguys99'
+    - label:
+        en: 'LinkedIn'
+        ko: 'LinkedIn'
+      href: 'https://www.linkedin.com/in/kmyu99/'
