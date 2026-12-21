@@ -64,7 +64,7 @@
 
 ## Backlog (공개 이후 검토)
 
-- [ ] [포트폴리오 준비와 목차 확정](portfolio-plan.md) (2026-12-21). [PPTX 검수 환경](portfolio-tools.md) 구축. [디자인 자료 비교](portfolio-design-references.md) 완료. 외부 도구 사용 기준 확정. [독자별 목차 검토](portfolio-outline.md) 완료. 02장 이동 경로와 대표 화면 3건 선정. 본문 21장 또는 16장과 부록 5장 중 사용자 승인 대기
+- [x] [포트폴리오 준비와 목차 확정](portfolio-plan.md) (2026-12-21). [PPTX 검수 환경](portfolio-tools.md) 구축, [디자인 자료 비교](portfolio-design-references.md)와 외부 도구 사용 기준 정리. [목차 검토](portfolio-outline.md) 후 국문판과 영문판 모두 부록 없이 본문 21장으로 사용자 승인. 다음은 장별 근거와 사진 확보
 
 - [x] [이력서 기반 포트폴리오 작업 계획](portfolio-plan.md) 작성 (2026-12-21). 범용 AI Engineer 지원용 국문판과 영문판의 21장 구성 제안. 목차, 원고, 디자인 시안 승인 후 제작
 
