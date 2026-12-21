@@ -50,10 +50,10 @@
 | 17 개발과 학습 | [MCP Connectors](../src/content/personal/mcp-connectors.md)의 로컬 Inspector에서 테스트 도구를 호출한 직후. 입력과 반환값을 한 화면에서 대조할 수 있다. | [Oathkeeper](../src/content/personal/oathkeeper.md)의 AI 프로젝트 수주 검토(개발 중), [pyRoad](../src/content/personal/pyroad.md)의 파이썬 실습, [The Startup CTO's Handbook](../src/content/personal/startup-cto-handbook.md) 링크 |
 | 18 커뮤니티와 생활 앱, 게임 | [자랑터](../src/content/personal/jarangter.md)의 작품 소개와 제작 과정. 제작자가 다른 사람에게 어떤 경험을 공유하는지 보여준다. | [런치메이트](../src/content/personal/lunchmate.md)의 메뉴 투표, [서울 창업가](../src/content/personal/seoul-founder.md)의 창업 시뮬레이션, [출근길](../src/content/personal/commute-racer.md)의 경로 선택 |
 
-**세 화면 모두 선정만 마쳤다.** 2단계에서 캡처와 공개 가능 범위를 확인한다. 대체 화면으로 바꾸면 해당 장을 다시 검토받는다.
+**세 화면의 캡처를 마쳤다.** [2단계](portfolio-plan.md#2-근거와-사진-확보)에서 사용 범위를 확인할 때까지 시안과 제출본에서 제외한다. 대체 화면으로 바꾸면 해당 장을 다시 검토받는다.
 
 - [AI Daybook 제198호](https://sguys99.github.io/global-ai-news/edition/2026-12-21/)에서 날짜와 선별 결과를 함께 담기 어려우면 [AI Wiki의 검색 결과](https://sguys99.github.io/ai-wiki/)를 검토한다.
-- [MCP Connectors 저장소](https://github.com/sguys99/mcp-connectors)를 기준으로 실제 계정이나 사내 데이터가 없는 테스트용 Inspector 화면을 요청한다. 확보가 어려우면 [pyRoad](https://pyroad.vercel.app/)에서 예제 코드와 실행 결과를 함께 보여준다.
+- [MCP Connectors 저장소](https://github.com/sguys99/mcp-connectors)를 기준으로 실제 계정이나 사내 데이터가 없는 테스트용 Inspector 화면을 국문과 영문으로 캡처했다. 확보가 어려우면 [pyRoad](https://pyroad.vercel.app/)에서 예제 코드와 실행 결과를 함께 보여준다.
 - [자랑터 작품 게시판](https://jarangter.co.kr/b/showcase)에서 게시 허가를 받은 작품만 사용한다. 작성자 정보와 댓글을 제외하기 어려우면 [출근길](https://commute-racer.vercel.app/)의 경로 선택 장면을 검토한다.
 
 ## 본문과 부록 비교
