@@ -239,6 +239,9 @@
 | delivery (to a customer site) | 납품 | GenP에서 시스템을 고객 현장에 넘기는 일. 국문에 `딜리버리`를 쓰지 않는다 (같은 글이 이미 `납품`, 진단 보고서 4.1 K6) |
 | planner | 플래너 | Phase 2~3에서 태스크를 계획하고 조합하는 모듈. 단계 묶음은 `Phase 2~3` (9.6) |
 | action chunk | 액션 청크 | VLA가 한 번에 내는 여러 스텝의 관절 목표 |
+| joint target / joint torque | 관절 목표각 / 관절 토크 | 전신 제어와 모터 제어의 출력 |
+| target coordinates | 목표 좌표 | 인지 단계에서 찾은 물체의 위치 |
+| sensor visualization | 센서 시각화 | 실험 영상과 함께 표시한 센서 정보 |
 | episode / episode schema | 에피소드 / 에피소드 스키마 | 시연 한 번의 기록. 스키마 이름은 EpisodeSchema |
 | supervised mode | 감독 모드 | 운영자가 감시와 개입 권한을 가진 운영 |
 | simulation environment | 시뮬레이션 환경 | |

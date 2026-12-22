@@ -19,7 +19,7 @@ p01:
     - label:
         en: Contents
         ko: 목차
-      href: "#p02"
+      href: '#p02'
 
 p02:
   title:
@@ -42,63 +42,63 @@ p02:
     - label:
         en: Cover
         ko: 표지
-      href: "#p01"
+      href: '#p01'
     - label:
         en: Career summary and timeline
         ko: 경력 요약과 경력 흐름
-      href: "#p03"
+      href: '#p03'
     - label:
         en: GenP humanoid
         ko: GenP 휴머노이드
-      href: "#p04"
+      href: '#p04'
     - label:
         en: legalQ statute search agent
         ko: 법령 검색 에이전트 legalQ(리걸큐)
-      href: "#p07"
+      href: '#p07'
     - label:
         en: Samsung Electronics SCM queries
         ko: 삼성전자 SCM 조회
-      href: "#p09"
+      href: '#p09'
     - label:
         en: Samsung Electronics online support
         ko: 삼성전자 온라인 상담
-      href: "#p11"
+      href: '#p11'
     - label:
         en: Purchasing and production planning
         ko: 구매와 생산 계획
-      href: "#p13"
+      href: '#p13'
     - label:
         en: Diagnostics and inspection
         ko: 설비 진단과 검사
-      href: "#p14"
+      href: '#p14'
     - label:
         en: Technical leadership and consulting
         ko: 기술 리더십과 컨설팅
-      href: "#p15"
+      href: '#p15'
     - label:
         en: Knowledge and publishing
         ko: 지식 관리와 발행
-      href: "#p16"
+      href: '#p16'
     - label:
         en: Development and learning
         ko: 개발과 학습
-      href: "#p17"
+      href: '#p17'
     - label:
         en: Communities, games and daily life
         ko: 커뮤니티와 게임, 생활 앱
-      href: "#p18"
+      href: '#p18'
     - label:
         en: Research and intellectual property
         ko: 연구와 지식재산
-      href: "#p19"
+      href: '#p19'
     - label:
         en: Teaching and background
         ko: 지식 공유와 이력
-      href: "#p20"
+      href: '#p20'
     - label:
         en: Contact
         ko: 연락처
-      href: "#p21"
+      href: '#p21'
 
 p03:
   title:
@@ -131,69 +131,60 @@ p03:
     - label:
         en: Product ownership
         ko: 제품 총괄
-      href: "#p04"
+      href: '#p04'
     - label:
         en: Service development
         ko: 서비스 개발
-      href: "#p09"
+      href: '#p09'
     - label:
         en: Industrial ML
         ko: 산업용 머신러닝
-      href: "#p13"
+      href: '#p13'
     - label:
         en: Contents
         ko: 목차
-      href: "#p02"
+      href: '#p02'
 
 p04:
   title:
     en: GenP humanoid
     ko: GenP 휴머노이드
   caption:
-    en: A shared control system lets each site change tasks, content and sensors
-    ko: 음성 대화와 이동, 조작은 공통으로 쓰고 현장에 맞춰 과업과 콘텐츠를 교체
+    en: 'One robot and one local server run different tasks at each site'
+    ko: '로봇 1대와 로컬 서버 1대를 표준 구성으로 정하고 현장별 과업을 모듈로 분리'
   body:
     - en: GenON   /   Product Owner   /   Jul 2026 – Present   /   In progress
       ko: GenON   /   제품 총괄(PO)   /   2026.07 – 현재   /   진행 중
-    - en: A home robot delivers objects. A guide answers visitors. Both need to understand speech, navigate and move safely.
-      ko: 생활 지원 로봇은 물건을 전달하고 도슨트는 관람객을 안내하는 역할. 두 현장 모두 음성 명령을 이해하고 안전하게 이동하는 기능 필요.
-    - en: Wrote the product definition, specifications and commercialization roadmap. Led system design and the VLA training pipeline.
-      ko: 제품 정의서와 사양서 작성, 상용화 로드맵 수립. 시스템 설계와 시각 언어 행동(VLA) 모델 학습 파이프라인 총괄.
-    - en: Designed the control panel for robot registration, task execution, status, logs, alarms and emergency stops.
-      ko: 로봇 등록부터 작업 실행, 상태와 로그 확인, 알람과 비상정지까지 관제 기능 설계와 개발.
+    - en: 'A robot delivering drinks, guiding visitors or patrolling a site needs the same navigation and voice controls. I separated site tasks, content and sensor options from that shared core.'
+      ko: '음료 전달, 관람객 안내, 순찰에 공통으로 필요한 음성 대화와 자율주행을 코어로 묶고, 현장별 태스크와 콘텐츠, 센서 옵션을 프로파일로 분리'
+    - en: 'Wrote the product definition, specifications and commercialization roadmap. Led system design and model training, and designed the controls for tasks, alarms and emergency stops.'
+      ko: '제품 정의서와 사양서 작성, 상용화 로드맵 수립. 시스템 설계와 조작 모델 학습을 총괄하고 태스크 실행, 알람, 비상정지(E-Stop) 관제 기능 설계.'
   visual:
-    - en: Site profiles
-      ko: 현장별 프로파일
-    - en: Living support
-      ko: 생활 지원
-    - en: Deliver drinks
-      ko: 음료 전달
-    - en: Exhibit guide
-      ko: 도슨트
-    - en: Greet visitors
-      ko: 방문객 응대
-    - en: Site inspection
-      ko: 현장 감시
-    - en: Patrol route
-      ko: 순찰과 점검
-    - en: Shared core
-      ko: 공통 코어
-    - en: Voice
-      ko: 음성 대화
-    - en: Navigation
-      ko: 자율주행
-    - en: Manipulation
-      ko: 물체 조작
-    - en: Body control
-      ko: 전신 제어
-    - en: Standard deployment
-      ko: 표준 구성
-    - en: 1 local server
-      ko: 로컬 서버 1대
-    - en: 1 robot
-      ko: 로봇 1대
-    - en: Phase 1 scope. The team demonstrated the living support pack.
-      ko: 1단계 제품 구성안. 생활 지원 기본 팩은 시연 완료.
+    - en: 'Unitree G1'
+      ko: 'Unitree G1'
+    - en: 'Image from Unitree Robotics'
+      ko: '제품 사진 출처  Unitree Robotics'
+    - en: 'Head sensors'
+      ko: '머리 센서'
+    - en: '3D LiDAR and a depth camera map the space and locate objects.'
+      ko: '3D LiDAR와 깊이 카메라로 주변 공간과 물체 위치 인식'
+    - en: 'Onboard control'
+      ko: '온보드 제어'
+    - en: 'Nav2 sets the route. GEAR-SONIC controls posture and balance.'
+      ko: 'Nav2로 이동 경로를 정하고 GEAR-SONIC으로 자세와 균형 제어'
+    - en: 'Local GPU server'
+      ko: '로컬 GPU 서버'
+    - en: 'Runs inference and the control panel. Video and logs stay on site.'
+      ko: '조작 모델 추론과 관제 실행. 영상 원본과 로그는 현장에 보관.'
+    - en: 'GenON lab demonstration. The robot walks to the welcome spot and turns to face the visitor.'
+      ko: 'GenON 연구실 보행 시연. 환영 위치로 이동한 뒤 관람객을 향해 방향 전환.'
+  speakerNotes:
+    - en: 'I defined a standard installation around one robot and a GPU server on the customer’s network. ROS 2 and ZMQ carry commands and observations over Wi-Fi 6. The robot handles sensor input, navigation and balance. The local server runs inference and the control panel. Raw video stays at the site.'
+      ko: '고객사 내부망에 로봇 한 대와 GPU 서버 한 대를 설치하는 구성을 기준으로 삼았습니다. Wi-Fi 6에서 ROS 2와 ZMQ로 명령과 관측값을 주고받습니다. 센서 입력, 자율주행, 균형 제어는 로봇이 담당하고, 현장 서버에서 모델 추론과 관제시스템을 실행합니다. 영상 원본은 현장에 보관합니다.'
+    - en: 'A living support profile defines what to pick up and where to deliver it. A docent profile supplies the route, dialogue and gestures. An inspection profile specifies checkpoints and alert conditions. The team demonstrated the living support pack. The walking sequence here comes from a lab demonstration.'
+      ko: '생활 지원에서는 집을 물건과 전달 위치를, 도슨트에서는 이동 동선과 멘트, 제스처를 정합니다. 현장 감시에서는 점검 지점과 이상 알림 조건을 지정합니다. 팀이 시연을 마친 범위는 생활 지원 기본 팩입니다. 이 장의 연속 사진은 연구실에서 촬영한 보행 시연입니다.'
+    - en: 'As Product Owner, I defined when the product was ready for a proposal, installation and launch. My control panel design covers registration, status, logs, alarms, task execution and emergency stops. A closed network requires local computing capacity for speech and language services that normally use external APIs.'
+      ko: '제품 총괄로서 제안, 구축, 오픈 각 단계의 준비 여부를 판단할 기준을 정했습니다. 관제 기능은 로봇 등록부터 상태와 로그 확인, 알람, 태스크 실행, 비상정지까지 설계했습니다. 폐쇄망에서는 외부 API로 처리하던 음성과 언어 모델을 현장 서버에서 실행할 GPU 용량도 고려해야 합니다.'
   links:
     - label:
         en: GenP design and robot photos
@@ -202,65 +193,74 @@ p04:
     - label:
         en: Contents
         ko: 목차
-      href: "#p02"
+      href: '#p02'
 
 p05:
   title:
     en: GenP humanoid
     ko: GenP 휴머노이드
   caption:
-    en: The server plans movement while the robot controls balance and joint motion in real time
-    ko: 로컬 서버가 동작을 계산하는 동안 로봇은 자세와 균형을 실시간으로 제어
+    en: 'How a spoken request becomes a sequence of joint movements'
+    ko: '“테이블 위 캔을 분리수거해”라는 지시가 관절을 움직이기까지'
   body:
     - en: GenON   /   Product Owner   /   Jul 2026 – Present   /   In progress
       ko: GenON   /   제품 총괄(PO)   /   2026.07 – 현재   /   진행 중
-    - en: Run model inference on site. Keep balance and stop commands on the robot so a planning delay cannot hold up a stop.
-      ko: 영상 원본을 현장 안에 두고 로컬 서버에서 추론. 판단이 늦어져도 정지할 수 있도록 계획 계층을 우회하는 정지 경로 설계.
-    - en: Standardized teleoperation recordings into episodes, fine-tuned the VLA model and set up offline, simulation and robot tests.
-      ko: 원격 조작 데이터를 에피소드 단위로 표준화하고 VLA 파인튜닝. 오프라인, 시뮬레이션, 실기 순으로 평가 절차 구축.
-    - en: The team demonstrated the living support pack and implemented localization and path planning. The control panel is in development.
-      ko: 팀에서 생활 지원 기본 팩을 학습해 시연하고 위치추정과 경로계획 구현 완료. 관제시스템은 개발 중.
+    - en: 'Kept balance control on the robot so a slow inference step cannot delay posture corrections.'
+      ko: '서버 추론이 늦어져도 자세를 바로잡을 수 있도록 전신 제어를 로봇에 배치'
+    - en: 'Recorded speech, video, robot state, actions and outcomes in each demonstration. Labeled each segment and fine-tuned the vision-language-action (VLA) model.'
+      ko: '원격 조작 시연마다 언어 지시, 영상, 로봇 상태, 행동, 결과를 한 에피소드로 기록. 구간별로 라벨을 붙여 시각 언어 행동(VLA) 모델 파인튜닝.'
+    - en: 'The team demonstrated the living support pack and implemented localization and path planning. Control panel development continues.'
+      ko: '생활 지원 기본 팩 시연과 위치추정, 경로계획 구현 완료. 관제시스템은 개발 중.'
   visual:
-    - en: “Pick up the can on the table and sort it into recycling”
-      ko: “테이블 위 캔을 집어 분리수거함에 정리해”
-    - en: Local server  /  Inference
-      ko: 로컬 서버  /  모델 추론
-    - en: Onboard  /  Real-time control
-      ko: 로봇 온보드  /  실시간 제어
-    - en: Perception and mapping
-      ko: 인지/매핑
-    - en: FSR-VLN
-      ko: FSR-VLN
-    - en: GOAL COORDINATES
-      ko: 목표 좌표
-    - en: VLA policy
-      ko: 상위 지능 (VLA)
-    - en: GR00T N1.7
-      ko: GR00T N1.7
-    - en: 16 steps × 29 joints
-      ko: 16스텝 × 관절 29개
-    - en: Whole-body control
-      ko: 전신 제어
-    - en: GEAR-SONIC
-      ko: GEAR-SONIC
-    - en: 29 JOINT TARGETS
-      ko: 관절 목표각 29개
-    - en: Motors
-      ko: 하드웨어 (모터)
-    - en: Motor controller
-      ko: 모터 제어기
-    - en: JOINT TORQUE
-      ko: 관절 토크
-    - en: Control panel
-      ko: 관제시스템
-    - en: Task status and alarms
-      ko: 동작 상태와 알람 확인
-    - en: Emergency stop
-      ko: 비상정지
-    - en: Bypass planning
-      ko: 계획 계층 우회
-    - en: Whole-body control
-      ko: 전신 제어
+    - en: 'Example request   “Recycle the can on the table.”'
+      ko: '제어 흐름 예시'
+    - en: 'Local GPU server'
+      ko: '현장 GPU 서버'
+    - en: 'Unitree G1 onboard'
+      ko: 'Unitree G1 온보드'
+    - en: 'Locate the can'
+      ko: '캔 위치 인식'
+    - en: 'FSR-VLN'
+      ko: 'FSR-VLN'
+    - en: 'Target coordinates'
+      ko: '목표 좌표'
+    - en: 'Plan the reach'
+      ko: '조작 동작 생성'
+    - en: 'GR00T N1.7'
+      ko: 'GR00T N1.7'
+    - en: '16 steps × 29 joints'
+      ko: '16스텝 × 관절 29개'
+    - en: 'Maintain balance'
+      ko: '전신 균형 제어'
+    - en: 'GEAR-SONIC'
+      ko: 'GEAR-SONIC'
+    - en: '29 joint targets'
+      ko: '관절 목표각 29개'
+    - en: 'Drive the motors'
+      ko: '모터 구동'
+    - en: 'Motor controller'
+      ko: '모터 제어기'
+    - en: 'Joint torque'
+      ko: '관절 토크'
+    - en: 'Lab footage and sensor visualization'
+      ko: '연구실 조작 영상과 센서 시각화'
+    - en: 'Offline'
+      ko: '오프라인'
+    - en: 'Simulation'
+      ko: '시뮬레이션'
+    - en: 'Robot test'
+      ko: '실기 평가'
+    - en: 'Below target? Collect failure cases and retrain.'
+      ko: '목표 미달 시 실패 장면을 추가 수집해 재학습'
+    - en: 'Joint torque = Kp × angle error − Kd × angular velocity'
+      ko: '관절 토크 = Kp × 목표각 오차 − Kd × 각속도'
+  speakerNotes:
+    - en: 'The can example illustrates the control interface. Perception locates a target in 3D. GR00T N1.7 uses the image, instruction and robot state to propose 16 steps for 29 joints. The whole-body controller uses balance and contact information to choose the next pose. Motor control computes torque from joint angle error and angular velocity.'
+      ko: '캔 분리수거를 예로 제어 계층의 입출력을 설명하겠습니다. 인지 단계에서 목표물을 3차원 좌표로 표시합니다. GR00T N1.7은 영상과 지시, 로봇 상태를 바탕으로 관절 29개의 동작을 16스텝씩 제안합니다. 전신 제어기는 균형과 접촉 상태를 반영해 다음 자세를 결정합니다. 모터 제어기는 목표각과 현재 각의 차이, 각속도로 관절 토크를 계산합니다.'
+    - en: 'For training, we divide a demonstration into approaching the table, grasping the can, carrying it to the bin and releasing it. We align the five recorded tracks for each segment and distinguish success, failure and recovery. The lab image illustrates data collection for manipulation.'
+      ko: '시연을 테이블 접근, 캔 잡기, 수거함으로 운반, 캔 놓기로 나눕니다. 각 구간에서 다섯 가지 기록의 시간을 맞추고 성공과 실패, 복구를 구분합니다. 왼쪽 사진은 조작 학습용 데이터를 수집한 연구실 영상과 센서 시각화입니다.'
+    - en: 'I led the evaluation pipeline from offline checks through simulation to tests on the physical robot. We check task completion, generalization, safety, speed and recovery. If a run falls short, the team collects more examples from the failed segment for the next training cycle.'
+      ko: '오프라인, 시뮬레이션, 실기 순으로 평가하는 절차를 총괄했습니다. 작업 성공률과 일반화 성능, 안전성, 수행 속도, 복구 능력을 확인합니다. 목표에 미달하면 실패한 구간의 장면을 추가로 수집해 다음 학습에 반영합니다.'
   links:
     - label:
         en: GenP design and robot photos
@@ -269,53 +269,82 @@ p05:
     - label:
         en: Contents
         ko: 목차
-      href: "#p02"
+      href: '#p02'
 
 p06:
   title:
     en: GenP humanoid
     ko: GenP 휴머노이드
   caption:
-    en: A four-language exhibit guide runs its welcome sequence on the robot
-    ko: 도슨트 적용 사례 / 통신이 끊겨도 로봇에서 4개 국어 안내 시나리오 실행
+    en: 'The exhibit guide runs its welcome routine onboard and handles stops independently'
+    ko: '도슨트의 4개 국어 안내는 로봇에서 실행하고, 정지 신호는 대화와 별도로 처리'
   body:
     - en: GenON   /   Product Owner   /   Jul 2026 – Present   /   In progress
       ko: GenON   /   제품 총괄(PO)   /   2026.07 – 현재   /   진행 중
-    - en: As site PM, defined tasks, milestones and acceptance checks. Designed the robot to slow down and stop as visitors approach.
-      ko: 현장 PM으로서 과업 범위와 일정, 검수 기준 수립. LiDAR와 깊이 카메라로 접근 거리를 감지해 감속하고 정지하도록 설계.
-    - en: Built the dashboard controls for status, alarms, language selection, scenario execution and emergency stops.
-      ko: 관제 대시보드에 로봇 상태와 알람 표시, 언어 선택, 시나리오 제어, 비상정지 기능 구현.
-    - en: Proposed checks cover repeated runs, name recognition against the visitor list and time to switch languages. Acceptance is pending.
-      ko: 안내 전 과정의 반복 성공률, 명단 기반 성함 인식률, 언어 전환 시간을 검수 항목으로 제안. 현장 구축 진행 중.
+    - en: 'As site PM, defined scope, milestones and acceptance criteria. Built the dashboard for status, alarms, visitor lists, language selection, scenario control and emergency stops.'
+      ko: '현장 PM으로 과업 범위와 일정, 검수 기준 수립. 대시보드에 상태와 알람, 방문객 명단 표시, 언어 설정, 시나리오 제어와 비상정지 기능 구현.'
+    - en: 'Runs the route onboard through network outages. Speech APIs support Korean, English, Chinese and Japanese.'
+      ko: '통신 장애에도 동선을 이어가도록 시나리오는 온보드에서 실행. 한국어, 영어, 중국어, 일본어 음성 인식과 합성에는 외부 API 사용.'
   visual:
-    - en: Greet
-      ko: 환영 인사
-    - en: Walk to visitor
-      ko: 환영 위치로 이동
-    - en: Confirm name
-      ko: 성함 확인
-    - en: Match visitor list
-      ko: 방문객 명단 대조
-    - en: Hand over gift
-      ko: 기념품 전달
-    - en: Present basket
-      ko: 바구니 전달
-    - en: Photo time
-      ko: 포토타임
-    - en: Pose and return
-      ko: 포즈 후 대기 위치 복귀
-    - en: Remote button
-      ko: 리모컨 버튼
-    - en: Voice command
-      ko: 음성 “멈춰”
-    - en: Dashboard button
-      ko: 대시보드 버튼
-    - en: Safety channel
-      ko: 별도 안전 채널
-    - en: Whole-body control
-      ko: 전신 제어 직결
-    - en: Stop without waiting for dialogue or planning
-      ko: 대화와 계획 계층을 거치지 않고 정지
+    - en: 'AgiBot X2 Ultra'
+      ko: 'AgiBot X2 Ultra'
+    - en: 'LiDAR and depth camera while walking'
+      ko: '보행 중 LiDAR와 깊이 카메라로 거리 감지'
+    - en: 'Slow at 1 m'
+      ko: '1m 이내 감속'
+    - en: 'Stop at 0.5 m'
+      ko: '0.5m 이내 정지'
+    - en: 'Welcome'
+      ko: '환영 인사'
+    - en: 'Wave and greet in the selected language.'
+      ko: '선택한 언어로 인사하며 손 흔들기'
+    - en: 'Name check'
+      ko: '성함 확인'
+    - en: 'Check the list. If unsure, retry once, then omit the name.'
+      ko: '명단 대조 후 한 번 더 물어도 불확실하면 이름 생략'
+    - en: 'Souvenir'
+      ko: '기념품 전달'
+    - en: 'Hold the basket steady as visitors take a gift.'
+      ko: '양팔로 바구니를 받치고 관람객이 직접 수령'
+    - en: 'Photo time'
+      ko: '포토타임'
+    - en: 'Pose, count down and return to charge.'
+      ko: '포즈와 카운트다운 후 대기 구역으로 복귀해 충전'
+    - en: 'Remote button'
+      ko: '리모컨 버튼'
+    - en: 'Voice command'
+      ko: '음성 “멈춰”'
+    - en: 'Dashboard'
+      ko: '관제 대시보드'
+    - en: 'Safety channel'
+      ko: '별도 안전 채널'
+    - en: 'Whole-body control'
+      ko: '전신 제어 직결'
+    - en: 'Bypasses dialogue and planning'
+      ko: '대화와 계획 계층 우회'
+    - en: 'Proposed acceptance tests'
+      ko: '현장 검수 기준안'
+    - en: 'Route success over 10 straight runs'
+      ko: '안내 전 과정 연속 10회 성공률'
+    - en: 'Name match against visitor list'
+      ko: '명단 기반 성함 인식률'
+    - en: 'Language switch'
+      ko: '언어 전환 시간'
+    - en: '≥ 90%'
+      ko: '90% 이상'
+    - en: '≥ 90%'
+      ko: '90% 이상'
+    - en: '≤ 3 s'
+      ko: '3초 이내'
+    - en: 'Installation in progress'
+      ko: '구축 진행 중'
+  speakerNotes:
+    - en: 'The exhibit needed greetings in Korean, English, Chinese and Japanese. We chose the X2 Ultra because it could turn its head toward a visitor, display expressions and return to its charging spot without hardware modifications. A staff member starts each tour by tablet or wake word.'
+      ko: '현장에는 한국어, 영어, 중국어, 일본어 안내가 필요했습니다. 관람객을 향해 고개를 돌리고 표정을 표시하며 충전 위치로 돌아갈 수 있는 X2 Ultra를 선정했습니다. 하드웨어를 개조할 필요가 없었습니다. 직원이 태블릿이나 호출어로 회차를 시작합니다.'
+    - en: 'We limit name matching to the current group and clear the list after each tour. The guide asks once more before omitting an uncertain name. Staff place a basket on the robot’s arms. Holding a fixed pose removes the need to grasp individual gifts while walking.'
+      ko: '성함은 그 회차의 명단 안에서만 대조하고 회차가 끝나면 명단을 삭제합니다. 인식이 불확실하면 한 번만 더 묻고 이름을 생략할 수 있게 했습니다. 직원이 로봇의 고정된 팔 위에 바구니를 올립니다. 이렇게 하면 보행 중에 로봇이 기념품을 하나씩 집다가 놓치는 문제를 피할 수 있습니다.'
+    - en: 'Proximity control applies while walking. The robot slows within one metre and stops within half a metre. It resumes after the visitor moves away. Voice and dashboard stops keep the robot upright. The physical button cuts torque and is a last resort because the robot may fall. The figures shown are proposed acceptance criteria. Field acceptance is pending.'
+      ko: '거리에 따른 감속과 정지는 보행 중에 적용하며 관람객이 물러나면 다시 이동합니다. 음성과 대시보드로 정지하면 선 자세를 유지합니다. 물리 버튼은 토크를 차단해 로봇이 넘어질 수 있어 최후 수단으로 둡니다. 하단 수치는 현장 검수에 제안한 기준입니다. 검수는 아직 진행 전입니다.'
   links:
     - label:
         en: Visitor route and safety diagram
@@ -324,7 +353,7 @@ p06:
     - label:
         en: Contents
         ko: 목차
-      href: "#p02"
+      href: '#p02'
 
 p07:
   title:
@@ -359,7 +388,7 @@ p07:
     - label:
         en: Contents
         ko: 목차
-      href: "#p02"
+      href: '#p02'
 
 p08:
   title:
@@ -422,7 +451,7 @@ p08:
     - label:
         en: Contents
         ko: 목차
-      href: "#p02"
+      href: '#p02'
 
 p09:
   title:
@@ -465,7 +494,7 @@ p09:
     - label:
         en: Contents
         ko: 목차
-      href: "#p02"
+      href: '#p02'
 
 p10:
   title:
@@ -516,7 +545,7 @@ p10:
     - label:
         en: Contents
         ko: 목차
-      href: "#p02"
+      href: '#p02'
 
 p11:
   title:
@@ -559,7 +588,7 @@ p11:
     - label:
         en: Contents
         ko: 목차
-      href: "#p02"
+      href: '#p02'
 
 p12:
   title:
@@ -614,7 +643,7 @@ p12:
     - label:
         en: Contents
         ko: 목차
-      href: "#p02"
+      href: '#p02'
 
 p13:
   title:
@@ -673,7 +702,7 @@ p13:
     - label:
         en: Contents
         ko: 목차
-      href: "#p02"
+      href: '#p02'
 
 p14:
   title:
@@ -720,7 +749,7 @@ p14:
     - label:
         en: Contents
         ko: 목차
-      href: "#p02"
+      href: '#p02'
 
 p15:
   title:
@@ -771,7 +800,7 @@ p15:
     - label:
         en: Contents
         ko: 목차
-      href: "#p02"
+      href: '#p02'
 
 p16:
   title:
@@ -824,7 +853,7 @@ p16:
     - label:
         en: Contents
         ko: 목차
-      href: "#p02"
+      href: '#p02'
 
 p17:
   title:
@@ -873,7 +902,7 @@ p17:
     - label:
         en: Contents
         ko: 목차
-      href: "#p02"
+      href: '#p02'
 
 p18:
   title:
@@ -920,7 +949,7 @@ p18:
     - label:
         en: Contents
         ko: 목차
-      href: "#p02"
+      href: '#p02'
 
 p19:
   title:
@@ -971,7 +1000,7 @@ p19:
     - label:
         en: Contents
         ko: 목차
-      href: "#p02"
+      href: '#p02'
 
 p20:
   title:
@@ -1010,7 +1039,7 @@ p20:
     - label:
         en: Contents
         ko: 목차
-      href: "#p02"
+      href: '#p02'
 
 p21:
   title:
@@ -1055,4 +1084,4 @@ p21:
     - label:
         en: Contents
         ko: 목차
-      href: "#p02"
+      href: '#p02'

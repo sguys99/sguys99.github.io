@@ -880,6 +880,7 @@ const portfolio = defineCollection({
     title: localized,
     body: z.array(localized).min(1),
     visual: z.array(localized).min(1),
+    speakerNotes: z.array(localized).min(1).optional(),
     caption: localized,
     links: z
       .array(
