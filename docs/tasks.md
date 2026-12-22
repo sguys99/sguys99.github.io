@@ -66,7 +66,9 @@
 
 - [ ] [포트폴리오 호환성 확인](portfolio-plan.md#6-검수와-전달). 별도 PC의 PowerPoint에서 제목과 차트 도형을 편집하고 저장한 뒤 다시 열어 확인한다.
 
-- [x] [포트폴리오 전체 제작과 전달](portfolio-plan.md#5-승인한-디자인으로-전체-제작) (2026-12-22). E/F/G/H 국문과 영문 각 21장, 총 8개 덱을 PPTX와 PDF로 제작했다. 168장의 문구, 링크, 글꼴, 이미지와 공개 범위를 대조했다. 같은 PC의 Windows PowerPoint에서 복사본을 편집하고 빈 폴더에서 전량 재생성했다. 비공개 비교 화면은 `docs/private/portfolio/16-full/index.html`에 있다.
+- [x] [포트폴리오 전면 개정](portfolio-plan.md#1-목차-확정) (2026-12-22). 02쪽 독립 목차, 03쪽 경력 요약과 흐름, 대표 프로젝트명과 공통 항목을 고정했다. 홈페이지와 원자료로 국영문 원고와 기술 도식을 다시 만들고 승인된 프로필과 실행 화면을 넣었다. E/F/G/H 총 168쪽을 검수하고 Windows PowerPoint에서 8개 덱의 복사본을 수정해 재확인했다. 비공개 개정판은 `docs/private/portfolio/17-rewrite/index.html`에서 비교한다. 기존에 보류한 업무 사진은 제외했다.
+
+- [x] [구판 포트폴리오 전체 제작과 전달](portfolio-plan.md#5-승인한-디자인으로-전체-제작) (2026-12-22). E/F/G/H 국문과 영문 각 21장, 총 8개 덱을 PPTX와 PDF로 제작했다. 168장의 문구, 링크, 글꼴, 이미지와 공개 범위를 대조했다. 같은 PC의 Windows PowerPoint에서 복사본을 편집하고 빈 폴더에서 전량 재생성했다. 비공개 비교 화면은 `docs/private/portfolio/16-full/index.html`에 있다.
 
 - [x] [포트폴리오 디자인 2차 비교](portfolio-plan.md#4-디자인-시안-비교) (2026-12-22). 사진 없이 Pretendard로 다시 구성한 E/F/G/H 16장과 서식 4종을 검수했다. 비공개 검토본은 `docs/private/portfolio/15-edition/index.html`에서 연다. 사용자가 네 안을 모두 승인해 [디자인 결정](../DESIGN.md#1120-포트폴리오-디자인-승인-2026-12-22)을 기록했다. 다음은 네 가지 디자인의 국문판과 영문판 제작이다.
 
