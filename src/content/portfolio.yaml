@@ -360,29 +360,38 @@ p07:
     en: legalQ statute search agent
     ko: 법령 검색 에이전트 legalQ(리걸큐)
   caption:
-    en: An everyday question leads to the statute, its exact wording and a source link
-    ko: 일상어로 질문하면 관련 조문 원문부터 절차와 출처까지 한 답변에서 확인
+    en: From a dismissal notice to Article 23 and a table of deadlines
+    ko: 갑작스러운 해고 통보에 관한 질문에 근로기준법 원문과 구제 절차를 함께 제시
   body:
     - en: ML Engineer   /   Mar – Jun 2026   /   Public beta
       ko: ML 엔지니어   /   2026.03 – 2026.06   /   베타 공개
-    - en: A single vector search missed related statutes and could not establish when an article changed. Readers needed a way to check the original.
-      ko: 한 번의 벡터 검색으로는 여러 법령에 흩어진 조문과 개정 시점을 함께 찾기 어려워 법령 원문과 개정 이력을 조회할 수단 필요
-    - en: Designed the hybrid index, MCP server and agent prompt. Deployed the service and supported performance evaluation.
-      ko: 벡터 검색과 BM25를 결합한 지식 베이스 구축. MCP 서버와 에이전트 프롬프트 설계, 서비스 배포와 성능 평가 지원.
-    - en: I was just told I’m fired. Can I seek relief for unfair dismissal?
-      ko: 회사에서 갑자기 해고 통보를 받았는데 부당해고로 구제받을 방법이 있을까요?
+    - en: “I was just told I’m fired. Can I seek relief for unfair dismissal?”
+      ko: “회사에서 갑자기 해고 통보를 받았는데 부당해고로 구제받을 방법이 있을까요?”
+    - en: A reader needs to know both what the law says and what to do next. A single vector search could miss the articles that set deadlines.
+      ko: 해고 사유와 구제 신청 기한은 서로 다른 조문에 명시. 한 번의 벡터 검색에서 빠지기 쉬운 절차 관련 조문까지 찾아 함께 안내.
+    - en: Built the hybrid index and designed the architecture, MCP server and prompt. Deployed legalQ and helped evaluate it.
+      ko: 검색 아키텍처와 MCP 서버를 설계하고 하이브리드 검색용 벡터 DB 구축. 에이전트의 시스템 프롬프트 작성과 서비스 배포를 맡고 성능 평가 지원.
+    - en: The answer closes with a note on scope, a disclaimer and a link to the National Law Information Center.
+      ko: 답변 끝에 적용 범위와 면책 문구를 명시하고 국가법령정보센터로 연결
   visual:
-    - en: Mobile answer  /  21 Nov 2026
-      ko: 모바일 답변  /  2026.11.21
-    - en: Labor Standards Act, Art. 23
-      ko: 근로기준법 제23조
-    - en: Procedure and source
-      ko: 절차 표와 출처
-    - en: Two excerpts from one answer. Intervening articles omitted.
-      ko: 같은 답변의 앞뒤 발췌. 중간 조문 인용 생략.
+    - en: Question from the live service
+      ko: 실서비스 질문
+    - en: Labor Standards Act, Art. 23(1)
+      ko: 근로기준법 제23조 제1항
+    - en: Relief procedure and deadlines
+      ko: 구제 절차와 단계별 기한
+    - en: Mobile answer, 21 Nov 2026. Excerpts omit Articles 26, 27, 28, 30, 31 and 33.
+      ko: 2026.11.21 모바일 답변 발췌. 제26, 27, 28, 30, 31, 33조 인용 생략.
+  speakerNotes:
+    - en: I designed retrieval for legalQ, a public service for searching Korean statutes. The person asking about dismissal never names a statute. The first part of the answer identifies the Labor Standards Act, gives its promulgation and effective dates and links to the source. The reader can then check the wording of Article 23, paragraph 1.
+      ko: 국가 법령정보 검색 서비스 legalQ에서 제가 맡은 일은 일상어로 쓴 질문과 법령 원문을 연결하는 것이었습니다. 이 질문에는 법령명도 조문 번호도 없습니다. legalQ는 먼저 근로기준법을 찾아 공포일과 시행일, 출처를 표시합니다. 이어서 제23조 제1항을 그대로 인용해 질문자가 해고 사유에 관한 문구를 직접 읽을 수 있게 했습니다.
+    - en: The same answer also quotes Articles 26, 27, 28, 30, 31 and 33. It then groups the steps and deadlines in a table. The text of the law stays separate from this summary so readers can tell which words came from the statute.
+      ko: 같은 답변에서 제26, 27, 28, 30, 31, 33조까지 인용한 뒤 구제 신청부터 재심과 소송까지 단계별로 기한을 정리했습니다. 법령 원문과 서비스가 작성한 절차 표를 구분해 어느 문장이 실제 조문인지 알 수 있게 했습니다.
+    - en: I designed the retrieval system and the rules for quoting evidence. The agent preserves article and paragraph numbers, separates the explanation from the quotation and points back to the source. The screenshots document a beta response captured on 21 November 2026.
+      ko: 저는 검색 구조와 인용 규칙을 설계했습니다. 조문은 조·항 번호를 보존하고, 설명과 구분해 인용한 뒤 출처로 돌아갈 수 있게 했습니다. 화면은 개발 기간 이후인 2026년 11월 21일에 기록한 베타 서비스의 답변입니다.
   links:
     - label:
-        en: Full answer and retrieval flow
+        en: Answer excerpts and search paths
         ko: 답변 화면과 검색 흐름도
       href: https://sguys99.github.io/work/legal-agentic-rag/
     - label:
@@ -395,57 +404,78 @@ p08:
     en: legalQ statute search agent
     ko: 법령 검색 에이전트 legalQ(리걸큐)
   caption:
-    en: The agent selects a search method based on six types of questions
-    ko: 질문 의도 여섯 가지에 따라 의미 검색과 법령 저장소 조회를 구분
+    en: One agent routes six types of questions and checks the latest text for questions about current law
+    ko: 단일 에이전트가 질문을 여섯 가지로 분류하고 현행법을 물으면 저장소의 최신 원문과 대조
   body:
     - en: ML Engineer   /   Mar – Jun 2026   /   Public beta
       ko: ML 엔지니어   /   2026.03 – 2026.06   /   베타 공개
-    - en: Use hybrid search for everyday descriptions. If a question asks about recent changes, verify the latest file via MCP before quoting it.
-      ko: 일상어로는 관련 조문을 찾고 최신성 확인이 필요하면 MCP로 저장소의 현행 원문 대조. 검색이 빗나가면 키워드로 재검색.
-    - en: Reindexed statutes by article and paragraph. Revised the prompt six times to handle follow-ups, dates and exact citations.
-      ko: 조·항 단위로 다시 색인하고 시스템 프롬프트를 여섯 차례 개선. 후속 질문과 시점 비교, 조문 인용 규칙 반영.
-    - en: Expanded coverage from 12 statutes to about 3,046 in the repository. Released a public beta with quotations, sources and a disclaimer.
-      ko: 초기 색인의 법령 12개에서 당시 저장소 약 3,046개로 검색 범위 확대. 원문, 출처, 면책 문구를 담아 베타 공개.
+    - en: A 1,000-character cut could split an article. I reindexed by article and paragraph, keeping the statute name and article number with the text.
+      ko: 1,000자 경계에서 잘린 조문을 읽으려면 인접 청크까지 추가 조회 필요. 법령명과 조문 번호를 붙여 조·항 단위로 재적재.
+    - en: Expanded the index from 12 statutes to about 3,046. Revised the prompt six times to handle follow-ups and reject personal data.
+      ko: 초기 법령 12개에서 당시 저장소 전체 약 3,046개로 검색 범위 확대. 후속 질문 처리와 개인정보 입력 거절을 포함해 프롬프트를 여섯 차례 개선.
   visual:
-    - en: Meaning
-      ko: 의미 검색
-    - en: Vector search + BM25
-      ko: 벡터 검색 + BM25
-    - en: Check current text if needed
-      ko: 필요시 현행 원문 대조
+    - en: Everyday language
+      ko: 일상어 질문
+    - en: Unfair dismissal
+      ko: 부당해고 구제
+    - en: Seahorse
+      ko: Seahorse
+    - en: Dense/BM25 hybrid
+      ko: Dense/BM25 하이브리드
+    - en: Matching article
+      ko: 관련 조문 발견
+    - en: Labor Standards Act, Art. 23
+      ko: 근로기준법 제23조
+    - en: If asked about current law
+      ko: 현행 여부를 물으면
+    - en: GitHub MCP
+      ko: GitHub MCP
+    - en: Lookup by article number
+      ko: 조문 번호로 직접 조회
+    - en: Verify the text in legalize-kr
+      ko: legalize-kr 원문 대조
+    - en: kr/근로기준법/법률.md
+      ko: kr/근로기준법/법률.md
+    - en: Quote and cite
+      ko: 원문과 출처 인용
+    - en: Search paths by intent
+      ko: 의도별 조회 경로
     - en: Article number
-      ko: 조문 검색
-    - en: Open the statute file
-      ko: 법령 파일 직접 조회
-    - en: Locate article and paragraph
-      ko: 조·항 번호로 원문 확인
+      ko: 조문 번호
+    - en: Go to the heading in the statute file
+      ko: 법령 파일에서 해당 조문 제목으로 이동
     - en: Amendments
       ko: 개정 이력
-    - en: Search addenda
-      ko: 부칙 검색
-    - en: Read addenda if incomplete
-      ko: 필요시 부칙 원문 분석
-    - en: Compare dates
+    - en: Search addenda, then read them if needed
+      ko: 부칙 검색 후 근거가 부족하면 부칙 원문 조회
+    - en: Two dates
       ko: 시점 간 비교
-    - en: Find two commits
-      ko: 두 시점의 변경 기록 선택
-    - en: Compare the two versions
-      ko: 개정 전후 조문 비교
-    - en: Compare laws
+    - en: Compare the text at two Git commits
+      ko: 두 시점의 Git 커밋에서 같은 조문 대조
+    - en: Two statutes
       ko: 법령 간 비교
-    - en: Open each statute
-      ko: 법령별 파일 조회
-    - en: Match relevant provisions
-      ko: 대응 조문 비교
+    - en: Read corresponding articles in each file
+      ko: 법령별 파일에서 대응하는 조문 비교
     - en: Statistics
       ko: 통계
-    - en: Search metadata
-      ko: 법령 메타데이터 조회
-    - en: Estimate counts by category
-      ko: 조건별 건수 추정
+    - en: Estimate counts from file metadata
+      ko: 파일 메타데이터로 조건별 건수 추정
+    - en: 1,000 characters
+      ko: 1,000자 기준
+    - en: Article boundaries
+      ko: 조·항 기준
+  speakerNotes:
+    - en: For an everyday question, Seahorse combines similarity in meaning with BM25 keyword matches. If the results miss the topic, the agent retries with keywords in the repository. A question about current law triggers a separate check of the latest file because the index can lag behind amendments.
+      ko: 일상어 질문은 Seahorse에서 의미가 비슷한 문장과 BM25 키워드 점수를 함께 봅니다. 결과가 빗나가면 저장소에서 키워드로 다시 찾습니다. 색인 갱신이 개정보다 늦을 수 있어 “현행법상”이나 “최근”이라는 표현이 있으면 최신 파일을 다시 읽습니다.
+    - en: The prompt includes the repository layout. Given the statute and article number, the agent can open kr/근로기준법/법률.md and find the heading for Article 23 directly. A question about when a change took effect calls for the addenda. Comparing the wording on two dates requires two versions of the file.
+      ko: 시스템 프롬프트에 저장소의 폴더 구조와 파일명 규칙을 넣었습니다. 법령명과 조문 번호가 있으면 kr/근로기준법/법률.md에서 제23조 제목으로 바로 갑니다. 개정 시행일을 물으면 부칙을 찾고, 두 시점의 문구 차이를 물으면 각각의 커밋에서 같은 조문을 꺼내 대조합니다.
+    - en: The original 1,000-character chunks could separate part of an article from its heading or combine several short articles. I changed the unit of retrieval to the article or paragraph and attached identifiers to the text. This keeps the citation together but requires a parser and a fresh index after amendments.
+      ko: 기존에는 1,000자 경계에서 제목과 본문이 갈라지거나 짧은 조문 여러 개가 한 청크에 섞였습니다. 조·항 단위로 나누고 법령명과 조문 번호를 함께 저장해 인용할 단위로 찾게 했습니다. 대신 법령이 바뀔 때마다 파서를 관리하고 색인을 갱신해야 합니다.
+    - en: I kept the routing rules in a single agent to avoid extra calls on straightforward lookups. The tradeoff was a longer prompt. Across six revisions I added rules for follow-up questions, revision history and personal data. The count of about 3,046 describes coverage at the time of the project.
+      ko: 단순한 조문 조회에 여러 에이전트를 호출하지 않도록 한 에이전트의 프롬프트에서 경로를 고르게 했습니다. 대신 예외를 추가할수록 프롬프트가 길어졌습니다. 여섯 차례에 걸쳐 후속 질문과 개정 이력 조회, 개인정보 입력 거절 규칙을 다듬었습니다. 약 3,046개는 프로젝트 당시 검색할 수 있던 법령 수입니다.
   links:
     - label:
-        en: Full answer and retrieval flow
+        en: Answer excerpts and search paths
         ko: 답변 화면과 검색 흐름도
       href: https://sguys99.github.io/work/legal-agentic-rag/
     - label:

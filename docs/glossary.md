@@ -211,6 +211,8 @@
 | appendix table | 별표 | 별지와 부표 포함 |
 | revision history | 개정 이력 | |
 | verbatim quote | 원문 인용 | |
+| Labor Standards Act | 근로기준법 | legalQ 답변 화면에 인용된 법률 |
+| unfair dismissal | 부당해고 | legalQ 실서비스 질문의 표현 |
 | National Law Information Center | 국가법령정보센터 | law.go.kr |
 | system prompt | 시스템 프롬프트 | |
 | intent routing / intent | 의도 라우팅 / 의도 | 질문 의도에 따라 조회 경로를 고르는 규칙 |
