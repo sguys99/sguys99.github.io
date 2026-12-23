@@ -66,6 +66,8 @@
 
 - [ ] [포트폴리오 호환성 확인](portfolio-plan.md#6-검수와-전달). 별도 PC의 PowerPoint에서 제목과 차트 도형을 편집하고 저장한 뒤 다시 열어 확인한다.
 
+- [x] [포트폴리오 삼성전자 SCM 09–10쪽](portfolio-plan.md#6-검수와-전달) (2026-12-23). 제안서 삽화, 가상 주별 조회 예시, 에이전트 분기와 BI 검증, 평가 결과와 발표자 노트를 반영했다. 8개 덱에서 차트와 도형을 PowerPoint로 편집해 확인했다. 비교본은 `docs/private/portfolio/20-scm/index.html`, 국영문 상세 해설은 같은 폴더의 `scm-ko.html`과 `scm-en.html`에 있다.
+
 - [x] [포트폴리오 legalQ 07–08쪽](portfolio-plan.md#6-검수와-전달) (2026-12-22). 국영문 E/F/G/H에 실서비스 화면과 검색 경로, 조·항 단위 색인 비교, 발표자 노트를 반영했다. 8개 덱을 PowerPoint에서 편집해 확인했다. 비교본은 `docs/private/portfolio/19-legalq/index.html`에서 열고 상세 도식 5개와 실제 답변은 같은 폴더의 `legalq-ko.html`과 `legalq-en.html`에서 읽는다.
 
 - [x] [포트폴리오 표지와 GenP 04–06쪽](portfolio-plan.md#6-검수와-전달) (2026-12-22). E/F/G/H 국영문 표지와 제작 소스에서 인물 사진을 제외했다. GenP 실물 자료 6장과 제어, 평가, 안전 도식과 발표자 노트를 넣었다. 8개 덱을 PowerPoint에서 편집해 확인했다. 비공개 비교본과 도식 7개를 담은 해설본은 `docs/private/portfolio/18-genp/index.html`에서 연다.
