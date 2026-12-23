@@ -281,6 +281,8 @@
 | query rewrite | 질의 재작성 | |
 | fine-tuning / fine-tuned | 파인튜닝 | |
 | evaluation set | 평가셋 | |
+| grouping interval | 집계 단위 | SCM 주별 조회 사례의 시간 단위 |
+| planned quantity | 계획 수량 | SCM 계획 담당자의 조회 지표 |
 | SQL generation accuracy | SQL 생성 정확도 | SCM 평가셋 기준. 응답 전체의 정확도와 구분 |
 | average response time | 평균 응답 시간 | 상담 서비스는 비교한 두 버전과 초 단위를 함께 표기 |
 | Reconstructed example | 재구성 화면 | 실제 대화나 업무 데이터 대신 가상 사례로 설명할 때 사용. 실측값과 구분 |
