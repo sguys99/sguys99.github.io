@@ -640,34 +640,47 @@ p11:
     en: Samsung Electronics online support
     ko: 삼성전자 온라인 상담
   caption:
-    en: One set of 18 scenarios guides product recommendations across three channels
-    ko: 매장과 온라인몰, 상담원이 같은 기준으로 제품을 추천하도록 응대 시나리오 18개 정의
+    en: Defined 18 scenarios so store staff, the online shop and support agents could give consistent advice
+    ko: 매장과 온라인몰, 상담원이 같은 기준으로 제품을 추천하도록 응대 시나리오 18개 설계
   body:
     - en: PwC Consulting   /   Project lead   /   Dec 2024 – Feb 2025   /   Handed over to operations
       ko: PwC 컨설팅   /   프로젝트 총괄   /   2024.12 – 2025.02   /   운영 이관 완료
-    - en: Customers asked about promotions and differences between products. Staff across stores, the online shop and support needed consistent answers.
-      ko: 제품 사양과 프로모션을 비교하는 고객에게 매장과 온라인몰, 상담원이 같은 근거로 즉시 답할 수 있는 구조 필요
-    - en: Led a team of about 30. Defined the data model, admin tools and 18 scenarios. Built the orchestrator, guardrails, predefined replies and prompt templates.
-      ko: 약 30명 규모의 프로젝트를 총괄하고 데이터 모델과 관리자 기능 정의. 오케스트레이터, 가드레일, 사전 정의 답변과 프롬프트 템플릿 직접 개발.
-    - en: Placed shared services behind an API gateway so new channels could reuse the same retrieval and response modules.
-      ko: API 게이트웨이 뒤에 공통 플랫폼을 두어 채널을 추가할 때 검색과 답변 모듈을 재사용하도록 설계
+    - en: Shoppers left to check reviews and prices. We connected all three channels to one API so staff could compare models and explain offers on the spot.
+      ko: 고객이 가격과 후기를 찾아 외부 사이트로 이동. 매장에서 제품 차이와 할인 혜택을 바로 설명할 수 있도록 세 채널의 상담 기능을 공통 API로 연결.
+    - en: Led a team of about 30. Defined the data model and admin tools. Built the orchestrator, guardrails, predefined replies and prompt templates.
+      ko: 약 30명 규모의 팀을 총괄하고 데이터 모델과 관리자 기능 설계. 오케스트레이터, 가드레일, 사전 답변 모듈과 프롬프트 템플릿 직접 개발.
   visual:
     - en: Reconstructed example
       ko: 재구성 화면
-    - en: Which laptop is easier to carry to class, A or B?
-      ko: 수업에 들고 다닐 노트북으로 A와 B 중 어느 쪽이 나을까요?
+    - en: “I carry my laptop to class every day. Should I choose A or B?”
+      ko: “매일 노트북을 들고 학교에 가요. A와 B 중 어느 쪽이 나을까요?”
     - en: Laptop A / 1.2 kg
       ko: 노트북 A / 1.2kg
     - en: Laptop B / 1.6 kg
       ko: 노트북 B / 1.6kg
-    - en: I’d recommend A. It weighs 400 g less than B.
-      ko: A를 추천합니다. B보다 400g 가볍습니다.
-    - en: A product comparison and recommendation using fictional specifications.
-      ko: 가상 사양으로 제품 비교와 추천
-    - en: Comparison criterion
-      ko: 비교 기준
-    - en: Portability / Weight
-      ko: 휴대성 / 무게
+    - en: “I’d pick A for the daily commute. At 1.2 kg, it’s 400 g lighter than B.”
+      ko: “매일 들고 다니신다면 A를 추천합니다. 무게가 1.2kg으로 B보다 400g 가볍습니다.”
+    - en: Project illustration / Search and response
+      ko: 프로젝트 삽화 / 검색과 답변
+    - en: Fictional specifications
+      ko: 가상 사양
+    - en: Portability
+      ko: 휴대성
+    - en: Weight
+      ko: 무게
+    - en: Recommendation
+      ko: 추천 근거
+    - en: 400 g
+      ko: 400g
+  speakerNotes:
+    - en: A customer comparing two laptops might leave the store to check a review and then visit the online shop only to pay. Another customer might have to call a different team to ask about delivery. We mapped those moments to 18 scenarios that staff could use across channels.
+      ko: 노트북 두 대를 비교하던 고객이 외부 사이트에서 후기를 찾고 구매할 때만 온라인몰로 돌아옵니다. 배송이 늦어지면 다시 다른 담당자를 찾아야 합니다. 이렇게 고객이 채널을 옮기는 지점을 기준으로 문의를 나누고 18개 응대 시나리오를 설계했습니다.
+    - en: In this fictional example, the customer wants to carry a laptop to class. That gives us a criterion for the comparison. We look up the weight of each model and show the 400 g difference. If the customer just asks which is better, the assistant first asks what matters to them.
+      ko: 가상의 상담에서 고객이 말한 “매일 노트북을 들고 학교에 가요”이 비교 기준을 정하는 단서입니다. 두 모델의 무게를 각각 조회하면 1.6kg에서 1.2kg을 뺀 400g이 추천 근거가 됩니다. 단순히 어느 쪽이 더 좋은지만 물으면 무엇을 중요하게 보는지 먼저 되묻습니다.
+    - en: I led a team of about 30, defined the data model and specified how administrators would review questions, replies and feedback. I built the orchestrator, guardrails, predefined replies and prompt templates. We exposed the same modules to store staff, the online shop and support agents through an API gateway.
+      ko: 약 30명 규모의 팀을 이끌며 데이터 모델과 관리자가 질문, 답변, 피드백을 확인하는 기능을 정의했습니다. 오케스트레이터와 가드레일, 사전 답변 모듈, 프롬프트 템플릿은 직접 개발했습니다. 매장과 온라인몰, 상담원 화면은 API 게이트웨이를 통해 같은 모듈을 호출합니다.
+    - en: A model name in a question may differ from the code in the catalog. We mapped the extracted name to a product code and a predefined database view so we could validate each lookup. Adding a new type of question also meant updating the mapping table.
+      ko: 고객이 부르는 모델명과 제품 목록에 등록된 코드가 다를 수 있습니다. 질문에서 추출한 이름을 제품 코드와 미리 정의한 View에 연결해 조회 조건을 검증했습니다. 새 유형의 질문이 들어오면 매핑 테이블도 갱신해야 했습니다.
   links:
     - label:
         en: Support architecture by version
@@ -683,46 +696,77 @@ p12:
     en: Samsung Electronics online support
     ko: 삼성전자 온라인 상담
   caption:
-    en: Parallel retrieval cut average response time from 10 seconds to 5
-    ko: 정형 데이터와 문서, 웹을 병렬로 검색해 평균 응답 시간을 10초에서 5초로 단축
+    en: Parallel search cut average response time from 10 seconds to 5
+    ko: 제품 사양과 문서, 웹을 병렬로 검색해 평균 응답 시간을 10초에서 5초로 단축
   body:
     - en: PwC Consulting   /   Project lead   /   Dec 2024 – Feb 2025   /   Handed over to operations
       ko: PwC 컨설팅   /   프로젝트 총괄   /   2024.12 – 2025.02   /   운영 이관 완료
-    - en: Split information requests into subqueries. Merge the three search results before composing the answer. Route frequent questions to predefined answers.
-      ko: 정보형 질문을 하위 질의로 분리해 세 검색 결과를 병합한 뒤 답변 생성. 자주 묻는 질문은 미리 작성한 답변으로 처리.
-    - en: Started with one pipeline. Added reranking, guardrails and requests for clarification in v2. Automated RAG evaluation with Ragas.
-      ko: 단일 조회로 시작해 2차에서 재순위화와 가드레일, 재질문 기능 추가. 3차에서 검색 병렬화. Ragas로 RAG 평가 자동화.
-    - en: Average response time fell from 10 s in v2 to 5 s in v3. Handed all 18 automated scenarios over to store and online operations teams.
-      ko: 2차 버전 평균 10초에서 3차 버전 평균 5초로 단축. 응대 시나리오 18개를 자동화하고 매장과 온라인몰 운영팀에 이관.
+    - en: A single query searched both specs and manuals. Irrelevant results sometimes displaced the key document.
+      ko: 제품 사양과 매뉴얼을 한 경로에서 조회하면서 관련 없는 자료가 섞이고 핵심 문서가 누락되는 문제 발생
+    - en: Split database and document search. Added reranking and clarification, but the extra steps slowed replies.
+      ko: 정형 조회와 문서 검색을 분리하고 재순위화와 재질문 도입. 처리 단계가 늘면서 응답 지연 발생.
+    - en: Checked product names, automated RAG checks with Ragas and handed 18 scenarios over to store and online teams.
+      ko: 제품명 검증 절차를 추가하고 Ragas로 RAG 평가 자동화. 응대 시나리오 18개를 매장과 온라인몰 운영팀에 이관.
   visual:
-    - en: Version 2
-      ko: 2차 버전
-    - en: Separate retrieval
-      ko: 조회 모듈 분리
-    - en: Database and docs
-      ko: 정형 데이터와 문서
-    - en: Rerank
-      ko: 재순위화
-    - en: Answer
-      ko: 답변
-    - en: 10 s
-      ko: 10초
-    - en: Version 3
-      ko: 3차 버전
-    - en: Split request
-      ko: 질문 분해
-    - en: Database
-      ko: 정형 데이터
-    - en: Documents
-      ko: 비정형 문서
-    - en: Web search
-      ko: 웹 검색
+    - en: Version 3 / Parallel processing
+      ko: 3차 / 병렬 처리
+    - en: Question
+      ko: 고객 질문
+    - en: Rewrite and split
+      ko: 재작성과 분해
+    - en: Subqueries
+      ko: 하위 질의
+    - en: Product codes
+      ko: 제품 코드 매핑
+    - en: Specs and prices
+      ko: 사양과 가격 조회
+    - en: Full question
+      ko: 원질의
+    - en: Manuals and web
+      ko: 매뉴얼과 웹 검색
+    - en: Product validation
+      ko: 제품 유효성 검증
+    - en: Response checks
+      ko: 답변 조건
+    - en: FAQs
+      ko: 자주 묻는 질문
+    - en: Guardrails
+      ko: 가드레일
     - en: Merge results
       ko: 결과 병합
-    - en: Answer
-      ko: 답변
+    - en: Reply or clarify
+      ko: 답변 또는 재질문
+    - en: Average response time
+      ko: 평균 응답 시간
+    - en: V2
+      ko: 2차
+    - en: 10 s
+      ko: 10초
+    - en: V3
+      ko: 3차
     - en: 5 s
       ko: 5초
+    - en: 50% lower LLM call cost
+      ko: LLM 호출 비용 50% 절감
+    - en: Served FAQs without calling the LLM.
+      ko: 자주 묻는 질문에 미리 작성한 답변 제공
+    - en: V1 / Single search
+      ko: 1차 / 통합 조회
+    - en: V2 / Separate searches
+      ko: 2차 / 조회 분리
+    - en: V3 / Parallel search and handover
+      ko: 3차 / 병렬 검색과 운영 이관
+  speakerNotes:
+    - en: The first version searched product data and manuals in one database. A specification lookup needs the right product code, while a question about usage needs the right passage. In the second version we kept product lookups in PostgreSQL and searched manuals and catalogs in Azure AI Search. We reranked the matches to bring the relevant passage to the top.
+      ko: 1차에서는 제품 정보와 매뉴얼을 한 데이터베이스에 넣었습니다. 무게를 비교하려면 제품 코드가 맞아야 하고 사용법을 설명하려면 매뉴얼에서 해당 문단을 찾아야 합니다. 2차에서는 제품 정보를 PostgreSQL에서 조회하고 매뉴얼과 카탈로그는 Azure AI Search로 검색한 뒤 관련성이 높은 문서부터 다시 정렬했습니다.
+    - en: The third version used a fixed workflow. The orchestrator checked the conversation history and language, then rewrote the question. For a comparison, it sent a subquery for each product to the database and kept the full question for document and web search. Searching the online shop helped cover new products missing from the manuals.
+      ko: 3차에서는 처리 순서를 미리 정했습니다. 오케스트레이터가 대화 이력과 언어를 확인하고 질문을 재작성합니다. 두 제품을 비교할 때는 모델별 하위 질의로 사양을 조회하고 원질의의 맥락을 유지한 채 문서와 웹을 검색합니다. 매뉴얼에 아직 없는 신제품은 온라인몰 검색으로 보완했습니다.
+    - en: Guardrails and predefined answers ran alongside retrieval. For a matching FAQ we returned the stored reply without generating text. For comparisons we checked the product name and merged the evidence. The response format depended on whether the customer needed a short fact, a comparison or a follow-up question.
+      ko: 검색과 동시에 가드레일을 적용하고 미리 등록한 답변이 있는지 확인했습니다. 자주 묻는 질문과 일치하면 LLM으로 문장을 생성하지 않고 저장된 답변을 반환했습니다. 제품 비교는 모델명을 확인한 뒤 검색 결과를 합쳤습니다. 단순 문의에는 짧게 답하고 비교 문의에는 차이를 설명하며 조건이 모호하면 되물었습니다.
+    - en: Average response time fell from 10 seconds in version 2 to 5 seconds in version 3. Serving predefined replies to frequent questions cut LLM call cost by 50%. These figures describe separate changes. We handed the service over to the teams running the stores and online shop.
+      ko: 평균 응답 시간은 2차 10초에서 3차 5초로 줄었습니다. LLM 호출 비용 50% 절감은 자주 묻는 질문에 미리 작성한 답변을 적용한 효과입니다. 두 수치는 각각 다른 변경의 결과입니다. 매장과 온라인몰 운영팀에 18개 시나리오를 적용한 서비스를 이관했습니다.
+    - en: I built automated RAG checks with Ragas. We also manually reviewed question and answer pairs. As the workflow grew, a wrong answer alone could not tell us whether retrieval had missed a document or generation had misread it. Evaluating those steps separately remained an area for improvement.
+      ko: Ragas로 RAG 평가를 자동화하는 프로그램을 작성했고 질문과 답변 쌍도 직접 검토했습니다. 처리 단계가 늘어나면서 최종 답변만으로는 검색에서 문서를 놓쳤는지, 생성 과정에서 내용을 잘못 읽었는지 구별하기 어려웠습니다. 검색과 답변 생성을 나누어 평가하는 일은 후속 과제로 남았습니다.
   links:
     - label:
         en: Support architecture by version

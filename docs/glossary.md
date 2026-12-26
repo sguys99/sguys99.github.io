@@ -284,6 +284,10 @@
 | grouping interval | 집계 단위 | SCM 주별 조회 사례의 시간 단위 |
 | planned quantity | 계획 수량 | SCM 계획 담당자의 조회 지표 |
 | SQL generation accuracy | SQL 생성 정확도 | SCM 평가셋 기준. 응답 전체의 정확도와 구분 |
+| response scenario | 응대 시나리오 | 문의 유형에 맞춘 검색과 답변 방식 |
+| product validation | 제품 유효성 검증 | 상담에서 제품명 확인 |
+| LLM call cost | LLM 호출 비용 | 온라인 상담의 자주 묻는 질문에 미리 작성한 답변을 적용한 효과 |
+| fictional specifications | 가상 사양 | 상담 예시에 사용한 제품 무게 |
 | average response time | 평균 응답 시간 | 상담 서비스는 비교한 두 버전과 초 단위를 함께 표기 |
 | Reconstructed example | 재구성 화면 | 실제 대화나 업무 데이터 대신 가상 사례로 설명할 때 사용. 실측값과 구분 |
 | entity extraction / code mapping | 엔티티 추출 / 코드 매핑 | |
