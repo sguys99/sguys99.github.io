@@ -33,7 +33,7 @@
 | 06 | [도슨트](../src/content/projects/docent-humanoid.md), [동선과 안전 채널](../src/content/diagrams/docent-humanoid.yaml), 착수보고 12–14, 17–18, 23–24쪽 | 네 단계의 안내와 비상정지를 별도로 그림. 고객, 방문객, 장소 단서 제외 |
 | 07–08 | [legalQ](../src/content/projects/legal-agentic-rag.md), [의도별 경로](../src/content/diagrams/legal-agentic-rag.yaml), legal의 시스템 프롬프트, 프로젝트 분석 3절과 Seahorse 재적재 문서 | 초기 색인과 전체 저장소의 차이를 표시. 다른 서비스의 비교 자료 제외 |
 | 09–10 | [SCM](../src/content/projects/samsung-scm-agent.md), [조회 흐름](../src/content/diagrams/samsung-scm-agent.yaml), 제안서 6쪽과 26쪽, service flow 1–5쪽, 인프라 3쪽, 경력 발표 자료 11–14쪽 | 구성도는 조회 순서에 사용. 모델과 달성치는 최종 프로젝트 기록 적용. 제안서 목표와 평가 결과 구분 |
-| 11–12 | [상담](../src/content/projects/samsung-consultation-assistant.md), [버전별 검색 구조](../src/content/diagrams/samsung-consultation-assistant.yaml), 프로젝트 개요 PDF 1, 3–6쪽, 경력 발표 자료 8–10쪽 | 버전마다 추가한 모듈과 평균 시간 비교. 표본 수나 부하 조건은 추정하지 않음 |
+| 11–12 | [상담](../src/content/projects/samsung-consultation-assistant.md), [버전별 검색 구조](../src/content/diagrams/samsung-consultation-assistant.yaml), 프로젝트 개요 PDF 1–6쪽, 프로젝트 회고와 삽화, 경력 발표 자료 8–10쪽 | 버전마다 추가한 모듈과 평균 시간 비교. 표본 수나 부하 조건은 추정하지 않음 |
 | 13 | [가격 예측](../src/content/projects/lotte-price-forecasting.md) 최종보고 6, 26, 35쪽, [재고 조합](../src/content/projects/lotte-inventory-blend-optimization.md) 최종보고 30–34쪽 | 가격 MAPE와 점도 MAPE를 구분. 믹싱 소요 시간과 조합 산출 건수 병기 |
 | 14 | [DGA](../src/content/projects/transformer-dga-anomaly-detection.md), [외관검사](../src/content/projects/visual-inspection-platform.md), 이상탐지 발표 22–24쪽, 경력 발표 자료 20쪽 | 원자료의 표본 불균형과 배포 환경을 각각 설명. 기간은 경력 원본 사용 |
 | 15 | [로드맵](../src/content/projects/lotte-ai-masterplan.md), [과제 선별도](../src/content/diagrams/lotte-ai-masterplan.yaml), 수행사례 5–9, 11, 16, 19쪽 | 선별 24건과 추가 기반 과제 2건 구별. 별도 추가된 LLM PoC를 초기 26건으로 집계하지 않음 |
@@ -69,8 +69,8 @@
 
 **2.4 삼성전자 온라인 상담 / 11–12**
 
-- **11 사용 장면.** 매장, 온라인몰, 상담원의 답변을 일치시키기 위해 약 30명 팀을 이끌고 시나리오 18개를 정의했다. 노트북 A와 B의 가상 무게 1.2kg과 1.6kg을 비교해 휴대성 기준으로 400g 가벼운 A를 추천하는 화면을 재구성한다. 오케스트레이터, 사전 정의 답변, 가드레일, 프롬프트 템플릿을 직접 개발했다.
-- **12 버전별 차이.** 단일 조회에서 정형과 비정형 검색을 분리하고 재순위화를 추가했다. 3차에는 하위 질의를 정형, 비정형, 웹 검색으로 병렬 처리한 뒤 병합한다. Ragas로 평가를 자동화했다. 평균 응답 시간은 2차 10초에서 3차 5초로 줄었고 18개 시나리오를 운영팀에 이관했다.
+- **11 사용 장면과 담당 범위.** 검색과 답변을 나타낸 프로젝트 삽화 옆에 고객이 외부에서 가격과 후기를 찾던 배경과 세 채널을 공통 API에 연결한 이유를 적었다. 약 30명 팀 총괄, 시나리오 18개 정의, 직접 개발한 모듈을 구분했다. 매일 노트북을 들고 등교하는 가상의 고객에게 두 모델의 무게 1.2kg과 1.6kg을 비교해 400g 가벼운 A를 추천한다.
+- **12 설계와 검증.** 통합 조회에서 핵심 문서를 놓친 문제와 조회 분리 후 생긴 응답 지연을 버전별로 설명한다. 3차에서 모델별 하위 질의로 제품 사양을 찾고, 원질의로 문서와 웹을 검색하면서 사전 답변과 가드레일도 확인한다. 평균 응답 시간은 2차 10초에서 3차 5초로 단축했다. 자주 묻는 질문에 미리 작성한 답변을 적용해 LLM 호출 비용을 50% 절감했다. Ragas 평가 자동화와 질문 및 답변 쌍의 수동 검토를 구분했다.
 
 ### 3–5. 산업용 머신러닝, 리더십, 사이드 프로젝트
 
@@ -99,13 +99,13 @@
 
 ## 6. 검수와 전달
 
-비공개 검토본은 `docs/private/portfolio/20-scm/`에 보관한다. `index.html`에서 09쪽부터 비교하고 각 폴더의 `portfolio-ko.pptx`와 `portfolio-en.pptx`를 편집한다. PDF는 파일명이 같다. `scm-ko.html`과 `scm-en.html`에는 SCM 삽화와 도식 5개를 실었다. `legalq-ko.html`과 `legalq-en.html`에는 실서비스 모바일 화면 2장과 도식 5개를 실었다. `genp-ko.html`과 `genp-en.html`은 이전 18-genp의 해설본이다. 이전 판의 승인 이력은 [목차 검토 기록](portfolio-outline.md)과 [작업 기록](tasks.md#backlog-공개-이후-검토)에 남겨 두었다.
+비공개 검토본은 `docs/private/portfolio/21-consultation/`에 보관한다. `index.html`에서 11쪽부터 비교하고 각 폴더의 `portfolio-ko.pptx`와 `portfolio-en.pptx`를 편집한다. PDF는 파일명이 같다. `consultation-ko.html`과 `consultation-en.html`에는 삽화, 제품 무게와 평균 응답 시간 차트, 고객 여정과 시스템 구성 등 공개 도식 4개를 실었다. `scm-ko.html`과 `scm-en.html`에는 SCM 삽화와 도식 5개를 실었다. `legalq-ko.html`과 `legalq-en.html`에는 실서비스 모바일 화면 2장과 도식 5개를 실었다. `genp-ko.html`과 `genp-en.html`은 이전 18-genp의 해설본이다. 이전 판의 승인 이력은 [목차 검토 기록](portfolio-outline.md)과 [작업 기록](tasks.md#backlog-공개-이후-검토)에 남겨 두었다.
 
 | 검사 | 개정판 확인 결과 |
 |---|---|
 | 원고와 탐색 | E/F/G/H 각 2개 언어, 21쪽씩 총 168쪽. 목차 항목 15개, 복귀 링크와 본문 링크, 프로젝트명과 상태, 공통 항목, 재구성 표시를 확인했다. |
-| 사진과 도식 | 09쪽에 제안서의 분석 삽화를 넣고 주별 차트와 10쪽의 세 가지 분기를 PowerPoint 개체로 그렸다. 19-legalq의 나머지 19쪽은 PPTX 슬라이드 XML과 PDF 텍스트가 일치한다. |
-| 공개 범위 | 표지와 제작 소스에 인물 사진이 없다. 8개 덱의 사진, 04–10쪽 발표자 노트, 고객사 표기, 숨긴 장과 외부 참조를 검사했다. 연구실 자료와 기종 사진은 비공개 검토용이다. |
-| 편집과 출력 | 8개 PPTX의 본문, 도식, 링크, 대비와 사진 겹침을 검사했다. Windows PowerPoint 16.0에서 09쪽 차트 막대와 10쪽의 제목과 도형을 수정하고 복사본을 다시 열어 확인했다. 별도 PC에서는 미검증이다. |
-| 해설본 | 국영문 각각 360px와 1440px의 라이트와 다크 모드에서 화면 너비, 이미지 로딩과 도식 참조를 확인했다. SCM의 주별 수량과 합계 전환은 360px, 768px, 1024px와 1440px에서 마우스와 키보드로 확인했다. 큰 도식은 그림 안에서 가로로 이동할 수 있다. |
+| 사진과 도식 | 11쪽 삽화는 원본에서 검색과 답변 부분을 표시했다. 무게 비교와 12쪽의 검색 경로, 응답 시간은 PowerPoint 개체로 그렸다. 20-scm의 나머지 19쪽은 PPTX 슬라이드 XML과 PDF 텍스트가 일치한다. |
+| 공개 범위 | 표지에 인물이 없고 제작 소스에 프로필 사진이 없다. 8개 덱의 사진, 04–12쪽 발표자 노트, 고객사 표기, 숨긴 장과 외부 참조를 검사했다. 연구실 자료와 기종 사진은 비공개 검토용이다. |
+| 편집과 출력 | 8개 PPTX의 본문, 도식, 링크, 대비와 사진 겹침을 검사했다. Windows PowerPoint 16.0에서 11쪽 무게 막대와 12쪽의 제목과 응답 시간 막대을 수정하고 복사본을 다시 열어 확인했다. 별도 PC에서는 미검증이다. |
+| 해설본 | 국영문 각각 360px와 1440px의 라이트와 다크 모드에서 화면 너비, 이미지 로딩과 도식 참조를 확인했다. 상담 예시의 사양과 추천 근거 전환, 도식 확대는 360px, 768px, 1024px와 1440px에서 마우스와 키보드로 확인했다. 큰 도식은 그림 안에서 가로로 이동할 수 있다. |
 | 재생성 | F 국영문판을 별도 폴더에서 다시 생성했다. PPTX는 생성 시각이 들어가는 문서 속성을 제외하고 일치했고 PDF 텍스트와 줄바꿈, HTML 해설본도 일치했다. |
