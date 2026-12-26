@@ -66,6 +66,8 @@
 
 - [ ] [포트폴리오 호환성 확인](portfolio-plan.md#6-검수와-전달). 별도 PC의 PowerPoint에서 제목과 차트 도형을 편집하고 저장한 뒤 다시 열어 확인한다.
 
+- [x] [포트폴리오 삼성전자 온라인 상담 11–15쪽](portfolio-plan.md#6-검수와-전달) (2026-12-26). 이전 2쪽을 대체했다. 국영문 5쪽에 공개 사례의 7개 절, 프로젝트 원문 질문, 고객 여정, 버전별 개선, 주요 결정, 아키텍처, 1~3차 서비스 흐름과 성과를 반영했다. `docs/private/portfolio/22-consultation/`에 상담 전용 파일 4개와 전체 24쪽 비교본을 보관한다.
+
 - [x] [포트폴리오 삼성전자 온라인 상담 11–12쪽](portfolio-plan.md#6-검수와-전달) (2026-12-26). 프로젝트 삽화, 가상 제품 추천 사례, 병렬 검색 구조와 버전별 변경 이유를 국영문으로 작성했다. 응답 시간과 호출 비용을 구분하고 발표자 노트에 자동 평가와 수동 검토의 범위를 적었다. 8개 덱의 비교본은 `docs/private/portfolio/21-consultation/index.html`, 국영문 해설은 같은 폴더의 `consultation-ko.html`과 `consultation-en.html`에 있다.
 
 - [x] [포트폴리오 삼성전자 SCM 09–10쪽](portfolio-plan.md#6-검수와-전달) (2026-12-23). 제안서 삽화, 가상 주별 조회 예시, 에이전트 분기와 BI 검증, 평가 결과와 발표자 노트를 반영했다. 8개 덱에서 차트와 도형을 PowerPoint로 편집해 확인했다. 비교본은 `docs/private/portfolio/20-scm/index.html`, 국영문 상세 해설은 같은 폴더의 `scm-ko.html`과 `scm-en.html`에 있다.
