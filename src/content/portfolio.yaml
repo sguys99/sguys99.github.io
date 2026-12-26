@@ -62,43 +62,43 @@ p02:
     - label:
         en: Samsung Electronics online support
         ko: 삼성전자 온라인 상담
-      href: '#p11'
+      href: '#p14'
     - label:
         en: Purchasing and production planning
         ko: 구매와 생산 계획
-      href: '#p16'
+      href: '#p19'
     - label:
         en: Diagnostics and inspection
         ko: 설비 진단과 검사
-      href: '#p17'
+      href: '#p20'
     - label:
         en: Technical leadership and consulting
         ko: 기술 리더십과 컨설팅
-      href: '#p18'
+      href: '#p21'
     - label:
         en: Knowledge and publishing
         ko: 지식 관리와 발행
-      href: '#p19'
+      href: '#p22'
     - label:
         en: Development and learning
         ko: 개발과 학습
-      href: '#p20'
+      href: '#p23'
     - label:
         en: Communities, games and daily life
         ko: 커뮤니티와 게임, 생활 앱
-      href: '#p21'
+      href: '#p24'
     - label:
         en: Research and intellectual property
         ko: 연구와 지식재산
-      href: '#p22'
+      href: '#p25'
     - label:
         en: Teaching and background
         ko: 지식 공유와 이력
-      href: '#p23'
+      href: '#p26'
     - label:
         en: Contact
         ko: 연락처
-      href: '#p24'
+      href: '#p27'
 
 p03:
   title:
@@ -139,7 +139,7 @@ p03:
     - label:
         en: Industrial ML
         ko: 산업용 머신러닝
-      href: '#p16'
+      href: '#p19'
     - label:
         en: Contents
         ko: 목차
@@ -488,66 +488,76 @@ p09:
     en: Samsung Electronics SCM queries
     ko: 삼성전자 SCM 조회
   caption:
-    en: Planners ask for weekly quantities and see the chart without waiting for a SQL specialist
-    ko: 계획 담당자가 SQL 전문가의 회신을 기다리지 않고 자연어로 제품별 주간 계획을 직접 조회
+    en: Planners could ask for sales figures, work guidance and market updates
+    ko: 계획 담당자가 자연어로 실적을 조회하고 업무 지침과 시황까지 검색
   body:
     - en: PwC Consulting   /   Project lead   /   Feb – Aug 2025   /   Deployed
       ko: PwC 컨설팅   /   프로젝트 총괄   /   2025.02 – 2025.08   /   배포 완료
-    - en: Planners relied on SQL specialists for routine checks. They can now name a product and a time range in a question and read the weekly plan from a chart.
-      ko: 공급망 관리(SCM) 담당자가 수량을 확인할 때마다 테이블 구조를 아는 전문가에게 조회 의뢰. 제품과 기간을 일상어로 입력해 차트로 바로 확인하도록 개선.
-    - en: Led a team of seven and designed how three agents work together. Built the query pipeline and fine-tuning scripts, prepared training data, and managed deployment.
-      ko: 7명 규모의 프로젝트를 총괄하고 에이전트 세 개의 역할과 연계 방식 설계. 조회 파이프라인, 학습 데이터셋과 파인튜닝 스크립트를 직접 개발하고 서비스 배포 관리.
+    - en: Supply chain planners needed sales figures, a way to interpret them and guidance on what to check next.
+      ko: 공급망 관리(SCM) 담당자는 실적이 달라지면 원인을 찾고 다음에 점검할 항목을 결정
+    - en: Even a routine lookup had to wait for someone who knew the tables and could write SQL.
+      ko: 단순 조회도 테이블 구조와 SQL을 아는 전문가에게 의뢰
+    - en: Instructions were scattered across manuals and colleagues’ experience.
+      ko: 여러 문서와 담당자 개인의 경험에 흩어진 업무 절차와 노하우
+    - en: Planners collected news, financial indices and transport data by hand to investigate changes.
+      ko: 실적 변동의 원인을 찾으려 뉴스, 금융 지수, 운송 정보를 일일이 수집하면서 분석 지연
+    - en: The division and month narrow the search. Sales is the measure the BI engine uses for the report.
+      ko: 사업부와 월은 조회 범위를 정하는 조건이고, 매출 실적은 BI 엔진이 보고서에 표시할 지표
   visual:
-    - en: Reconstructed example
-      ko: 재구성 화면
-    - en: How many units of Product A are planned for each of the next three weeks?
-      ko: 앞으로 3주간 제품 A의 주별 계획 수량은 얼마인가요?
-    - en: Week 1 / 120 units
-      ko: 1주 차 / 120개
-    - en: Week 2 / 180 units
-      ko: 2주 차 / 180개
-    - en: Week 3 / 150 units
-      ko: 3주 차 / 150개
-    - en: Illustration from the proposal
-      ko: 제안서의 분석 예시 삽화
-    - en: Product
-      ko: 제품
-    - en: Product A
-      ko: 제품 A
+    - en: A planner’s daily checks
+      ko: 계획 담당자의 일상 업무
+    - en: Data access
+      ko: 데이터 조회
+    - en: Work guidance
+      ko: 업무 가이드
+    - en: Market context
+      ko: 외부 시황
+    - en: Analysis illustration from the proposal
+      ko: 제안서의 분석 삽화
+    - en: Single-view query from the proposal, p. 6
+      ko: 단일 조회 예시 / 제안서 6쪽
+    - en: “Show me August sales for Division A.”
+      ko: “A 사업부의 8월 매출 실적을 보여줘”
+    - en: Division
+      ko: 조직
+    - en: Division A
+      ko: A 사업부
     - en: Period
       ko: 기간
-    - en: Next three weeks
-      ko: 앞으로 3주
-    - en: Grouping interval
-      ko: 집계 단위
-    - en: Weekly
-      ko: 주별
+    - en: August
+      ko: 8월
     - en: Measure
       ko: 지표
-    - en: Planned quantity
-      ko: 계획 수량
-    - en: Fictional data
-      ko: 가상 데이터
-    - en: Three-week total
-      ko: 3주 합계
-    - en: 450 units
-      ko: 450개
-    - en: Week 2 has the highest planned quantity.
-      ko: 계획 수량이 가장 많은 시점은 2주 차
+    - en: Sales
+      ko: 매출 실적
+    - en: Identify the view
+      ko: View 식별
+    - en: Map the conditions
+      ko: 조건 매핑
+    - en: BI engine
+      ko: BI 엔진
+    - en: Table or chart
+      ko: 표 또는 차트
+    - en: Select the sales report
+      ko: 매출 보고서 선택
+    - en: Use field values
+      ko: 필드 값으로 변환
+    - en: Query and calculate
+      ko: 조회와 연산
+    - en: Check the figures
+      ko: 실적 확인
   speakerNotes:
-    - en: A planner used to send a question to someone who knew the database schema and could write SQL. Even a routine weekly check depended on that person’s response. I designed the workflow so that the planner could choose a product and a period in the question and read the result as a chart.
-      ko: 계획 담당자가 매주 수량을 확인하려면 테이블 구조를 알고 SQL을 작성할 수 있는 사람에게 요청해야 했습니다. 저는 담당자가 질문에 제품과 기간을 적으면 직접 결과를 확인할 수 있도록 조회 과정을 설계했습니다.
-    - en: The question contains two different time instructions. “Next three weeks” sets the date range. “Each week” sets the grouping interval. A total of 450 units alone would hide the peak of 180 in week two. The question and all three quantities are illustrative.
-      ko: 이 질문에는 시간에 관한 조건이 두 개 있습니다. “앞으로 3주”는 어디까지 조회할지를 정하고, “주별”은 결과를 어떤 단위로 나눌지 정합니다. 합계 450개만 보여주면 2주 차에 180개로 가장 많다는 사실이 보이지 않습니다. 질문과 수량은 설명을 위해 만든 예시입니다.
-    - en: I led the seven-person team and defined how the orchestrator rewrites a question, selects an agent, and assembles the response. I implemented the data-query pipeline and prepared the training set and scripts. The AI Advisor retrieves work guides and reranks the passages. The external information agent searches market data and processes the results before generation.
-      ko: 7명 팀을 이끌며 오케스트레이터가 질문을 재작성하고 담당 에이전트를 선택한 뒤 답변을 구성하는 방식을 정했습니다. 그중 데이터 조회 파이프라인과 학습 데이터셋, 학습 스크립트는 제가 직접 만들었습니다. 업무 지원 에이전트는 가이드를 검색해 관련 문단의 순위를 다시 매기고, 외부 정보 에이전트는 시황 자료를 검색해 답변에 쓸 결과를 정리합니다.
-    - en: I separated development and production and defined the CI/CD branch strategy. Changes deployed automatically in development. In production, we reviewed the pull request before a manual release. This gave reviewers a chance to check the change at the cost of a longer release cycle.
-      ko: 개발 환경과 운영 환경을 분리하고 CI/CD 브랜치 전략을 정했습니다. 개발계에는 변경 사항을 자동으로 배포했습니다. 운영계에는 팀에서 코드 변경 요청을 검토한 뒤 수동으로 배포했습니다. 운영 반영까지 시간이 더 걸리지만 배포 전에 변경 내용을 확인할 수 있었습니다.
+    - en: A planner looking into a change in sales had three separate jobs. Getting the figures took a request to a SQL specialist. Interpreting them meant finding a procedure and checking news and transport data separately.
+      ko: 계획 담당자는 실적이 달라지면 먼저 숫자를 확인해야 합니다. 그때마다 SQL 전문가에게 조회를 부탁하고, 결과가 오면 업무 지침을 찾아 뉴스나 운송 정보와 대조해야 했습니다.
+    - en: The question and the illustration come from page 6 of the project proposal. The example specifies a division and a month but gives no sales figure. The diagram follows those inputs through to a report.
+      ko: 질문과 삽화는 제안서 6쪽에서 가져왔습니다. 질문에는 사업부와 월이 들어 있습니다. 실제 매출액은 제시되지 않아 조회 조건을 어떻게 해석하고 보고서로 전달하는지까지만 표시했습니다.
+    - en: I designed the service around the kind of evidence a planner needs. A sales question needs structured records. A procedure calls for internal documents. Market questions need external sources.
+      ko: 저는 질문마다 답변의 근거가 어디에 있는지부터 구분했습니다. 실적은 정형 데이터에서 조회하고, 업무 절차는 내부 문서에서 찾고, 시황을 물으면 외부 자료를 검색하도록 설계했습니다.
   links:
     - label:
-        en: SCM service architecture
-        ko: SCM 시스템 구성도
-      href: https://sguys99.github.io/work/samsung-scm-agent/
+        en: Why planners needed direct access
+        ko: 계획 담당자의 업무와 문제
+      href: https://sguys99.github.io/work/samsung-scm-agent/#problem
     - label:
         en: Contents
         ko: 목차
@@ -558,84 +568,254 @@ p10:
     en: Samsung Electronics SCM queries
     ko: 삼성전자 SCM 조회
   caption:
-    en: The agent extracts the conditions. The BI engine validates them and runs the SQL.
-    ko: 조회 에이전트가 조건을 추출하고 BI 엔진이 검증한 뒤 SQL로 변환해 실행
+    en: A single logistics question calls for two views and a way to match their results
+    ko: 매출 증가 폭이 가장 큰 법인을 찾아 해당 법인의 물류현황과 연결
   body:
     - en: PwC Consulting   /   Project lead   /   Feb – Aug 2025   /   Deployed
       ko: PwC 컨설팅   /   프로젝트 총괄   /   2025.02 – 2025.08   /   배포 완료
-    - en: The agent passes a structured pseudo query to the BI engine. This keeps the production database out of the agent’s reach and limits queries to supported views.
-      ko: 에이전트의 운영 DB 직접 접근을 막기 위해 Pseudo Query로 조회 조건 전달. BI 엔진에서 검증할 수 있는 View로 조회 범위 제한.
-    - en: The model confused product and region codes even after prompt changes. I fine-tuned Qwen 8B for entity extraction and Text-to-SQL and used Llama 3.1 70B for answers.
-      ko: 제품과 지역 코드를 혼동하는 문제를 줄이기 위해 엔티티 추출과 Text-to-SQL용 Qwen 8B 파인튜닝. 답변 생성에는 Llama 3.1 70B 사용.
-    - en: Met the 95% target agreed at kickoff. Won the next phase for direct system integration and real-time external data.
-      ko: 착수 시 합의한 목표 95% 충족. 시스템 직접 연계와 실시간 외부 데이터 활용을 위한 2단계 고도화 수주.
+    - en: Led a team of seven and defined how the orchestrator routes questions to the data, guidance and market agents through A2A.
+      ko: 7명 규모 프로젝트를 총괄하고 오케스트레이터가 A2A로 데이터 조회, 업무 지원, 외부 정보 조회 에이전트를 연계하는 방식 설계
+    - en: Built the pipeline from view selection to pseudo query generation. Prepared the training set and wrote the Qwen 8B fine-tuning scripts.
+      ko: View 식별부터 코드 매핑과 Pseudo Query 생성까지 조회 파이프라인 직접 개발. Qwen 8B 학습 데이터셋 구축과 파인튜닝 스크립트 작성.
+    - en: Set up development and production environments, defined the CI/CD branch strategy and managed deployment and operations.
+      ko: 개발계와 운영계 환경을 구성하고 CI/CD 브랜치 전략 수립. 서비스 배포와 운영 관리.
+    - en: The sales query identifies which subsidiary to look up. The second result supplies its logistics details.
+      ko: 조회 대상을 정하는 조건은 매출 데이터에 있고, 질문자가 확인하려는 정보는 물류 데이터에 있어 두 View가 모두 필요
   visual:
-    - en: Orchestrator
-      ko: 오케스트레이터
-    - en: Rewrite and route
-      ko: 질의 재작성과 분류
-    - en: A2A
-      ko: A2A
-    - en: Data query
-      ko: 데이터 조회
-    - en: Identify view
-      ko: View 식별
-    - en: Extract entities
-      ko: 엔티티 추출
-    - en: Map codes
-      ko: 코드 매핑
-    - en: Pseudo query
-      ko: Pseudo Query
-    - en: BI engine
-      ko: BI 엔진
-    - en: Check and run SQL
-      ko: 검증과 SQL 실행
-    - en: Chart
-      ko: 차트
-    - en: AI Advisor
-      ko: 업무 지원
-    - en: Search work guides
-      ko: 업무 가이드 검색
-    - en: Rerank passages
-      ko: 문단 재순위화
-    - en: External information
-      ko: 외부 정보 조회
-    - en: Search market data
-      ko: 외부 시황 검색
-    - en: Process results
-      ko: 검색 결과 후처리
-    - en: Generate answer
-      ko: 답변 생성
-    - en: Llama 3.1 70B
-      ko: Llama 3.1 70B
-    - en: Qwen 8B
-      ko: Qwen 8B
-    - en: Qwen 8B
-      ko: Qwen 8B
-    - en: SQL generation accuracy on the evaluation set
-      ko: 평가셋 기준 SQL 생성 정확도
-    - en: 95%+
-      ko: 95% 이상
+    - en: Project leadership
+      ko: 총괄과 설계
+    - en: Query pipeline
+      ko: 직접 구현한 범위
+    - en: Deployment and operations
+      ko: 배포와 운영
+    - en: Multi-view query from the proposal, p. 26
+      ko: 복합 조회 예시 / 제안서 26쪽
+    - en: “Show me logistics for the subsidiary with the largest sales increase.”
+      ko: “매출 증가가 가장 높은 법인의 물류현황을 알려줘”
+    - en: “Which subsidiary had the largest sales increase?”
+      ko: “매출 증가가 가장 높은 법인을 알려줘”
+    - en: “Show logistics for the subsidiaries.”
+      ko: “법인들의 물류현황을 알려줘”
+    - en: Subsidiary sales view
+      ko: 법인 매출 View
+    - en: Subsidiary logistics view
+      ko: 법인 물류현황 View
+    - en: Compare sales growth by subsidiary
+      ko: 법인별 매출 증가 폭 비교
+    - en: Look up logistics by subsidiary
+      ko: 법인별 물류현황 조회
+    - en: Subsidiary with the largest increase
+      ko: 매출 증가가 가장 높은 법인
+    - en: Logistics records by subsidiary
+      ko: 법인별 물류 조회 결과
+    - en: Match the subsidiary and report its logistics status
+      ko: 법인을 기준으로 두 결과를 연결해 물류현황 제시
   speakerNotes:
-    - en: For Product A, the agent identifies a view that contains the planned quantity, extracts the product and dates, and maps the product name to a code. The pseudo query carries these conditions and the weekly grouping. The BI engine checks the request before generating and running SQL. It returns the quantities for the chart.
-      ko: 제품 A의 계획 수량을 담은 View를 식별한 뒤 질문에서 제품과 기간을 추출하고 제품명을 코드로 바꿉니다. 조회 조건과 주별 집계 단위를 Pseudo Query에 담아 BI 엔진으로 보냅니다. BI 엔진은 요청을 검증하고 SQL로 변환해 실행한 뒤 차트에 쓸 수량을 돌려줍니다.
-    - en: A specialist could write SQL for combinations the BI engine did not support. We accepted that limit to keep the agent away from the production database. The BI engine provided a point where we could validate a request before execution.
-      ko: 전문가가 직접 SQL을 쓰면 BI 엔진이 지원하지 않는 조합도 조회할 수 있습니다. 저희는 조회 범위가 좁아지는 점을 감수하고 BI 엔진을 거치도록 했습니다. 에이전트가 운영 DB에 접근하지 않아도 되고, 실행 전에 요청을 검증할 수 있기 때문입니다.
-    - en: The first model sometimes treated a region code as a product code. Prompt changes alone did not resolve the mix-ups. I built examples for the two tasks and fine-tuned Qwen 8B. We kept training and inference on separate servers and used Llama 3.1 70B for answer generation. This meant operating two models.
-      ko: 범용 모델은 지역 코드와 제품 코드를 혼동했고 프롬프트를 고치는 것만으로는 이 오류가 남았습니다. 엔티티 추출과 Text-to-SQL 학습 예시를 만들어 Qwen 8B를 파인튜닝했습니다. 학습 서버와 추론 서버를 분리하고 답변 생성에는 Llama 3.1 70B를 사용해 두 모델을 운영했습니다.
-    - en: At kickoff, we agreed to measure SQL generation against an evaluation set with a target of 95%. The team achieved at least 95% on that task. The metric covers SQL generation only. The follow-on contract covered direct integration with other systems and real-time external data.
-      ko: 착수 시 평가셋에서 SQL 생성 정확도 95%를 달성하는 것을 성공 기준으로 합의했고, 팀은 95% 이상을 달성했습니다. 이 수치는 SQL 생성만 평가한 결과입니다. 업무 안내나 외부 시황 답변은 평가 범위에 포함되지 않습니다. 이후 시스템 직접 연계와 실시간 외부 데이터 활용을 포함한 2단계 사업을 수주했습니다.
+    - en: I led the architecture and workflow design for the seven-person team. I also built the structured query path, including the dataset and scripts for fine-tuning. I was responsible for deployment and operations.
+      ko: 7명 팀에서 제가 총괄한 범위는 서비스 아키텍처, 에이전트 간 연계와 업무 흐름 설계였습니다. 정형 데이터 조회 파이프라인과 학습 데이터셋, 파인튜닝 스크립트는 직접 만들었고 배포와 운영도 맡았습니다.
+    - en: The proposal illustrates why a request about logistics may need sales data first. Looking only at the logistics view would miss the condition that selects the subsidiary. The two quoted subqueries are from the same example.
+      ko: 제안서 26쪽의 질문은 물류현황을 묻지만, 대상 법인을 정하려면 매출 증가 폭이 필요합니다. 물류 항목만 찾으면 어떤 법인의 현황을 보여줘야 할지 알 수 없습니다. 두 하위 질의도 같은 자료에서 인용했습니다.
+    - en: The sales view supplies the selection criterion. The logistics view supplies the requested detail. The final step matches them by subsidiary. This is a design example from the proposal, separate from the SQL accuracy evaluation.
+      ko: 매출 View에서 증가 폭이 가장 큰 법인을 찾습니다. 물류 View에서 법인별로 조회한 결과와 연결하면 질문에서 요구한 법인의 물류현황을 제시할 수 있습니다. 이 설계 예시는 SQL 생성 정확도를 측정한 평가셋과 구분했습니다.
   links:
     - label:
-        en: SCM service architecture
-        ko: SCM 시스템 구성도
-      href: https://sguys99.github.io/work/samsung-scm-agent/
+        en: How the query pipeline works
+        ko: 조회 파이프라인 설계
+      href: https://sguys99.github.io/work/samsung-scm-agent/#approach
     - label:
         en: Contents
         ko: 목차
       href: '#p02'
 
 p11:
+  title:
+    en: Samsung Electronics SCM queries
+    ko: 삼성전자 SCM 조회
+  caption:
+    en: The agent describes what to retrieve. The BI engine validates and executes the SQL.
+    ko: 에이전트가 조회 조건을 만들고 BI 엔진이 SQL을 검증하고 실행하는 구조
+  body:
+    - en: PwC Consulting   /   Project lead   /   Feb – Aug 2025   /   Deployed
+      ko: PwC 컨설팅   /   프로젝트 총괄   /   2025.02 – 2025.08   /   배포 완료
+    - en: The agent sends a pseudo query to the BI engine. The engine converts it to SQL and checks it before it reaches the SCM database.
+      ko: 에이전트가 만든 Pseudo Query를 BI 엔진이 SQL로 변환하고 검증한 뒤 SCM DB에서 실행
+    - en: Limited to queries the BI engine can express.
+      ko: BI 엔진이 표현할 수 있는 범위로 조회 제한
+    - en: General prompts confused entity codes. Fine-tuned Qwen 8B for extraction and query generation, and used Llama 3.1 70B to write answers.
+      ko: 범용 모델이 엔티티 코드를 혼동해 추출과 쿼리 생성에는 Qwen 8B를 파인튜닝하고 답변 생성에는 Llama 3.1 70B 사용
+    - en: Two models to serve and maintain.
+      ko: 모델 두 종의 서빙과 운영 부담
+    - en: Automated development deployments. Required a pull request review before each manual production release.
+      ko: 개발계에는 변경 사항을 자동 배포하고 운영계에는 코드 변경 요청(PR) 검토 후 수동 배포
+    - en: Longer lead time for production changes.
+      ko: 운영 반영까지 대기 시간 증가
+  visual:
+    - en: Where SQL runs
+      ko: SQL 실행 주체
+    - en: Model selection
+      ko: 모델별 역할
+    - en: Release process
+      ko: 배포 절차
+    - en: Trade-off
+      ko: 제약
+    - en: Service architecture
+      ko: 서비스 아키텍처
+  speakerNotes:
+    - en: The portal sends a question to the orchestrator. It rewrites the question, selects an agent and assembles the response. The data agent passes a structured description of the requested data to the BI engine.
+      ko: 포털로 받은 질문은 오케스트레이터가 다시 쓰고 에이전트에 전달합니다. 데이터 조회 에이전트가 어떤 지표를 어떤 조건으로 조회할지 정리하면 BI 엔진이 이를 실행 가능한 SQL로 바꿉니다.
+    - en: I kept generated queries away from the production database until the BI engine could check them. This choice gave us a validation step and limited the range of queries to what the BI engine supported.
+      ko: 모델이 만든 쿼리가 운영 DB에 바로 전달되지 않도록 검증 단계를 뒀습니다. 이 선택으로 실행 전에 조건을 확인할 수 있었고 조회 범위는 BI 엔진이 지원하는 표현으로 한정됐습니다.
+    - en: I separated training and inference for the fine-tuned model. Qwen 8B handles entity extraction and pseudo queries. Llama 3.1 70B rewrites questions, helps with routing and writes responses. This split adds a second model to operate.
+      ko: 파인튜닝한 Qwen 8B의 학습과 추론 서버를 분리했습니다. Qwen 8B는 엔티티를 추출하고 Pseudo Query를 생성합니다. Llama 3.1 70B는 질문 재작성, 라우팅과 답변 생성을 맡습니다. 두 모델을 따로 운영해야 하는 부담도 생겼습니다.
+  links:
+    - label:
+        en: Explore the architecture
+        ko: 서비스 아키텍처 원문
+      href: https://sguys99.github.io/work/samsung-scm-agent/#arch
+    - label:
+        en: Contents
+        ko: 목차
+      href: '#p02'
+
+p12:
+  title:
+    en: Samsung Electronics SCM queries
+    ko: 삼성전자 SCM 조회
+  caption:
+    en: The router sends each question to the source that can answer it
+    ko: 라우터가 질문에 따라 정형 데이터, 업무 문서, 외부 시황 중 조회할 대상을 선택
+  body:
+    - en: PwC Consulting   /   Project lead   /   Feb – Aug 2025   /   Deployed
+      ko: PwC 컨설팅   /   프로젝트 총괄   /   2025.02 – 2025.08   /   배포 완료
+    - en: The agent selects a view, extracts the measure and conditions, then maps names to codes. It checks user settings and access before forming the pseudo query.
+      ko: View에서 지표와 조건을 추출하고 명칭을 코드로 변환. 개인화 조건과 조회 권한을 확인한 뒤 Pseudo Query 생성.
+    - en: The AI Advisor retrieves passages from internal guides and reranks them before generating instructions.
+      ko: AI Advisor가 내부 가이드에서 관련 문단을 검색하고 질문과의 관련성에 따라 순위를 다시 매겨 업무 절차 안내
+    - en: The external agent searches market sources, processes the results and prepares an explanation.
+      ko: 시황 자료에서 뉴스, 금융 지수와 운송 정보를 검색하고 조회 결과를 정리해 답변 생성
+    - en: Filter registered questions by type, then rerank similar candidates and return the best match.
+      ko: 같은 유형의 등록 질문에서 유사한 후보를 찾고 재순위화해 가장 가까운 답변 한 건을 반환
+  visual:
+    - en: Structured records
+      ko: 정형 데이터 조회
+    - en: Internal guidance
+      ko: 업무 지원
+    - en: Market information
+      ko: 외부 정보 조회
+    - en: Predefined answers in the design
+      ko: 사전 정의 답변 설계
+    - en: Question type
+      ko: 질의 유형
+    - en: Similarity
+      ko: 유사도 검색
+    - en: Rerank
+      ko: 재순위화
+    - en: Top match
+      ko: 최상위 답변
+    - en: Request and response paths
+      ko: 질문에서 결과까지의 서비스 흐름
+  speakerNotes:
+    - en: Read the top row from the portal to the router. The three middle lanes show where a question can go. In the structured lane, view selection comes before entity extraction. Names become codes before the agent generates the pseudo query.
+      ko: 위쪽에서 포털부터 라우터까지 따라가면 질의 재작성과 임베딩을 거칩니다. 라우터 아래에는 세 에이전트가 있습니다. 정형 조회에서는 View부터 찾고 엔티티를 추출한 뒤 사람이 쓴 이름을 시스템의 코드에 맞춥니다.
+    - en: The left lane runs upward. For structured queries the BI engine converts the request, checks and runs the SQL, performs calculations and returns a table or chart. The guidance and external agents produce text from their own sources.
+      ko: 정형 조회는 아래에서 왼쪽으로 꺾인 화살표를 따라 위로 읽습니다. BI 엔진은 쿼리 변환과 검증, 실행, 연산을 맡고 포털에 표나 차트를 돌려줍니다. 업무 지원과 외부 정보 조회는 각각 검색한 자료를 바탕으로 설명을 작성합니다.
+    - en: The source design also describes a separate lookup for predefined answers. It filters by question type and uses embedding similarity to select candidates. A reranker picks one answer. This is a retrieval design, separate from SQL generation.
+      ko: 원본 서비스 흐름 자료에는 미리 등록한 답변을 찾는 절차도 있습니다. 같은 질문 유형에서 임베딩 유사도로 후보를 추린 뒤 재순위화해 한 건을 선택합니다. 이 경로는 SQL 생성과 별도로 설계했습니다.
+  links:
+    - label:
+        en: Explore the service flow
+        ko: 서비스 흐름 원문
+      href: https://sguys99.github.io/work/samsung-scm-agent/#flow
+    - label:
+        en: Contents
+        ko: 목차
+      href: '#p02'
+
+p13:
+  title:
+    en: Samsung Electronics SCM queries
+    ko: 삼성전자 SCM 조회
+  caption:
+    en: SQL generation accuracy reached at least 95% on the evaluation set
+    ko: 착수 때 합의한 평가셋 기준으로 SQL 생성 정확도 95% 이상 달성
+  body:
+    - en: PwC Consulting   /   Project lead   /   Feb – Aug 2025   /   Deployed
+      ko: PwC 컨설팅   /   프로젝트 총괄   /   2025.02 – 2025.08   /   배포 완료
+    - en: Prompts alone often mapped entity names to the wrong codes. Built the training set and scripts to fine-tune Qwen 8B on extraction and pseudo queries.
+      ko: 프롬프트만으로는 엔티티 이름과 코드를 자주 혼동해 엔티티 추출과 Pseudo Query 생성에 쓸 학습 데이터셋과 스크립트를 직접 제작
+    - en: The 95% target applied to SQL generation. The metric excludes guidance and market summaries.
+      ko: 평가셋의 질문을 SQL로 변환한 결과만 측정. 업무 가이드와 시황 답변은 평가 범위에서 제외.
+    - en: Planners could ask a question and inspect a chart without waiting for a specialist to send the figures.
+      ko: 계획 담당자가 SQL 전문가의 회신을 기다리지 않고 자연어로 질문해 조회 결과를 차트로 직접 확인
+    - en: Won the next phase for direct system integration and real-time external data.
+      ko: 시스템 직접 연계와 실시간 외부 데이터 활용을 포함한 2단계 고도화 수주
+  visual:
+    - en: Training and inference
+      ko: 학습과 추론
+    - en: Training examples
+      ko: 학습 데이터
+    - en: Entities and queries
+      ko: 엔티티와 쿼리
+    - en: Training server
+      ko: 학습 서버
+    - en: Fine-tune Qwen 8B
+      ko: Qwen 8B 파인튜닝
+    - en: Inference server
+      ko: 추론 서버
+    - en: Extract entities
+      ko: 엔티티 추출
+    - en: Generate pseudo queries
+      ko: Pseudo Query 생성
+    - en: Development and production
+      ko: 개발계와 운영계
+    - en: CI/CD
+      ko: CI/CD
+    - en: Auto deploy
+      ko: 자동 배포
+    - en: Development
+      ko: 개발계
+    - en: Test changes
+      ko: 변경 사항 검증
+    - en: PR review
+      ko: PR 검토
+    - en: Manual release
+      ko: 수동 배포
+    - en: Production
+      ko: 운영계
+    - en: Portal and BI engine
+      ko: 포털과 BI 엔진
+    - en: Orchestrator and models
+      ko: 오케스트레이터와 모델
+    - en: Evaluation set
+      ko: 평가셋
+    - en: SQL generation accuracy
+      ko: SQL 생성 정확도
+    - en: 95%+
+      ko: 95% 이상
+    - en: In use
+      ko: 업무 변화
+    - en: Phase 2 contract
+      ko: 후속 과제
+  speakerNotes:
+    - en: A report can use the right measure and still give the wrong answer if the entity code refers to another subsidiary. I prepared training examples and fine-tuned Qwen 8B for entity extraction and pseudo query generation.
+      ko: 지표를 올바르게 찾아도 다른 법인의 코드를 쓰면 엉뚱한 실적이 나옵니다. 이 문제를 줄이기 위해 학습 데이터를 준비하고 Qwen 8B를 엔티티 추출과 Pseudo Query 생성에 맞춰 파인튜닝했습니다.
+    - en: The training server and inference server have distinct roles. We tested changes in development through automated deployments. A pull request review preceded each manual release to production.
+      ko: 모델을 학습하는 서버와 실제 질의를 처리하는 추론 서버를 나눴습니다. 변경 사항은 개발계에 자동으로 배포해 검증하고, 운영계에는 PR 검토를 거쳐 수동으로 배포했습니다.
+    - en: We agreed on 95% SQL generation accuracy at kickoff and reached at least that threshold on the evaluation set. The figure measures generated SQL. It does not measure the quality of market analysis or the guidance agent’s answers.
+      ko: 착수 때 합의한 성공 기준은 SQL 생성 정확도 95%였고 평가셋에서 95% 이상을 달성했습니다. 이 수치는 생성한 SQL을 평가한 결과입니다. 시황 분석이나 업무 가이드의 답변 품질은 이 지표에 포함되지 않습니다.
+    - en: Planners could now access the figures and charts on their own. We won a second phase covering direct system integration and real-time external data. Those capabilities belong to the follow-on scope.
+      ko: 계획 담당자는 자연어로 묻고 차트를 직접 확인할 수 있게 됐습니다. 이후 시스템 직접 연계와 실시간 외부 데이터 활용을 위한 2단계 고도화 사업을 수주했습니다. 두 항목은 후속 사업의 범위입니다.
+  links:
+    - label:
+        en: Evaluation and follow-on work
+        ko: 평가 결과와 후속 과제
+      href: https://sguys99.github.io/work/samsung-scm-agent/#outcome
+    - label:
+        en: Contents
+        ko: 목차
+      href: '#p02'
+
+p14:
   title:
     en: Samsung Electronics online support
     ko: 삼성전자 온라인 상담
@@ -699,7 +879,7 @@ p11:
         ko: 목차
       href: '#p02'
 
-p12:
+p15:
   title:
     en: Samsung Electronics online support
     ko: 삼성전자 온라인 상담
@@ -755,7 +935,7 @@ p12:
         ko: 목차
       href: '#p02'
 
-p13:
+p16:
   title:
     en: Samsung Electronics online support
     ko: 삼성전자 온라인 상담
@@ -811,7 +991,7 @@ p13:
         ko: 목차
       href: '#p02'
 
-p14:
+p17:
   title:
     en: Samsung Electronics online support
     ko: 삼성전자 온라인 상담
@@ -937,7 +1117,7 @@ p14:
         ko: 목차
       href: '#p02'
 
-p15:
+p18:
   title:
     en: Samsung Electronics online support
     ko: 삼성전자 온라인 상담
@@ -1007,7 +1187,7 @@ p15:
         ko: 목차
       href: '#p02'
 
-p16:
+p19:
   title:
     en: Industrial machine learning
     ko: 산업용 머신러닝
@@ -1066,7 +1246,7 @@ p16:
         ko: 목차
       href: '#p02'
 
-p17:
+p20:
   title:
     en: Industrial machine learning
     ko: 산업용 머신러닝
@@ -1113,7 +1293,7 @@ p17:
         ko: 목차
       href: '#p02'
 
-p18:
+p21:
   title:
     en: Technical leadership and consulting
     ko: 기술 리더십과 컨설팅
@@ -1164,7 +1344,7 @@ p18:
         ko: 목차
       href: '#p02'
 
-p19:
+p22:
   title:
     en: Side projects
     ko: 사이드 프로젝트
@@ -1217,7 +1397,7 @@ p19:
         ko: 목차
       href: '#p02'
 
-p20:
+p23:
   title:
     en: Side projects
     ko: 사이드 프로젝트
@@ -1266,7 +1446,7 @@ p20:
         ko: 목차
       href: '#p02'
 
-p21:
+p24:
   title:
     en: Side projects
     ko: 사이드 프로젝트
@@ -1313,7 +1493,7 @@ p21:
         ko: 목차
       href: '#p02'
 
-p22:
+p25:
   title:
     en: Research and intellectual property
     ko: 연구와 지식재산
@@ -1364,7 +1544,7 @@ p22:
         ko: 목차
       href: '#p02'
 
-p23:
+p26:
   title:
     en: Teaching and background
     ko: 지식 공유와 이력
@@ -1403,7 +1583,7 @@ p23:
         ko: 목차
       href: '#p02'
 
-p24:
+p27:
   title:
     en: Contact
     ko: 연락처

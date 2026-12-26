@@ -283,6 +283,9 @@
 | evaluation set | 평가셋 | |
 | grouping interval | 집계 단위 | SCM 주별 조회 사례의 시간 단위 |
 | planned quantity | 계획 수량 | SCM 계획 담당자의 조회 지표 |
+| measure / dimension | 지표 / 분석 기준 | 매출 실적은 지표, 사업부와 기간은 분석 기준. 특정 값은 조회 조건 |
+| subquery | 하위 질의 | 복합 질문을 나눈 개별 질문 |
+| predefined answer | 사전 정의 답변 | 등록된 질문을 검색해 찾은 답변 |
 | SQL generation accuracy | SQL 생성 정확도 | SCM 평가셋 기준. 응답 전체의 정확도와 구분 |
 | customer journey | 고객 여정 | 제품 인지부터 재구매까지 고객이 이동하는 경로 |
 | touchpoint | 접점 | 고객이 매장, 온라인몰, 외부 채널 등에서 정보를 얻는 지점 |
