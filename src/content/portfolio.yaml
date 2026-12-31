@@ -44,108 +44,245 @@ p02:
         ko: 표지
       href: '#p01'
     - label:
-        en: Career summary and timeline
-        ko: 경력 요약과 경력 흐름
+        en: Career summary and core skills
+        ko: 경력 요약과 핵심 역량
       href: '#p03'
     - label:
         en: GenP humanoid product development
         ko: GenP 휴머노이드 제품 개발
-      href: '#p04'
+      href: '#p05'
     - label:
         en: legalQ search for Korean statutes
         ko: 국가 법령정보 검색 서비스 legalQ(리걸큐)
-      href: '#p09'
+      href: '#p10'
     - label:
         en: Samsung Electronics SCM queries
         ko: 삼성전자 SCM 조회
-      href: '#p12'
+      href: '#p13'
     - label:
         en: Samsung Electronics online support
         ko: 삼성전자 온라인 상담
-      href: '#p17'
+      href: '#p18'
     - label:
         en: Purchasing and production planning
         ko: 구매와 생산 계획
-      href: '#p22'
+      href: '#p23'
     - label:
         en: Diagnostics and inspection
         ko: 설비 진단과 검사
-      href: '#p23'
+      href: '#p24'
     - label:
         en: Technical leadership and consulting
         ko: 기술 리더십과 컨설팅
-      href: '#p24'
+      href: '#p25'
     - label:
         en: Knowledge and publishing
         ko: 지식 관리와 발행
-      href: '#p25'
+      href: '#p26'
     - label:
         en: Development and learning
         ko: 개발과 학습
-      href: '#p26'
+      href: '#p27'
     - label:
         en: Communities, games and daily life
         ko: 커뮤니티와 게임, 생활 앱
-      href: '#p27'
+      href: '#p28'
     - label:
         en: Research and intellectual property
         ko: 연구와 지식재산
-      href: '#p28'
+      href: '#p29'
     - label:
         en: Teaching and background
         ko: 지식 공유와 이력
-      href: '#p29'
+      href: '#p30'
     - label:
         en: Contact
         ko: 연락처
-      href: '#p30'
+      href: '#p31'
 
 p03:
   title:
-    en: Career summary and timeline
-    ko: 경력 요약과 경력 흐름
+    en: Career summary
+    ko: 경력 요약
   caption:
-    en: From power plant controls to ML systems, AI services and humanoid robots
-    ko: 발전소 제어 설계에서 설비 진단과 생성형 AI 서비스를 거쳐 휴머노이드 제품 개발까지
+    en: Lead GenP humanoid development at GenON, from task design to model training and evaluation.
+    ko: GenON에서 휴머노이드 GenP의 과업 정의부터 조작 모델 학습과 평가까지 제품 개발 총괄.
   body:
-    - en: Define what GenP robots share across sites and lead training and evaluation of the manipulation model.
-      ko: GenP의 현장별 과업과 공통 기능을 정의하고 로봇 조작 모델의 학습과 평가 총괄.
-    - en: Led a seven-person SCM team and built the query pipeline. SQL generation accuracy reached at least 95% on the evaluation set.
-      ko: 7명 규모의 공급망 관리(SCM) 팀을 이끌고 조회 파이프라인 직접 개발. 평가셋에서 SQL 생성 정확도 95% 이상 달성.
-    - en: Led the price forecasting PoC. Forecast error fell from 5.9% to 1.3% MAPE on the same test window.
-      ko: 구매 견적 검토용 가격 예측 PoC 총괄. 같은 시험 구간에서 규칙 기반 대비 예측 오차(MAPE)를 5.9%에서 1.3%로 축소.
+    - en: Set the product roadmap and manage client projects. Design how GenP talks, navigates and handles objects.
+      ko: 상용화 로드맵 수립과 고객 프로젝트 관리. 음성 대화, 자율주행, 물체 조작을 통합하고 관제시스템 개발.
+    - en: Led AI services for SCM queries and customer support. Built equipment diagnostics and price forecasts.
+      ko: 공급망 조회와 온라인 상담을 지원하는 AI 서비스 개발 총괄. 설비 진단과 가격, 수요 예측 모델 개발.
+    - en: Built anomaly detection and control models and RAG services. Improved reproducibility across projects.
+      ko: 설비 이상탐지와 제어 최적화 모델, RAG 서비스 개발. 프로젝트 산출물의 추적성과 재현성 개선.
+    - en: Built a platform for machine vision and predictive maintenance. Analyzed equipment and logistics data.
+      ko: 외관검사용 머신비전 플랫폼과 예지보전 소프트웨어 개발. 제조 설비 운영 실적과 물류 데이터 분석.
+    - en: Developed boiler controls, solar power forecasts and transformer diagnostics. Set the AI research roadmap.
+      ko: 보일러 제어, 태양광 출력 예측과 변압기 이상탐지 연구. AI 연구 로드맵 수립.
+    - en: Designed plant automation and data acquisition systems. Developed controls and supported commissioning.
+      ko: 발전 플랜트의 전기와 자동화 설계, 데이터 수집 인프라 구축. 제어 알고리즘 개발과 시운전 지원.
   visual:
-    - en: Jan 2008 – Jul 2010 / POSCO E&C / Plant automation
-      ko: 2008.01 – 2010.07 / 포스코이앤씨 / 플랜트 자동화
-    - en: Jul 2010 – Jun 2020 / KEPCO / Diagnostics and forecasting
-      ko: 2010.07 – 2020.06 / 한국전력 / 설비 진단과 예측
-    - en: Mar 2021 – May 2022 / Samsung Electro-Mechanics / Machine vision
-      ko: 2021.03 – 2022.05 / 삼성전기 / 외관검사 자동화
-    - en: Apr 2023 – Apr 2024 / MakinaRocks / Control optimization and RAG
-      ko: 2023.04 – 2024.04 / 마키나락스 / 제어 최적화/RAG
-    - en: Mar 2024 – Aug 2025 / PwC Consulting / Gen AI services
-      ko: 2024.03 – 2025.08 / PwC 컨설팅 / 생성형 AI 서비스
-    - en: Jul 2026 – Present / GenON / Humanoid product development
-      ko: 2026.07 – 현재 / GenON / 휴머노이드 제품 개발
+    - en: Jul 2026 to Present
+      ko: 2026.07 ~ 현재
+    - en: GenON, R&D Group
+      ko: GenON R&D그룹
+    - en: Director / AI Product Engineer
+      ko: Director / AI Product Engineer
+    - en: Mar 2024 to Aug 2025
+      ko: 2024.03 ~ 2025.08
+    - en: PwC Consulting, Digital & AI
+      ko: PwC 컨설팅 Digital & AI
+    - en: Director / Senior ML Engineer
+      ko: Director / Senior ML Engineer
+    - en: Apr 2023 to Apr 2024
+      ko: 2023.04 ~ 2024.04
+    - en: MakinaRocks, AI Project Team
+      ko: 마키나락스 AI 프로젝트팀
+    - en: Part Leader / Senior ML Engineer / PO
+      ko: 파트 리더 / Senior ML Engineer / PO
+    - en: Mar 2021 to May 2022
+      ko: 2021.03 ~ 2022.05
+    - en: Samsung Electro-Mechanics
+      ko: 삼성전기 설비기술연구소
+    - en: Principal Researcher
+      ko: 수석연구원
+    - en: Jul 2010 to Jun 2020
+      ko: 2010.07 ~ 2020.06
+    - en: KEPCO, Data Science Lab
+      ko: 한국전력 데이터사이언스연구소
+    - en: Senior Data Scientist
+      ko: Senior Data Scientist
+    - en: Jan 2008 to Jul 2010
+      ko: 2008.01 ~ 2010.07
+    - en: POSCO E&C
+      ko: 포스코이앤씨 에너지사업본부
+    - en: Automation Design Engineer
+      ko: 자동화 설계 엔지니어
+    - en: Employment
+      ko: 재직 기간
+    - en: Organization and role
+      ko: 소속과 직책
+    - en: Responsibilities
+      ko: 담당 업무
+    - en: Education
+      ko: 학력
+    - en: KAIST, M.S. in Electrical Engineering
+      ko: KAIST 전기 및 전자공학 공학석사
+    - en: Control and network optimization
+      ko: 제어 최적화와 네트워크 최적화
+    - en: Pusan National University, B.S. in Electrical Engineering
+      ko: 부산대학교 전기전자통신공학부 공학사
   links:
     - label:
-        en: Product ownership
-        ko: 제품 총괄
+        en: Core skills
+        ko: 핵심 역량
       href: '#p04'
-    - label:
-        en: Service development
-        ko: 서비스 개발
-      href: '#p12'
-    - label:
-        en: Industrial ML
-        ko: 산업용 머신러닝
-      href: '#p22'
     - label:
         en: Contents
         ko: 목차
       href: '#p02'
+  speakerNotes:
+    - en: At GenON I own the product roadmap and manage client projects. I separate the tasks that change at each site from shared functions such as navigation and balance.
+      ko: GenON에서 제품 총괄과 고객 프로젝트 PM을 함께 맡고 있습니다. 현장마다 달라지는 과업과 여러 현장에서 함께 쓰는 이동, 균형 제어 기능을 구분해 제품 사양을 정합니다.
+    - en: At the Equipment Technology Research Institute of Samsung Electro-Mechanics, I also taught data analysis. At KEPCO, I planned the research infrastructure and analytics environment.
+      ko: 삼성전기 설비기술연구소에서는 사내 데이터 분석 교육도 맡았습니다. 한국전력에서는 연구 인프라와 분석 환경 구축을 기획했습니다.
 
 p04:
+  title:
+    en: Core skills
+    ko: 핵심 역량
+  caption:
+    en: How I use robotics, AI agents, machine learning and control in four projects
+    ko: 휴머노이드 동작 제어, 공급망 조회, 원자재 가격 예측, 발전용 보일러 제어에 적용한 기술
+  body:
+    - en: Separated site-specific tasks from shared controls and led VLA training and evaluation.
+      ko: 현장별 과업을 공통 제어 기능과 분리하고 VLA 조작 모델 학습과 평가 총괄
+    - en: Led a team of seven. SQL generation accuracy reached at least 95% on the evaluation set.
+      ko: 7명 규모의 팀을 이끌고 조회 파이프라인 개발. 평가셋에서 SQL 생성 정확도 95% 이상 달성.
+    - en: Cut MAPE from 5.9% to 1.3% vs. the rule-based forecast on the same test window.
+      ko: 같은 시험 구간에서 기존 규칙 대비 원자재 가격 예측 오차(MAPE)를 5.9%에서 1.3%로 축소
+    - en: Implemented model predictive control (MPC) on an ARM Cortex-M3 microcontroller.
+      ko: ARM Cortex-M3 마이크로컨트롤러에서 구동하는 모델 기반 예측 제어(MPC) 프로그램 개발
+    - en: Unitree G1 and AgiBot X2 SDKs, Isaac Lab, MuJoCo and SLAM navigation
+      ko: Unitree G1과 AgiBot X2 SDK, Isaac Lab과 MuJoCo 시뮬레이션, SLAM 기반 자율주행
+    - en: LangGraph and FastMCP for agents and RAG, PyTorch and scikit-learn for prediction and vision
+      ko: LangGraph와 FastMCP 기반 에이전트와 RAG, PyTorch와 scikit-learn을 활용한 예측과 영상 분석
+    - en: Python for ML and services, C/C++/C# for control, embedded and Windows software, SQL and TypeScript
+      ko: Python으로 모델과 서비스 개발. C/C++/C#으로 제어, 임베디드, 윈도우 프로그램 개발. SQL과 TypeScript 활용.
+    - en: FastAPI, vLLM and Ollama on Docker and AWS, MLflow, PostgreSQL, pgvector and Qdrant
+      ko: Docker와 AWS에서 FastAPI, vLLM, Ollama로 모델 서빙. PostgreSQL, pgvector, Qdrant 활용.
+    - en: Energy, petrochemicals, steel, manufacturing, healthcare and industrial automation
+      ko: 에너지, 석유화학, 철강, 제조, 헬스케어, 산업용 자동화(PLC, DCS)
+  visual:
+    - en: Physical AI
+      ko: Physical AI
+    - en: Voice command
+      ko: 음성 지시
+    - en: Navigation and grasping
+      ko: 이동과 물체 조작
+    - en: Whole-body control
+      ko: 전신 제어
+    - en: Generative AI and agents
+      ko: 생성형 AI와 에이전트
+    - en: Planner’s question
+      ko: 공급망 담당자 질문
+    - en: SQL generation and checks
+      ko: SQL 생성과 검증
+    - en: Query results
+      ko: 공급망 데이터 조회
+    - en: Data science and ML
+      ko: 데이터 사이언스와 머신러닝
+    - en: Market data
+      ko: 원자재 시황
+    - en: Price forecast
+      ko: 가격 예측
+    - en: Quote review
+      ko: 구매 견적 검토
+    - en: Control and automation
+      ko: 제어와 자동화
+    - en: Boiler model
+      ko: 보일러 모델
+    - en: Quadratic programming
+      ko: 이차계획법
+    - en: Control input
+      ko: 제어 입력 계산
+    - en: Robotics
+      ko: 로보틱스
+    - en: AI and machine learning
+      ko: AI와 머신러닝
+    - en: Programming
+      ko: 프로그래밍
+    - en: Serving and infrastructure
+      ko: 모델 서빙과 인프라
+    - en: Industries
+      ko: 산업 분야
+  links:
+    - label:
+        en: GenP humanoid
+        ko: GenP 휴머노이드
+      href: '#p05'
+    - label:
+        en: SCM queries
+        ko: SCM 조회
+      href: '#p13'
+    - label:
+        en: Purchasing decisions
+        ko: 구매와 생산 계획
+      href: '#p23'
+    - label:
+        en: Career summary
+        ko: 경력 요약
+      href: '#p03'
+    - label:
+        en: Contents
+        ko: 목차
+      href: '#p02'
+  speakerNotes:
+    - en: I started with plant controls in 2008 and applied ML to grid and factory data from 2015. I continued to build industrial models while leading AI agent projects from 2023. In 2026 I took on the GenP product and its VLA training pipeline.
+      ko: 2008년 플랜트 제어 설계로 출발해 2015년부터 전력망과 제조 설비에 머신러닝을 적용했습니다. 2023년부터는 기업용 생성형 AI 서비스와 산업용 머신러닝을 함께 개발했습니다. 2026년부터 GenP 제품과 VLA 학습 파이프라인을 총괄하고 있습니다.
+    - en: For SCM I built the query pipeline. The agent specifies the conditions and the BI engine generates and validates the SQL before execution.
+      ko: SCM에서는 조회 파이프라인을 직접 개발했습니다. 에이전트가 조회 조건을 만들고 BI 엔진이 SQL을 생성해 검증한 뒤 실행합니다.
+
+p05:
   title:
     en: GenP humanoid product development
     ko: GenP 휴머노이드 제품 개발
@@ -231,7 +368,7 @@ p04:
         ko: 목차
       href: '#p02'
 
-p05:
+p06:
   title:
     en: GenP humanoid product development
     ko: GenP 휴머노이드 제품 개발
@@ -353,7 +490,7 @@ p05:
         ko: 목차
       href: '#p02'
 
-p06:
+p07:
   title:
     en: GenP humanoid product development
     ko: GenP 휴머노이드 제품 개발
@@ -447,7 +584,7 @@ p06:
         ko: 목차
       href: '#p02'
 
-p07:
+p08:
   title:
     en: GenP humanoid product development
     ko: GenP 휴머노이드 제품 개발
@@ -523,7 +660,7 @@ p07:
         ko: 목차
       href: '#p02'
 
-p08:
+p09:
   title:
     en: GenP humanoid product development
     ko: GenP 휴머노이드 제품 개발
@@ -633,7 +770,7 @@ p08:
         ko: 목차
       href: '#p02'
 
-p09:
+p10:
   title:
     en: legalQ search for Korean statutes
     ko: 국가 법령정보 검색 서비스 legalQ(리걸큐)
@@ -701,7 +838,7 @@ p09:
         ko: 목차
       href: '#p02'
 
-p10:
+p11:
   title:
     en: legalQ search for Korean statutes
     ko: 국가 법령정보 검색 서비스 legalQ(리걸큐)
@@ -811,7 +948,7 @@ p10:
         ko: 목차
       href: '#p02'
 
-p11:
+p12:
   title:
     en: legalQ search for Korean statutes
     ko: 국가 법령정보 검색 서비스 legalQ(리걸큐)
@@ -939,7 +1076,7 @@ p11:
         ko: 목차
       href: '#p02'
 
-p12:
+p13:
   title:
     en: Samsung Electronics SCM queries
     ko: 삼성전자 SCM 조회
@@ -1019,7 +1156,7 @@ p12:
         ko: 목차
       href: '#p02'
 
-p13:
+p14:
   title:
     en: Samsung Electronics SCM queries
     ko: 삼성전자 SCM 조회
@@ -1083,7 +1220,7 @@ p13:
         ko: 목차
       href: '#p02'
 
-p14:
+p15:
   title:
     en: Samsung Electronics SCM queries
     ko: 삼성전자 SCM 조회
@@ -1133,7 +1270,7 @@ p14:
         ko: 목차
       href: '#p02'
 
-p15:
+p16:
   title:
     en: Samsung Electronics SCM queries
     ko: 삼성전자 SCM 조회
@@ -1187,7 +1324,7 @@ p15:
         ko: 목차
       href: '#p02'
 
-p16:
+p17:
   title:
     en: Samsung Electronics SCM queries
     ko: 삼성전자 SCM 조회
@@ -1271,7 +1408,7 @@ p16:
         ko: 목차
       href: '#p02'
 
-p17:
+p18:
   title:
     en: Samsung Electronics online support
     ko: 삼성전자 온라인 상담
@@ -1335,7 +1472,7 @@ p17:
         ko: 목차
       href: '#p02'
 
-p18:
+p19:
   title:
     en: Samsung Electronics online support
     ko: 삼성전자 온라인 상담
@@ -1391,7 +1528,7 @@ p18:
         ko: 목차
       href: '#p02'
 
-p19:
+p20:
   title:
     en: Samsung Electronics online support
     ko: 삼성전자 온라인 상담
@@ -1447,7 +1584,7 @@ p19:
         ko: 목차
       href: '#p02'
 
-p20:
+p21:
   title:
     en: Samsung Electronics online support
     ko: 삼성전자 온라인 상담
@@ -1573,7 +1710,7 @@ p20:
         ko: 목차
       href: '#p02'
 
-p21:
+p22:
   title:
     en: Samsung Electronics online support
     ko: 삼성전자 온라인 상담
@@ -1643,7 +1780,7 @@ p21:
         ko: 목차
       href: '#p02'
 
-p22:
+p23:
   title:
     en: Industrial machine learning
     ko: 산업용 머신러닝
@@ -1702,7 +1839,7 @@ p22:
         ko: 목차
       href: '#p02'
 
-p23:
+p24:
   title:
     en: Industrial machine learning
     ko: 산업용 머신러닝
@@ -1749,7 +1886,7 @@ p23:
         ko: 목차
       href: '#p02'
 
-p24:
+p25:
   title:
     en: Technical leadership and consulting
     ko: 기술 리더십과 컨설팅
@@ -1800,7 +1937,7 @@ p24:
         ko: 목차
       href: '#p02'
 
-p25:
+p26:
   title:
     en: Side projects
     ko: 사이드 프로젝트
@@ -1853,7 +1990,7 @@ p25:
         ko: 목차
       href: '#p02'
 
-p26:
+p27:
   title:
     en: Side projects
     ko: 사이드 프로젝트
@@ -1902,7 +2039,7 @@ p26:
         ko: 목차
       href: '#p02'
 
-p27:
+p28:
   title:
     en: Side projects
     ko: 사이드 프로젝트
@@ -1949,7 +2086,7 @@ p27:
         ko: 목차
       href: '#p02'
 
-p28:
+p29:
   title:
     en: Research and intellectual property
     ko: 연구와 지식재산
@@ -2000,7 +2137,7 @@ p28:
         ko: 목차
       href: '#p02'
 
-p29:
+p30:
   title:
     en: Teaching and background
     ko: 지식 공유와 이력
@@ -2039,7 +2176,7 @@ p29:
         ko: 목차
       href: '#p02'
 
-p30:
+p31:
   title:
     en: Contact
     ko: 연락처
