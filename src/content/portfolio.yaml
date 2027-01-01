@@ -1,4 +1,4 @@
-# Portfolio / 2026-12-31. Captions sit below fixed project titles.
+# Portfolio / 2027-01-01. Captions sit below fixed project titles.
 
 p01:
   title:
@@ -31,8 +31,8 @@ p02:
   body:
     - en: Selected projects
       ko: 대표 프로젝트
-    - en: Industrial machine learning
-      ko: 산업용 머신러닝
+    - en: Other projects (industrial machine learning)
+      ko: 기타 프로젝트(산업용 머신러닝)
     - en: Side projects
       ko: 사이드 프로젝트
   visual:
@@ -64,41 +64,45 @@ p02:
         ko: 삼성전자 온라인 상담
       href: '#p18'
     - label:
-        en: Purchasing and production planning
-        ko: 구매와 생산 계획
+        en: Green materials inventory blend optimization
+        ko: 그린소재 재고 조합 최적화
       href: '#p23'
     - label:
-        en: Diagnostics and inspection
-        ko: 설비 진단과 검사
-      href: '#p24'
+        en: Raw material price forecasting
+        ko: 원자재 가격 예측
+      href: '#p25'
+    - label:
+        en: Transformer oil anomaly detection
+        ko: 변압기 절연유 이상탐지
+      href: '#p27'
     - label:
         en: Technical leadership and consulting
         ko: 기술 리더십과 컨설팅
-      href: '#p25'
+      href: '#p29'
     - label:
         en: Knowledge and publishing
         ko: 지식 관리와 발행
-      href: '#p26'
+      href: '#p30'
     - label:
         en: Development and learning
         ko: 개발과 학습
-      href: '#p27'
+      href: '#p31'
     - label:
         en: Communities, games and daily life
         ko: 커뮤니티와 게임, 생활 앱
-      href: '#p28'
+      href: '#p32'
     - label:
         en: Research and intellectual property
         ko: 연구와 지식재산
-      href: '#p29'
+      href: '#p33'
     - label:
         en: Teaching and background
         ko: 지식 공유와 이력
-      href: '#p30'
+      href: '#p34'
     - label:
         en: Contact
         ko: 연락처
-      href: '#p31'
+      href: '#p35'
 
 p03:
   title:
@@ -1732,58 +1736,49 @@ p22:
 
 p23:
   title:
-    en: Industrial machine learning
-    ko: 산업용 머신러닝
+    en: Green materials inventory blend optimization
+    ko: 그린소재 재고 조합 최적화
   caption:
-    en: LOTTE Fine Chemical used price forecasts to review quotes and piloted automated blending plans
-    ko: 롯데정밀화학 / 구매 견적에 가격 예측을 적용하고 생산용 재고 조합을 파일럿으로 검증
+    en: From a manual viscosity lookup to a prediction for each candidate blend
+    ko: 점도맵을 확인하며 조합을 고치던 작업을 후보별 점도 예측으로 자동화
   body:
-    - en: Buyers judged quotes by experience. Led a team of three to screen about 150 inputs and forecast price changes with lag features.
-      ko: 경험에 의존하던 구매 견적 검토를 위해 3명으로 구성된 팀을 이끌고 후보 변수 약 150개 검토. 시차 변수를 넣어 가격 변화량 예측.
-    - en: Built a dashboard for retraining, SHAP analysis and forecasts 1–4 weeks and 1–3 months ahead. Compared both methods on one test window.
-      ko: 현업에서 재학습과 SHAP 영향 요인 분석, 1–4주와 1–3개월 예측이 가능한 대시보드 개발. 같은 시험 구간의 가격 오차 비교.
-    - en: Led a two-person team. Trained a Random Forest on about 22,000 blends and built MixPlanner to sort inventory and search nearby combinations.
-      ko: 2인 팀에서 PM을 맡아 믹싱 실적 약 2.2만 건으로 Random Forest 점도 모델 학습. 재고 정렬과 격자 탐색을 결합한 MixPlanner 개발.
-    - en: Viscosity error fell from 6.5% to 3.4% MAPE. The planner found combinations in 18 of 20 simulations based on 2023 production records.
-      ko: 점도 예측 오차(MAPE)는 기존 점도맵 6.5%에서 3.4%로 감소. 2023년 실적을 바탕으로 한 모의시험 20건 중 18건에서 조합 산출.
+    - en: LOTTE Fine Chemical  /  Mar-Sep 2024  /  PM, 2 people
+      ko: 롯데정밀화학  /  2024.03 ~ 09  /  2인 팀 PM
+    - en: Planners chose lots and additive ratios by hand. Each viscosity lookup took over ten minutes, and a failed check meant revising the recipe.
+      ko: 계획 담당자가 반제품 재고와 첨가제 비율을 정한 뒤 점도맵으로 완제품 점도를 추정하는 데만 10분 이상 소요. 기준을 벗어나면 재고와 투입량을 바꿔 다시 계산.
+    - en: Led the pilot and built the viscosity pipeline and MixPlanner. A data scientist and I converted planner preferences into search constraints.
+      ko: 데이터 사이언티스트와 함께 PoC를 진행하며 숙련자의 재고 사용 기준을 탐색 조건으로 정리. PM으로서 점도 예측 파이프라인과 MixPlanner 직접 개발.
+    - en: Cleaned about 180,000 rows from 2018 to 2023. Trained on 18,000 blends and held out 4,500 for testing.
+      ko: 2018~2023년 원시 데이터 약 18만 행을 믹싱 실적 단위로 정리. 학습 18,000건과 평가 4,500건으로 분리.
+    - en: Random Forest reduced mean absolute percentage error (MAPE) from 6.5% with the lookup table to 3.4%. Each prediction took about a second.
+      ko: 점도맵 대비 Random Forest의 평균 절대 백분율 오차(MAPE)를 6.5%에서 3.4%로 축소. 점도 예측 한 건에 약 1초 소요.
   visual:
-    - en: Raw material price forecast
-      ko: 원자재 가격 예측
-    - en: Mar – Nov 2024
-      ko: 2024.03 – 11
-    - en: Price forecast error  /  MAPE
-      ko: 가격 예측 오차  /  MAPE
-    - en: Last observed price
-      ko: 직전 가격 유지
-    - en: XGBoost
-      ko: XGBoost
-    - en: Inventory blend planning
-      ko: 그린소재 재고 조합 최적화
-    - en: Mar – Sep 2024
-      ko: 2024.03 – 09
-    - en: Time per plan
-      ko: 계획 한 건당 소요 시간
-    - en: Manual
-      ko: 수작업
-    - en: MixPlanner
-      ko: MixPlanner
-    - en: 5.9%
-      ko: 5.9%
-    - en: 1.3%
-      ko: 1.3%
-    - en: ~20 min
-      ko: 약 20분
-    - en: ~10 s
-      ko: 약 10초
+    - en: How planners revise a blend
+      ko: 믹싱 계획 수립 전후
+    - en: Project ownership
+      ko: 담당 범위
+    - en: Viscosity on held-out blends
+      ko: 평가용 실적 4,500건의 점도 예측
+    - en: Measured vs. predicted viscosity (left) and residuals (right)
+      ko: 실측값 대비 예측값(왼쪽)과 잔차 분포(오른쪽)
+    - en: Lookup table
+      ko: 점도맵
+    - en: Random Forest
+      ko: Random Forest
+    - en: 6.5%
+      ko: 6.5%
+    - en: 3.4%
+      ko: 3.4%
+  speakerNotes:
+    - en: A viscosity lookup relied on a small set of lab trials. Production records also captured recycled material and additives. The pilot used these inputs to estimate the finished blend under actual operating conditions.
+      ko: 실험 약 50건에 의존하던 점도맵에 실제 설비 운전 조건을 반영하기 어려웠습니다. 재투입 원료와 첨가제를 포함한 생산 실적에서 완제품 점도를 학습했습니다.
+    - en: The plots use held-out production records. Prediction time measures one model call. Planning time also includes inventory selection, search and repeated quality checks.
+      ko: 왼쪽 그래프에서 대각선에 가까울수록 예측값이 실측값과 일치합니다. 오른쪽 그래프는 두 값의 차이를 보여 줍니다. 1초는 모델의 예측 시간이고 전체 계획에는 재고 선별과 조합 탐색도 포함됩니다.
   links:
     - label:
-        en: Blend planning
+        en: Mixing case study
         ko: 믹싱 계획 상세
       href: https://sguys99.github.io/work/lotte-inventory-blend-optimization/
-    - label:
-        en: Price forecast
-        ko: 가격 예측 상세
-      href: https://sguys99.github.io/work/lotte-price-forecasting/
     - label:
         en: Contents
         ko: 목차
@@ -1791,52 +1786,289 @@ p23:
 
 p24:
   title:
-    en: Industrial machine learning
-    ko: 산업용 머신러닝
+    en: Green materials inventory blend optimization
+    ko: 그린소재 재고 조합 최적화
   caption:
-    en: Detecting transformer faults and deploying inspection models on the factory floor
-    ko: 변압기 진단에는 이상탐지 모델을, 제조 외관검사에는 모델 구동과 배포 환경을 개발
+    en: MixPlanner produced a blend in 18 of 20 simulations, taking about 10 seconds per run
+    ko: 수작업 약 20분에서 자동 탐색 약 10초로 단축하고 모의시험 20건 중 18건에서 조합 산출
   body:
-    - en: Fault examples were scarce and many oil samples lacked labels. Led development of a semi-supervised anomaly detector using dissolved gas analysis (DGA).
-      ko: 변압기 절연유의 용존가스 분석(DGA) 데이터에 이상 사례가 드물고 일부 시료에만 정답이 있어 준지도학습 이상탐지 모델 개발 총괄
-    - en: Automated preprocessing and feature engineering. Developed Deep SVDD and autoencoder models to flag unusual gas patterns.
-      ko: 가스 분석 데이터 전처리와 특성 추출을 자동화하고 Deep SVDD와 Autoencoder로 이상 패턴을 찾는 모델 개발
-    - en: Inspection equipment had to run both machine vision algorithms and deep learning models. Led development of the software platform.
-      ko: 검사 설비에서 머신비전 알고리즘과 딥러닝 모델을 함께 실행할 수 있도록 외관검사 자동화 소프트웨어 구축 총괄
-    - en: Designed the runtime and operator interface. Built an on-premises environment for automated software deployment using C++, C#, Python, GitLab and MLflow.
-      ko: 검사 모델 구동 플랫폼과 작업자 UI 설계. 사내 환경에서 소프트웨어 배포 자동화. C++, C#, Python, GitLab, MLflow 활용.
+    - en: LOTTE Fine Chemical  /  Mar-Sep 2024  /  PM, 2 people
+      ko: 롯데정밀화학  /  2024.03 ~ 09  /  2인 팀 PM
+    - en: The earlier solver took over 300 seconds and missed shop-floor rules. MixPlanner sorts eligible lots and searches a grid near a promising blend. The result is an approximate solution.
+      ko: 기존 솔버의 연산 시간은 300초 이상으로 현장 규칙 반영에도 한계. 적합한 재고부터 정렬하고 유망한 조합 주변만 격자로 탐색해 근사해 산출.
+    - en: The pilot connected to the operating database. I handed over the Python package and trained the client AI team.
+      ko: 운영 DB 연계 파일럿을 마친 뒤 고객사 AI TF에 Python 패키지 인계와 사용자 교육 진행
+    - en: Replayed 20 plans from 2023 and checked output, quality and runtime. Two failed, one for insufficient inventory.
+      ko: 2023년 대표 계획 20건을 재현해 산출량, 품질, 연산 시간 확인. 재고 부족 1건을 포함해 2건은 품질 기준 미충족.
   visual:
-    - en: Transformer diagnostics
-      ko: 변압기 절연유 이상탐지
-    - en: KEPCO   /   Nov 2019 – Jun 2020
-      ko: 한국전력   /   2019.11 – 2020.06
-    - en: Oil sample
-      ko: 절연유 채취
-    - en: Gas analysis
-      ko: 가스 분석
-    - en: Features
-      ko: 특성 추출
-    - en: Anomaly flag
-      ko: 이상탐지
-    - en: Visual inspection platform
-      ko: 제조 외관검사 플랫폼
-    - en: Samsung Electro-Mechanics   /   Mar 2021 – May 2022
-      ko: 삼성전기   /   2021.03 – 2022.05
-    - en: Vision logic
-      ko: 머신비전
-    - en: ML models
-      ko: 딥러닝 모델
-    - en: Runtime
-      ko: 구동 플랫폼
-    - en: Operator UI
-      ko: 작업자 UI
+    - en: Offline training and the MixPlanner pilot
+      ko: 오프라인 학습과 MixPlanner 파일럿 구조
+    - en: From planner settings to a recommendation
+      ko: 계획 입력부터 조합 추천까지
+    - en: Planner settings
+      ko: 재고 선호도와 목표 점도 설정 화면
+    - en: 18 / 20
+      ko: 18 / 20
+    - en: Blends found in simulation
+      ko: 모의시험 조합 산출
+  speakerNotes:
+    - en: The planner loads the recipe and available lots, removes ineligible stock, then ranks the candidates. The engine checks the predicted viscosity after each adjustment. If it cannot find a valid blend, it returns to the planner for revised settings.
+      ko: 등급과 수량, 차수를 입력하면 레시피와 재고를 불러옵니다. 장기재고와 재투입 비율 등 선호 조건에 따라 후보를 좁히고 조합을 바꿀 때마다 점도를 다시 계산합니다. 기준에 맞는 조합을 찾지 못하면 설정 변경을 요청합니다.
+    - en: All 20 trials completed in about ten seconds each. Completing a search does not guarantee a usable blend. In the pilot the recipe deviation stayed within 2%.
+      ko: 20건 모두 약 10초 내에 연산을 마쳤습니다. 18건에서 조합을 구했고 레시피 기준 오차는 2% 이내였습니다. 나머지 두 건은 품질 기준에 미달해 추천할 수 없었습니다.
   links:
+    - label:
+        en: Mixing case study
+        ko: 믹싱 계획 상세
+      href: https://sguys99.github.io/work/lotte-inventory-blend-optimization/
     - label:
         en: Contents
         ko: 목차
       href: '#p02'
 
 p25:
+  title:
+    en: Raw material price forecasting
+    ko: 원자재 가격 예측
+  caption:
+    en: Buyers compare supplier quotes with weekly and monthly price forecasts
+    ko: 공급사 견적을 검토할 때 주간과 월간 가격 전망, 변동 요인을 함께 확인
+  body:
+    - en: LOTTE Fine Chemical  /  Mar-Nov 2024  /  Project lead, 3 people
+      ko: 롯데정밀화학  /  2024.03 ~ 11  /  3인 팀 총괄
+    - en: Buyers evaluated quotes from experience. A fixed set of inputs missed changes in raw material markets and recurring price patterns.
+      ko: 고정된 변수만으로는 원료 시장의 변화와 가격의 주기성을 반영하기 어려워 공급사 견적의 적정성을 구매 담당자의 경험에 의존
+    - en: Led a three-person team. Agreed on baselines with buyers and built the forecasting pipeline, models and Streamlit dashboard.
+      ko: 3인 팀을 이끌고 구매 담당자와 비교 기준을 먼저 합의한 뒤 가격 예측 모델과 학습 파이프라인, Streamlit 대시보드 개발
+    - en: The dashboard shows forecasts for weeks 1 to 4 and months 1 to 3. Buyers can check SHAP contributions and Bollinger bands before negotiating a quote.
+      ko: 1~4주 후와 1~3개월 후의 예상 가격을 견적과 비교. SHAP으로 변수별 기여도를 읽고 볼린저 밴드에서 최근 가격의 변동 범위를 확인한 뒤 견적 조정에 활용.
+    - en: Buyers can upload data, inspect variables, retrain and deploy a model directly.
+      ko: 현업이 데이터 업로드부터 변수 분석, 모델 재학습과 배포까지 직접 수행할 수 있도록 운영 절차 이관
+  visual:
+    - en: Market dashboard for buyers
+      ko: 구매 담당자의 시황 대시보드
+    - en: Market prices, forecast curves and model explanations
+      ko: 원본 데모 화면의 시황 가격, 예측 추이와 모델 설명
+    - en: Where the forecast informs purchasing
+      ko: 구매 절차에서 예측을 활용하는 지점
+    - en: Quote review
+      ko: 견적 검토
+    - en: Operational handoff
+      ko: 운영 이관
+  speakerNotes:
+    - en: Buyers revise their plan monthly and request quotes quarterly. The model provides a reference during review. The buyer still decides how to adjust a quote and whether to order.
+      ko: 구매계획은 월 단위로 수정하고 견적은 분기 단위로 요청합니다. 견적을 검토하는 시점에 모델이 예상 가격과 변동 요인을 제공하고 담당자가 조건을 조정해 주문을 확정합니다.
+    - en: The uploaded data feeds both exploratory analysis and training. Users can inspect a variable before retraining, then review the forecast and its drivers in the same application.
+      ko: Upload에서 데이터를 갱신하고 EDA에서 변수 간 관계를 살펴봅니다. Training에서 설정을 바꿔 평가한 뒤 Dashboard에서 기간별 전망과 SHAP 기여도를 확인합니다.
+  links:
+    - label:
+        en: Forecasting case study
+        ko: 가격 예측 상세
+      href: https://sguys99.github.io/work/lotte-price-forecasting/
+    - label:
+        en: Contents
+        ko: 목차
+      href: '#p02'
+
+p26:
+  title:
+    en: Raw material price forecasting
+    ko: 원자재 가격 예측
+  caption:
+    en: On the same test window, price-change forecasting cut MAPE from 5.9% to 1.3%
+    ko: 같은 시험 구간에서 직전 가격 유지 규칙 대비 예측 오차(MAPE)를 5.9%에서 1.3%로 축소
+  body:
+    - en: LOTTE Fine Chemical  /  Mar-Nov 2024  /  Project lead, 3 people
+      ko: 롯데정밀화학  /  2024.03 ~ 11  /  3인 팀 총괄
+    - en: Aligned about 150 candidate variables with different release cycles. Used lagged observations to predict price changes and fed forecasts back into subsequent steps.
+      ko: 갱신 주기가 다른 후보 변수 약 150개를 같은 시간 단위로 정렬. 과거 관측값을 시차 변수로 만들고 가격 변화량을 예측한 뒤 다음 시점 예측에 재귀적으로 반영.
+    - en: Compared seven choices separately, including feature selection, lag length, target, forecasting strategy, model, interpolation and retraining. Interactions were not tested.
+      ko: 피처 선별, 시차, 예측 대상, 예측 방식, 모델, 보간, 재학습 등 일곱 조건을 하나씩 바꿔 비교. 조건 간 상호작용은 검증 범위에서 제외.
+    - en: The final XGBoost configuration predicted price changes with interpolation and retraining. The 1.3% result applies to this test window.
+      ko: 변화량 예측에 보간과 재학습을 적용한 XGBoost의 시험 구간 오차가 가장 낮았고 목표 10% 이하 달성
+  visual:
+    - en: Training, evaluation and deployment
+      ko: 데이터 수집부터 학습과 배포까지
+    - en: MAPE by configuration
+      ko: 같은 시험 구간의 구성별 MAPE
+    - en: Candidate correlations in the EDA view
+      ko: EDA 화면에서 확인한 변수 간 상관관계
+    - en: Seven experimental choices
+      ko: 일곱 가지 실험 조건
+  speakerNotes:
+    - en: Before modeling, we agreed to compare against the last observed price, a linter-price rule and linear regression. We measured MAE, RMSE and MAPE on a common test window.
+      ko: 모델 개발 전에 구매 담당자와 직전 가격 유지, 린터 가격 규칙, 선형 회귀를 비교 기준으로 합의했습니다. 같은 시험 구간에서 MAE, RMSE, MAPE를 계산했습니다.
+    - en: The comparison combines several settings. The difference between 7.0% and 1.3% does not isolate the effect of changing the prediction target. The evaluation measures forecast error, not cost savings.
+      ko: XGBoost 두 행은 예측 대상과 보간 설정이 함께 다릅니다. 오차 개선분 전체를 변화량 예측 하나의 효과로 해석할 수 없습니다. 1.3%는 예측 오차이고 실제 구매 비용 절감률은 별도로 측정해야 합니다.
+  links:
+    - label:
+        en: Forecasting case study
+        ko: 가격 예측 상세
+      href: https://sguys99.github.io/work/lotte-price-forecasting/
+    - label:
+        en: Contents
+        ko: 목차
+      href: '#p02'
+
+p27:
+  title:
+    en: Transformer oil anomaly detection
+    ko: 변압기 절연유 이상탐지
+  caption:
+    en: Screening for rare faults in 30 years of dissolved gas analysis records
+    ko: 30년간 축적한 절연유 분석 기록에서 정밀진단이 필요한 변압기 선별
+  body:
+    - en: KEPCO  /  Nov 2019-Jun 2020  /  Model development lead
+      ko: 한국전력  /  2019.11 ~ 2020.06  /  모델 개발 총괄
+    - en: Dissolved gas analysis (DGA) measures the gases in transformer oil. Manual review depended on expert judgment, making consistent screening difficult across many samples.
+      ko: 절연유에 녹아 있는 가스의 종류와 농도를 분석해 변압기 상태를 추정하는 용존가스 분석(DGA). 많은 시료를 전문가가 일일이 판독해 일관된 선별에 한계.
+    - en: Led semi-supervised model development and automated preprocessing and feature extraction. Matched gas readings to operating history and inspection findings.
+      ko: 준지도학습 이상탐지 모델 개발 총괄. 가스 측정값에 운전 이력과 내부점검 결과를 연결하고 전처리와 특성 추출 자동화.
+    - en: Only a small subset carried labels. Treating unlabelled records as normal can hide faults. Transformer specifications and manufacturers also changed over three decades.
+      ko: 라벨이 없는 시료를 정상으로 간주하면 실제 이상 사례가 섞일 가능성 존재. 30년 동안 설비 사양과 제조사도 달라져 시기별 데이터 분포 변화 고려.
+  visual:
+    - en: From oil sample to gas measurements
+      ko: 절연유 채취와 가스 성분 분석
+    - en: Oil sampling
+      ko: 절연유 시료 채취
+    - en: Gas chromatography
+      ko: 가스 크로마토그래피 분석
+    - en: Abnormal samples
+      ko: 비정상 시료 비중
+    - en: ≤ 0.1%
+      ko: 0.1% 이하
+    - en: Labelled samples
+      ko: 라벨이 있는 시료
+    - en: Under 200
+      ko: 200건 미만
+    - en: Diagnostic dataset
+      ko: 진단 데이터셋 구성
+    - en: Gas readings
+      ko: 가스 측정값
+    - en: Gas levels and dates
+      ko: 성분별 농도와 측정일
+    - en: Operating history
+      ko: 운전 이력
+    - en: Hours and load
+      ko: 운전시간과 부하
+    - en: Inspection reports
+      ko: 내부점검 기록
+    - en: Expert review
+      ko: 전문가 판독
+    - en: Gas features
+      ko: 가스 특성
+    - en: Rates and ratios
+      ko: 변화율과 성분비
+    - en: Load features
+      ko: 부하 특성
+    - en: Utilization, overloads
+      ko: 이용률과 부하 초과 횟수
+    - en: Labels
+      ko: 정답 라벨
+    - en: Normal or abnormal
+      ko: 정상 또는 이상
+    - en: Data and labels for model evaluation
+      ko: 모델 검증용 특성과 점검 결과
+    - en: Data limitations
+      ko: 데이터 해석 시 유의점
+  speakerNotes:
+    - en: The source reports that no more than 0.1% of samples were abnormal and fewer than 200 samples were labelled. Those counts describe different properties. A model predicting normal for every record could still report high accuracy.
+      ko: 비정상 시료의 비중과 라벨이 있는 시료 수는 서로 다른 지표입니다. 모든 시료를 정상으로 분류해도 정확도가 높게 나올 수 있어 전체 정확도만으로 이상탐지 성능을 판단하기 어렵습니다.
+    - en: We derived gas ratios and rates of change, incorporated diagnostic criteria and load history, and used internal inspection findings and specialist review to establish labels.
+      ko: 가스 농도의 변화율과 성분비, 기존 판정식, 부하 변동과 이용률을 특성으로 구성했습니다. 내부점검 결과와 전문가가 추가로 판독한 기록을 검증 기준으로 활용했습니다.
+  links:
+    - label:
+        en: Diagnostic models
+        ko: 진단 모델
+      href: '#p28'
+    - label:
+        en: Contents
+        ko: 목차
+      href: '#p02'
+
+p28:
+  title:
+    en: Transformer oil anomaly detection
+    ko: 변압기 절연유 이상탐지
+  caption:
+    en: Flagging samples by distance from normal and reconstruction error
+    ko: 정상 영역에서 벗어난 거리와 복원 오차로 정밀검사 후보를 찾는 두 가지 방법
+  body:
+    - en: KEPCO  /  Nov 2019-Jun 2020  /  Model development lead
+      ko: 한국전력  /  2019.11 ~ 2020.06  /  모델 개발 총괄
+    - en: Deep SVDD maps normal samples near a learned center. A larger distance in the feature space raises the anomaly score.
+      ko: Deep SVDD는 정상 시료를 특징 공간의 중심 가까이에 모으도록 학습. 새 시료와 중심 사이의 거리가 멀수록 높은 이상 점수 부여.
+    - en: The autoencoder learns to reconstruct normal inputs. Reconstruction error above a threshold flags a sample for closer inspection.
+      ko: Autoencoder는 정상 데이터의 입력값을 압축한 뒤 복원하도록 학습. 원본과 복원값의 차이가 임계값을 넘는 시료를 검토 대상으로 선별.
+    - en: Developed a prototype for reviewing diagnostic history and equipment status. Engineers can retrieve the underlying records before deciding on a detailed inspection.
+      ko: 진단 이력과 설비 상태를 조회하고 데이터를 추출하는 시제품 개발. 담당자가 이상 후보의 과거 측정값과 운전 이력을 검토해 정밀진단 필요성 판단.
+    - en: The goal was to reduce review time and improve detection. The study did not report measured gains for either outcome.
+      ko: 검토 시간 단축과 검출률 향상은 연구 목표로 설정. 현장 적용 후의 개선 폭은 별도 검증 필요.
+  visual:
+    - en: Two independent scoring methods
+      ko: 준지도학습 모델별 이상 점수 산출 방식
+    - en: Deep SVDD
+      ko: Deep SVDD
+    - en: Center
+      ko: 중심
+    - en: New sample
+      ko: 새 시료
+    - en: Normal region (schematic)
+      ko: 정상 영역(개념도)
+    - en: Autoencoder
+      ko: Autoencoder
+    - en: Input
+      ko: 입력
+    - en: Encoder
+      ko: 인코더
+    - en: Latent code
+      ko: 압축 표현
+    - en: Decoder
+      ko: 디코더
+    - en: Output
+      ko: 복원값
+    - en: Compare reconstruction error with the threshold
+      ko: 입력과 복원값의 차이를 임계값과 비교
+    - en: Prototype and diagnostic workflow
+      ko: 시제품 구조와 진단 업무 흐름
+    - en: Diagnostic records
+      ko: 진단 이력 DB
+    - en: Gas measurements and load
+      ko: 가스 측정값과 부하
+    - en: ML engine
+      ko: 머신러닝 엔진
+    - en: Features and scores
+      ko: 특성 추출과 점수 계산
+    - en: History and status view
+      ko: 진단 이력과 상태 조회
+    - en: Review flagged samples
+      ko: 이상 후보 확인
+    - en: Engineering review
+      ko: 담당자 검토
+    - en: Check prior readings
+      ko: 기존 기록 대조
+    - en: Detailed inspection
+      ko: 정밀진단
+    - en: When warranted
+      ko: 필요 시 진행
+    - en: Scope of evaluation
+      ko: 검증 범위
+  speakerNotes:
+    - en: The two paths illustrate alternative scoring methods. The source also describes a classifier using frozen encoder weights. The diagrams do not assume an ensemble or a specified deployment threshold.
+      ko: 두 방식은 서로 다른 이상 점수 산출 방법입니다. 원자료에서는 학습한 인코더의 가중치를 고정하고 분류기를 붙이는 방법도 검토했습니다. 두 점수를 합산하거나 특정 임계값으로 운영했다는 가정은 두지 않았습니다.
+    - en: The prototype paired a database and machine learning engine with a history viewer. A high score indicates a record to examine. Specialists use equipment context before making a diagnosis.
+      ko: 시제품은 진단 이력 DB와 머신러닝 엔진을 조회 화면에 연결합니다. 이상 점수는 추가 확인이 필요한 기록을 찾는 기준입니다. 담당자가 설비 상태와 과거 이력을 함께 확인해 진단을 내리는 흐름으로 설계했습니다.
+  links:
+    - label:
+        en: Diagnostic data
+        ko: 진단 데이터
+      href: '#p27'
+    - label:
+        en: Contents
+        ko: 목차
+      href: '#p02'
+
+p29:
   title:
     en: Technical leadership and consulting
     ko: 기술 리더십과 컨설팅
@@ -1887,7 +2119,7 @@ p25:
         ko: 목차
       href: '#p02'
 
-p26:
+p30:
   title:
     en: Side projects
     ko: 사이드 프로젝트
@@ -1940,7 +2172,7 @@ p26:
         ko: 목차
       href: '#p02'
 
-p27:
+p31:
   title:
     en: Side projects
     ko: 사이드 프로젝트
@@ -1989,7 +2221,7 @@ p27:
         ko: 목차
       href: '#p02'
 
-p28:
+p32:
   title:
     en: Side projects
     ko: 사이드 프로젝트
@@ -2036,7 +2268,7 @@ p28:
         ko: 목차
       href: '#p02'
 
-p29:
+p33:
   title:
     en: Research and intellectual property
     ko: 연구와 지식재산
@@ -2087,7 +2319,7 @@ p29:
         ko: 목차
       href: '#p02'
 
-p30:
+p34:
   title:
     en: Teaching and background
     ko: 지식 공유와 이력
@@ -2126,7 +2358,7 @@ p30:
         ko: 목차
       href: '#p02'
 
-p31:
+p35:
   title:
     en: Contact
     ko: 연락처
