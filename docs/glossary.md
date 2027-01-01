@@ -199,6 +199,11 @@
 | object detection | 객체 탐지 | 이력서의 "사물인식", "설비인식"은 이 표기로 통일 |
 | computer vision / machine vision | 컴퓨터 비전 / 머신비전 | |
 | visual inspection | 외관검사 | |
+| supervised learning | 지도학습 | |
+| unsupervised learning | 비지도학습 | |
+| class imbalance | 클래스 불균형 | |
+| data drift | 데이터 드리프트 | |
+| Deep SVDD | Deep SVDD | Deep Support Vector Data Description |
 | semi-supervised learning | 준지도학습 | |
 | feature engineering | 피처 엔지니어링 | |
 | hybrid search | 하이브리드 검색 | |
