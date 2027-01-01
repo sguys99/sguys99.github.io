@@ -76,33 +76,29 @@ p02:
         ko: 변압기 절연유 이상탐지
       href: '#p27'
     - label:
-        en: Technical leadership and consulting
-        ko: 기술 리더십과 컨설팅
-      href: '#p30'
-    - label:
         en: Knowledge and publishing
         ko: 지식 관리와 발행
-      href: '#p31'
+      href: '#p30'
     - label:
         en: Development and learning
         ko: 개발과 학습
-      href: '#p32'
+      href: '#p31'
     - label:
         en: Communities, games and daily life
         ko: 커뮤니티와 게임, 생활 앱
-      href: '#p33'
+      href: '#p32'
     - label:
         en: Research and intellectual property
         ko: 연구와 지식재산
-      href: '#p34'
+      href: '#p33'
     - label:
         en: Teaching and background
         ko: 지식 공유와 이력
-      href: '#p35'
+      href: '#p34'
     - label:
         en: Contact
         ko: 연락처
-      href: '#p36'
+      href: '#p35'
 
 p03:
   title:
@@ -112,8 +108,8 @@ p03:
     en: Building industrial AI, from control rooms to humanoid robots.
     ko: 제어실에서 휴머노이드 로봇까지, 산업 현장의 AI 구현.
   body:
-    - en: I started in plant automation and model predictive control, then built diagnostic, forecasting and vision models for energy and manufacturing. I led enterprise RAG, agent and Text-to-SQL projects. Today I lead humanoid product development, from product definition to VLA training.
-      ko: 발전 플랜트 자동화와 모델 기반 예측 제어(MPC)로 출발해 에너지와 제조 분야의 이상탐지, 예측, 컴퓨터 비전 모델 개발. 이후 기업 고객 대상 RAG, 에이전트, Text-to-SQL 서비스 총괄. 현재는 제품 정의와 VLA 학습 파이프라인을 비롯해 Physical AI 휴머노이드 제품 총괄.
+    - en: I started in power plant automation and control, then built machine learning models for energy and manufacturing. I shaped enterprise AI strategy and technical roadmaps and led the design and development of generative AI services. Today I lead humanoid product development, from product definition and system architecture to VLA training and commercialization.
+      ko: 발전 플랜트 자동화와 제어 알고리즘 설계로 출발해 에너지와 제조 분야의 머신러닝 모델 개발. 이후 기업의 AI 전략과 기술 로드맵 수립, 생성형 AI 서비스 설계와 개발 총괄. 현재는 제품 정의부터 시스템 아키텍처 설계, VLA 학습과 상용화까지 Physical AI 휴머노이드 제품 총괄.
     - en: Designed automation for power and energy plants, then built model predictive control and PID tuning tools for power generation.
       ko: 전력 에너지 플랜트 자동화 설계에 이어 발전 설비용 MPC와 PID 제어기 튜닝 도구 개발
     - en: Applied ML to solar power forecasting, transformer anomaly detection and machine vision in manufacturing.
@@ -179,8 +175,8 @@ p04:
   body:
     - en: Define the humanoid product, technical priorities and commercial roadmap as PO and manage client projects. Design the architecture for speech, scenarios, VLA, VLN, navigation and motion. Build robot control software, propose and run Physical AI and agent projects, and recruit engineers.
       ko: Physical AI 휴머노이드 제품 총괄(PO)로 제품 정의, 기술트리와 상용화 로드맵 수립, 고객사 프로젝트 PM 담당. 음성 대화, 시나리오 실행, VLA, VLN, 자율주행, 모션을 아우르는 통합 아키텍처 설계, 로봇 관제시스템 설계와 개발. Physical AI와 에이전트 시스템 분야의 신규 프로젝트 제안과 운영, 인재 채용.
-    - en: Developed generative AI services (RAG and agents), ML-based equipment diagnostics, price and demand forecasting, and control optimization. Proposed new projects, ran AI training for firm-wide and division staff, and hired talent.
-      ko: 생성형 AI(RAG, 에이전트) 서비스, ML을 활용한 설비 진단, 가격과 수요 예측, 제어 최적화 개발. 신규 프로젝트 제안, 전사와 본부 직원 대상 AI 교육, 인재 채용.
+    - en: Evaluated 163 AI initiatives, built a three-year roadmap and led three industrial ML and generative AI proofs of concept. Developed RAG and agent services, equipment diagnostics, price and demand forecasts and control optimization models. Proposed projects, taught AI courses and hired engineers.
+      ko: AI 과제 163건 평가와 3개년 로드맵 수립, 산업용 머신러닝과 생성형 AI PoC 3건 총괄. RAG와 에이전트 서비스, 설비 진단, 가격과 수요 예측, 제어 최적화 모델 개발. 신규 과제 제안, 사내 AI 교육과 인재 채용.
     - en: Built anomaly detection, control optimization and guidance models and RAG services. Supported LLMOps and MLOps, planned projects, improved traceability and reproducibility, reviewed ML research and recruited engineers.
       ko: 이상탐지, 제어 최적화, 가이던스 모델과 RAG 기반 서비스 개발, LLMOps/MLOps 환경 구축 지원. 신규 프로젝트 기획, 프로젝트 산출물의 추적성과 재현성 개선, ML 기술 동향 조사, 인재 채용.
     - en: Built a software platform for data-driven anomaly detection and predictive maintenance and for running deep learning models. Analyzed and visualized manufacturing equipment performance and logistics data, and taught data analysis to employees.
@@ -2164,57 +2160,6 @@ p29:
 
 p30:
   title:
-    en: Technical leadership and consulting
-    ko: 기술 리더십과 컨설팅
-  caption:
-    en: LOTTE Fine Chemical  /  Prioritized 163 proposals and scheduled 26 initiatives over three years
-    ko: 롯데정밀화학 / AI 과제 163건을 평가해 26건의 3개년 추진 일정 수립
-  body:
-    - en: Interviewed executives and scored proposals on strategic value and feasibility. Classified the shortlist by impact and technology maturity, then sequenced it by data readiness.
-      ko: 부문별 임원 인터뷰 후 전략적 중요성과 수행 용이성으로 평가. 선별 과제를 사업 영향도와 기술 성숙도로 분류하고 데이터 준비 상태에 따라 일정 수립.
-    - en: Led three proofs of concept with the AI task force. Blending reached pilot testing, forecasting entered quote reviews and an internal LLM platform supported RAG apps.
-      ko: AI 추진 TF와 PoC 3건 총괄. 믹싱은 파일럿, 가격 예측은 견적 검토에 적용. 별도 추가한 사내 LLM 플랫폼에서 RAG 앱 구현.
-    - en: Handed the Samsung Electronics assistant to store and online teams. At GenON, own the GenP product scope, specifications and commercialization roadmap.
-      ko: 삼성전자 상담 서비스를 매장과 온라인몰 운영팀에 이관. GenON에서는 GenP 제품 총괄로 제품 범위와 사양을 정하고 상용화 로드맵 수립.
-  visual:
-    - en: 163 ideas
-      ko: 자체 발굴 163건
-    - en: Two rounds, 56 and 107
-      ko: 1차 56건 + 2차 107건
-    - en: 24 shortlisted
-      ko: 우선 선별 24건
-    - en: Top 15% by score
-      ko: 평가 점수 상위 15%
-    - en: 2 foundations
-      ko: 기반 과제 2건 추가
-    - en: Governance and data lake
-      ko: 거버넌스와 데이터 레이크
-    - en: 26 on roadmap
-      ko: 로드맵 26건
-    - en: Four tracks, 2024–2026
-      ko: 4개 트랙, 2024–2026년
-    - en: Consulting engagement  /  Mar 2024 – Jan 2025
-      ko: 컨설팅과 PoC 수행 기간  /  2024.03 – 2025.01
-    - en: Implementation paths for the shortlist
-      ko: 선별 과제 24건의 추진 방식
-    - en: 12 proofs of concept
-      ko: PoC 검토 12건
-    - en: 8 solutions
-      ko: 솔루션 도입 8건
-    - en: 4 in development planning
-      ko: 개발 준비 4건
-  links:
-    - label:
-        en: Roadmap and prioritization matrix
-        ko: 로드맵과 과제 분류표
-      href: https://sguys99.github.io/work/lotte-ai-masterplan/
-    - label:
-        en: Contents
-        ko: 목차
-      href: '#p02'
-
-p31:
-  title:
     en: Side projects
     ko: 사이드 프로젝트
   caption:
@@ -2266,7 +2211,7 @@ p31:
         ko: 목차
       href: '#p02'
 
-p32:
+p31:
   title:
     en: Side projects
     ko: 사이드 프로젝트
@@ -2315,7 +2260,7 @@ p32:
         ko: 목차
       href: '#p02'
 
-p33:
+p32:
   title:
     en: Side projects
     ko: 사이드 프로젝트
@@ -2362,7 +2307,7 @@ p33:
         ko: 목차
       href: '#p02'
 
-p34:
+p33:
   title:
     en: Research and intellectual property
     ko: 연구와 지식재산
@@ -2413,7 +2358,7 @@ p34:
         ko: 목차
       href: '#p02'
 
-p35:
+p34:
   title:
     en: Teaching and background
     ko: 지식 공유와 이력
@@ -2452,7 +2397,7 @@ p35:
         ko: 목차
       href: '#p02'
 
-p36:
+p35:
   title:
     en: Contact
     ko: 연락처
