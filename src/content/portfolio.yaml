@@ -1924,10 +1924,10 @@ p27:
       ko: 절연유에 녹아 있는 가스의 종류와 농도로 변압기 상태를 추정하는 용존가스 분석(DGA). 전문가가 모든 시료를 판정식에 따라 검토하는 과정에서 판독 경험과 업무량에 따라 이상 징후를 놓칠 위험.
     - en: I led development of a supervised classifier, Deep SVDD and an autoencoder. I automated data preparation and feature extraction and built a prototype for reviewing diagnostic history.
       ko: 지도학습 분류기, Deep SVDD, Autoencoder 세 모델 개발 총괄. 진단 기록과 운전 이력을 연결해 전처리와 특성 추출을 자동화하고 진단 이력 조회용 시제품 개발.
-    - en: At most one sample in a thousand was abnormal. A classifier can miss every fault and still score highly on accuracy.
-      ko: 이상 시료는 1,000건당 최대 1건 수준. 모두 정상으로 판정해도 정확도가 높아 실제 이상을 얼마나 찾아냈는지 별도 확인 필요.
-    - en: Fewer than 200 samples had labels. We treated unlabeled records as normal, so undetected faults could enter the training set.
-      ko: 30년치 기록 중 레이블이 있는 시료는 200건 미만. 미표기 시료를 정상으로 간주해 정상 학습 데이터에 이상 사례가 섞일 위험.
+    - en: Fewer than 200 samples in 30 years were abnormal, at most 0.1% of the total. Predicting normal every time would still yield high accuracy.
+      ko: 30년간 수집한 이상 시료는 200건 미만으로 전체의 0.1% 이하. 모든 시료를 정상으로 분류해도 정확도가 높아 미검출 위험을 가리는 문제.
+    - en: Only some records had labels. We treated unlabeled samples as normal, so a missed fault could enter the normal training set.
+      ko: 일부 시료에만 정상과 이상을 구분하는 레이블 존재. 레이블이 없는 시료를 정상으로 간주하면서 실제 이상 사례가 정상 학습 표본에 섞일 위험.
     - en: Transformer types, specifications and manufacturers changed over 30 years. A boundary learned on older equipment may flag newer units in normal operation.
       ko: 30년간 변압기 기종과 사양, 제조사 구성이 바뀌면서 측정값 분포도 달라질 가능성. 과거 설비에서 학습한 기준으로 새 설비의 정상 상태를 오판할 위험.
   visual:
@@ -1943,16 +1943,16 @@ p27:
       ko: 진단 기록에서 확인한 세 가지 문제
     - en: Class imbalance
       ko: 클래스 불균형
-    - en: ≤ 0.1% abnormal
-      ko: 이상 시료 0.1% 이하
+    - en: Normal
+      ko: 정상
     - en: Incomplete labeling
       ko: 레이블링 문제
-    - en: No label
-      ko: 미표기
-    - en: Assumed normal
-      ko: 정상 간주
-    - en: Under 200 labeled samples
-      ko: 레이블 200건 미만
+    - en: Abnormal
+      ko: 이상
+    - en: Partial labels
+      ko: 일부만 레이블 부여
+    - en: Schematic counts
+      ko: 시료 수 개념도
     - en: Data drift
       ko: 데이터 드리프트
     - en: Earlier
@@ -1964,8 +1964,8 @@ p27:
   speakerNotes:
     - en: When a reading suggests a fault, the specialist has to decide whether to take the transformer out of service for inspection. Our goal was to screen the records first so that specialists could focus on suspicious samples and miss fewer faults.
       ko: 전문가는 가스 성분과 농도 변화를 살핀 뒤 필요하면 변압기 운전을 멈추고 정밀검사를 진행합니다. 모든 시료를 일일이 판독하는 시간을 줄이고 이상 징후를 더 잘 찾기 위해 정밀진단 앞단에 모델을 배치하는 방안을 설계했습니다.
-    - en: The scatter plot illustrates a 1,000 to 1 class ratio. The label count covers all labeled samples, including normal ones. An unmarked record could still contain an undiagnosed fault, which is why we used internal inspection reports and additional expert review.
-      ko: 산점도는 정상과 이상의 비율이 1,000 대 1인 경우를 설명하는 예시입니다. 200건 미만은 정상과 이상을 합쳐 레이블이 있는 시료 수입니다. 내부점검 결과를 확인하고 진단 전문가가 추가로 판독해 레이블을 보완했습니다.
+    - en: The bar heights illustrate the class imbalance. A missing label is not evidence that the transformer was healthy. We drew on internal inspection reports and specialist reviews to fill gaps in the labels.
+      ko: 막대 높이는 두 집단의 크기 차이를 설명하기 위한 예시입니다. 판정 기록이 빠진 시료 중에는 실제로 이상이 있었던 시료도 포함될 수 있습니다. 내부점검 보고서와 진단 전문가의 추가 판독으로 레이블을 보완했습니다.
     - en: The curves illustrate how the mix of equipment can shift the distribution. They represent a risk to check when applying the detector to later periods. They do not estimate the size of the shift.
       ko: 설비 구성이 달라지면 같은 가스 농도라도 해석이 달라질 수 있습니다. 두 곡선은 이 위험을 설명하는 개념도입니다. 시기별로 정상 분포가 달라졌는지 살펴보고 학습 기준을 다시 검토할 필요가 있습니다.
   links:
@@ -1983,17 +1983,17 @@ p28:
     en: Transformer oil anomaly detection
     ko: 변압기 절연유 이상탐지
   caption:
-    en: Model 1   /   Pretraining an autoencoder and training a classifier on its frozen features
-    ko: 모델 1   /   정상 시료로 Autoencoder를 사전 학습한 뒤 인코더 가중치를 고정하고 분류기 학습
+    en: Model 1   /   Resampling the training set and fitting a supervised tree classifier
+    ko: 모델 1   /   학습 표본의 클래스 불균형을 완화한 뒤 트리 기반 지도학습으로 이상 시료 분류
   body:
     - en: KEPCO  /  Nov 2019-Jun 2020  /  Model development lead
       ko: 한국전력  /  2019.11 ~ 2020.06  /  모델 개발 총괄
-    - en: We matched gas and load records by transformer and date, handled missing values and outliers, selected features and embedded categorical variables.
-      ko: 변압기별 측정일에 맞춰 가스 분석값과 운전 이력을 연결하고 결측치와 이상치 처리. 판정식과 부하 이력에서 특성을 선별하고 범주형 변수 임베딩 적용.
+    - en: We aligned gas readings with operating records by transformer and date, handled missing values and outliers, and derived features from gas levels and load history.
+      ko: 변압기별 측정일에 맞춰 가스 분석값과 운전 이력을 연결하고 결측치와 이상치 처리. 가스 성분비와 부하 변화에서 설비 상태를 설명하는 특성 추출.
     - en: Removing normal samples can discard useful patterns. Repeating rare faults can overfit the classifier. We kept test records separate from resampling.
       ko: 정상 시료를 줄이면 일부 운전 조건의 정보가 사라지고, 이상 시료를 반복하면 과적합 위험 증가. 평가는 리샘플링에서 제외한 시험 데이터로 진행.
-    - en: We pretrained an autoencoder to reconstruct normal readings. We then froze the encoder and trained the classifier on its output z using normal and abnormal labels.
-      ko: 정상 시료를 복원하도록 인코더와 디코더를 함께 학습. 이후 인코더 가중치를 고정하고, 압축한 특성 z와 정상/이상 레이블로 분류기만 학습.
+    - en: We trained a tree classifier on the resampled data. Each new tree corrects earlier errors. The combined score determines which samples to flag.
+      ko: 리샘플링한 학습 데이터의 특성과 정상/이상 레이블로 분류기 학습. 앞선 트리의 예측 오차를 보완하는 트리를 순차적으로 추가하고 각 트리의 점수를 합산해 이상 여부 판정.
     - en: In this example the classifier caught 3 of 10 faults. Recall measures the share of faults detected. Precision measures how often a flagged sample is truly abnormal.
       ko: 예시에서는 이상 10건 중 3건만 검출하고 7건은 정상으로 오판. 재현율은 실제 이상 중 찾아낸 비율, 정밀도는 이상으로 판정한 시료 중 실제 이상인 비율.
   visual:
@@ -2021,24 +2021,24 @@ p28:
       ko: 이상
     - en: Duplicate or synthesize
       ko: 복제 또는 합성
-    - en: Supervised classifier
-      ko: 지도학습 분류기
-    - en: Two training stages
-      ko: 사전 학습과 분류기 학습
-    - en: Frozen weights
-      ko: 가중치 고정
-    - en: Encoder
-      ko: 인코더
-    - en: Classifier
-      ko: 분류기
-    - en: Anomaly score
-      ko: 이상 점수
+    - en: Supervised learning and evaluation
+      ko: 지도학습과 성능 검증
+    - en: Tree boosting
+      ko: 트리 부스팅
+    - en: Raw data
+      ko: 원본 표본
+    - en: Resampled
+      ko: 비율 조정
+    - en: XGBoost / LightGBM
+      ko: XGBoost / LightGBM
+    - en: Prediction
+      ko: 예측 결과
     - en: Test set
       ko: 시험 데이터
+    - en: Original class ratio
+      ko: 원래 비율 유지
     - en: Compare with labels
       ko: 실제 레이블과 대조
-    - en: Review missed faults
-      ko: 미검출 사례 검토
     - en: Confusion matrix example
       ko: 혼동행렬 예시
     - en: Illustrative data only
@@ -2055,23 +2055,15 @@ p28:
       ko: 정확도  99.9%
     - en: Recall  30%
       ko: 재현율  30%
-    - en: Pretraining
-      ko: 사전 학습
-    - en: Normal input x
-      ko: 정상 시료 x
-    - en: Decoder
-      ko: 디코더
-    - en: Reconstruction x′
-      ko: 복원값 x′
-    - en: Classification
-      ko: 분류 학습
-    - en: Labeled input x
-      ko: 레이블 시료 x
+    - en: Normal
+      ko: 정상
+    - en: Abnormal
+      ko: 이상
   speakerNotes:
     - en: The feature set combined transformer type, manufacturer and specifications with changes in gas levels, ratios between gases and diagnostic rules. Operating hours, peak and mean loads and repair records provided context. Inspection findings and specialist review supplied the target labels.
       ko: 가스 농도가 같아도 제조사와 사양, 운전 조건에 따라 의미가 달라질 수 있어 변압기 기본정보와 가스별 변화율, 성분비, 기존 진단 기준을 결합했습니다. 운전시간과 최대 부하, 평균 부하, 정비 이력도 함께 살폈습니다. 정답은 내부점검 보고서와 전문가 판독에서 얻었습니다.
-    - en: We first trained the autoencoder to reconstruct normal inputs. We kept the encoder weights fixed and passed the compressed features to a classifier. Only the classifier weights changed during supervised training. If the classifier missed a fault, we could revisit the feature set and the sampling choices. The next page shows how a separate detector scores reconstruction error directly.
-      ko: 첫 단계에서는 정상 시료의 중요한 특성을 학습하도록 Autoencoder의 복원 오차를 줄였습니다. 두 번째 단계에서 디코더 대신 분류기를 연결했습니다. 인코더는 이미 학습한 가중치를 유지하고 분류기의 가중치만 정상과 이상 레이블에 맞춰 갱신했습니다. 시험 데이터에서 미검출 사례를 확인해 표본 구성과 특성을 다시 검토할 수 있습니다. 다음 쪽의 복원 오차 모델은 분류기를 거치지 않고 입력과 복원값의 차이로 이상 점수를 구합니다.
+    - en: We addressed class imbalance in the training set before fitting a supervised classifier such as XGBoost or LightGBM. Downsampling removes some normal samples. Oversampling repeats or synthesizes abnormal samples. We retained the original class mix for testing to see how often the classifier missed a fault under the conditions it would encounter in practice.
+      ko: 학습 표본에서 정상 시료 일부를 무작위로 제외하거나 이상 시료를 복제 또는 합성해 클래스 불균형을 완화했습니다. 이렇게 구성한 특성과 레이블로 XGBoost와 LightGBM 같은 지도학습 분류기를 학습했습니다. 실제 진단 환경에서 이상 시료를 얼마나 놓치는지 확인하기 위해 시험 데이터는 기존 비율로 유지했습니다.
     - en: This teaching example has 10,000 true negatives, zero false positives, seven false negatives and three true positives. Accuracy rounds to 99.9%, recall is 30% and precision is 100%. F1 combines precision and recall. Varying the cutoff changes both the detection rate and the false alarm rate.
       ko: 혼동행렬은 평가 지표를 설명하는 예시입니다. 정상 10,000건은 모두 맞혔고 이상 10건 중 3건을 검출했습니다. 정확도는 10,003/10,010으로 약 99.9%, 재현율은 3/10으로 30%, 정밀도는 3/3으로 100%입니다. F1은 정밀도와 재현율의 조화평균입니다. 판정 기준을 바꿔 가며 검출률과 오탐률의 관계를 ROC 곡선으로 살펴볼 수 있습니다.
   links:
@@ -2090,18 +2082,18 @@ p29:
     ko: 변압기 절연유 이상탐지
   caption:
     en: Models 2 and 3   /   Semi-supervised and unsupervised learning from normal samples
-    ko: 모델 2와 3   /   이상 레이블이 부족할 때 정상 시료로 학습하는 준지도/비지도학습
+    ko: 모델 2와 3   /   정상 시료를 이용한 준지도/비지도학습, 정상 영역의 경계와 복원 오차 비교
   body:
     - en: KEPCO  /  Nov 2019-Jun 2020  /  Model development lead
       ko: 한국전력  /  2019.11 ~ 2020.06  /  모델 개발 총괄
-    - en: The network maps gas and load features into a space where normal samples cluster around center c. Training keeps the sphere enclosing those samples small.
-      ko: 가스와 부하 특성을 신경망으로 변환해 정상 시료가 중심 c 부근에 모이도록 학습. 정상 시료를 감싸는 구의 반경 R을 줄여 정상 영역 설정.
-    - en: Map a new sample with the same network. Flag it when its distance d from the center exceeds R. The projected point lies outside the normal region.
-      ko: 새 시료를 같은 신경망에 통과시킨 뒤 중심까지의 거리 d 계산. 거리가 반경 R보다 크면 정상 영역 밖에 있는 시료로 판정.
-    - en: An encoder compresses a normal input x into z. A decoder reconstructs x′ from z. Training minimizes the difference between the input and its reconstruction.
-      ko: 인코더가 정상 시료의 입력 x를 잠재 벡터 z로 압축하고 디코더가 이를 x′로 복원. 입력과 복원값의 차이가 작아지도록 두 신경망을 함께 학습.
-    - en: Set a threshold from the error distribution of normal records. Flag a new sample if its reconstruction error exceeds that threshold.
-      ko: 정상 시료의 복원 오차 분포에서 임계값 설정. 새 시료를 같은 방식으로 복원하고 오차가 임계값을 넘으면 이상 후보로 분류.
+    - en: Deep SVDD learns a mapping that groups normal samples close to center c. The radius R of the enclosing sphere defines the boundary for new samples.
+      ko: 신경망으로 가스와 부하 특성을 변환해 정상 시료가 중심 c 부근에 모이도록 학습. 정상 시료를 감싸는 구의 반경 R을 줄여 정상 영역 설정.
+    - en: Measure the distance from the mapped sample to c. A point beyond radius R is a candidate for inspection.
+      ko: 새 시료를 같은 신경망에 통과시켜 중심까지의 거리 d 계산. 반경 R을 벗어난 시료를 정밀진단 후보로 선별.
+    - en: An encoder compresses a normal input x into z. The decoder reconstructs x′. Both learn to minimize the difference between x and x′.
+      ko: 인코더가 정상 시료 x를 잠재 벡터 z로 압축하고 디코더가 입력을 x′로 복원. 입력과 복원값의 차이를 줄이도록 두 신경망을 함께 학습.
+    - en: Use the error distribution of normal samples to set the threshold. Flag samples with larger errors.
+      ko: 정상 시료의 복원 오차 분포로 임계값 설정. 새 시료의 복원 오차가 임계값을 넘으면 이상 후보로 선별.
     - en: The prototype lets specialists look up readings, monitor changes and export flagged records for detailed inspection. A shift in normal operating conditions calls for checking both thresholds.
       ko: 전문가가 시료별 이력을 조회하고 상태 변화를 감시하며 정밀진단 후보를 추출하는 시제품 개발. 설비 구성이 달라지면 정상 영역과 복원 오차 기준 모두 재검토 필요.
   visual:
@@ -2115,14 +2107,14 @@ p29:
       ko: 신경망 변환
     - en: Feature space
       ko: 특징 공간
-    - en: Center
-      ko: 중심
-    - en: New sample
-      ko: 새 시료
+    - en: Normal
+      ko: 정상
+    - en: Abnormal
+      ko: 이상
     - en: Flag if d > R
       ko: 이상 후보   d > R
-    - en: Bottleneck z
-      ko: 병목층 z
+    - en: Compression
+      ko: 압축
     - en: Error distribution
       ko: 복원 오차 분포
     - en: Normal
@@ -2147,9 +2139,15 @@ p29:
       ko: 전문가 정밀진단
     - en: Illustrative distributions and decision boundaries
       ko: 분포와 판정 경계는 설명용 예시
+    - en: Encoder
+      ko: 인코더
+    - en: Decoder
+      ko: 디코더
+    - en: Reconstruction
+      ko: 복원
   speakerNotes:
-    - en: Deep Support Vector Data Description learns a transformation Φ with weights W. The diagram is a projection of the normal hypersphere. A point near its center has a low anomaly score. The point beyond the radius illustrates a sample selected for review.
-      ko: Deep SVDD에서는 신경망의 가중치 W를 학습해 입력을 특징 공간으로 옮깁니다. 그림은 고차원 공간에서 정상 시료를 감싸는 구를 평면에 나타낸 것입니다. 중심에서 멀수록 이상 점수가 커집니다. 예시에서 반경 밖에 있는 시료가 정밀진단 후보입니다.
+    - en: Deep Support Vector Data Description learns a transformation Φ with weights W. Circles represent normal samples and triangles represent abnormal samples. The diagram is a projection of the normal hypersphere. A point near its center has a low anomaly score. The point beyond the radius illustrates a sample selected for review.
+      ko: Deep SVDD에서는 신경망의 가중치 W를 학습해 입력을 특징 공간으로 옮깁니다. 원은 정상 시료, 삼각형은 이상 시료를 나타냅니다. 그림은 고차원 공간에서 정상 시료를 감싸는 구를 평면에 나타낸 것입니다. 중심에서 멀수록 이상 점수가 커집니다. 예시에서 반경 밖에 있는 시료가 정밀진단 후보입니다.
     - en: In the autoencoder, the bottleneck limits how much the model can copy. Even when a sample looks unusual, it can sometimes be reconstructed well. The overlapping histograms show why a single threshold can miss faults or trigger false alarms.
       ko: Autoencoder는 병목층에서 복원에 필요한 정보를 압축합니다. 정상과 이상 시료의 오차 분포가 겹치는 구간에서는 임계값을 낮추면 정상 시료도 이상으로 판정할 수 있고, 높이면 이상을 놓칠 수 있습니다. 그림은 원본의 설명용 분포입니다.
     - en: Both detectors rely on representative normal samples. Unrecognized faults in the training data and equipment changes can shift the reference. The prototype links stored test results and model outputs to the review interface. Specialists decide which units warrant a detailed inspection.

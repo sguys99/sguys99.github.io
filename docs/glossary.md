@@ -204,6 +204,8 @@
 | class imbalance | 클래스 불균형 | |
 | data drift | 데이터 드리프트 | |
 | Deep SVDD | Deep SVDD | Deep Support Vector Data Description |
+| XGBoost | XGBoost | 트리 기반 지도학습 모델 |
+| LightGBM | LightGBM | 트리 기반 지도학습 모델 |
 | semi-supervised learning | 준지도학습 | |
 | feature engineering | 피처 엔지니어링 | |
 | hybrid search | 하이브리드 검색 | |
