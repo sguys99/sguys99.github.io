@@ -1,4 +1,4 @@
-# Portfolio / 2027-01-01. Captions sit below fixed project titles.
+# Portfolio / 2027-01-02. Captions sit below fixed project titles.
 
 p01:
   title:
@@ -26,15 +26,15 @@ p02:
     en: Contents
     ko: 목차
   caption:
-    en: Highlights from 20 professional projects, plus 12 side projects
-    ko: 업무 프로젝트 20건 중 주요 사례와 사이드 프로젝트 12건
+    en: Highlights from 20 professional projects, plus 12 personal projects
+    ko: 업무 프로젝트 20건 중 주요 사례와 개인 프로젝트 12건
   body:
     - en: Selected projects
       ko: 대표 프로젝트
     - en: Other projects (industrial machine learning)
       ko: 기타 프로젝트(산업용 머신러닝)
-    - en: Side projects
-      ko: 사이드 프로젝트
+    - en: Personal projects
+      ko: 개인 프로젝트
   visual:
     - en: Select a topic or page number to open that section.
       ko: 절 제목 아래의 항목이나 쪽 번호를 선택하면 해당 페이지로 이동합니다.
@@ -76,29 +76,33 @@ p02:
         ko: 변압기 절연유 이상탐지
       href: '#p27'
     - label:
-        en: Knowledge and publishing
-        ko: 지식 관리와 발행
+        en: Jarangter / AI Wiki
+        ko: 자랑터 / AI Wiki
       href: '#p30'
     - label:
-        en: Development and learning
-        ko: 개발과 학습
+        en: AI Daybook / pyRoad
+        ko: AI Daybook / pyRoad
       href: '#p31'
     - label:
-        en: Communities, games and daily life
-        ko: 커뮤니티와 게임, 생활 앱
+        en: Seoul Founder / LunchMate
+        ko: 서울 창업가 / 런치메이트
       href: '#p32'
     - label:
-        en: Research and intellectual property
-        ko: 연구와 지식재산
+        en: Commute Racer / Euro digest
+        ko: 출근길 / 유로 다이제스트
       href: '#p33'
     - label:
-        en: Teaching and background
-        ko: 지식 공유와 이력
+        en: Oathkeeper / LinkDigest
+        ko: Oathkeeper / 링크 다이제스트
       href: '#p34'
     - label:
-        en: Contact
-        ko: 연락처
+        en: MCP Connectors / The Startup CTO's Handbook
+        ko: MCP Connectors / The Startup CTO's Handbook
       href: '#p35'
+    - label:
+        en: Thank you
+        ko: Thank you
+      href: '#p36'
 
 p03:
   title:
@@ -2160,52 +2164,34 @@ p29:
 
 p30:
   title:
-    en: Side projects
-    ko: 사이드 프로젝트
+    en: Personal projects
+    ko: 개인 프로젝트
   caption:
-    en: Knowledge and publishing
-    ko: 지식 관리와 발행
+    en: 01–02 / 12
+    ko: 01–02 / 12
   body:
-    - en: Built a daily digest that collects AI news, repositories and papers. An LLM selects, ranks and summarizes the items for publication.
-      ko: 국내외 AI 뉴스, 저장소, 논문을 매일 수집하고 LLM으로 선별해 중요도순으로 요약하는 서비스 개발
-    - en: Turns papers, repositories and videos into a wiki that answers from saved sources.
-      ko: 논문과 저장소, 영상을 위키로 정리하고 저장한 자료에 근거해 답변
-    - en: Summarizes saved articles and videos for a weekly email newsletter.
-      ko: 저장한 아티클과 유튜브 영상을 LLM으로 요약해 주간 뉴스레터 발송
-    - en: Groups overnight European football news by event and links to sources in a Korean briefing.
-      ko: 밤사이 유럽 축구 뉴스를 사건별로 묶어 한국어 브리핑과 원문 링크 제공
+    - en: Built a Korean community where makers share games and apps. Each post can include a build log and AI prompts so other makers can follow the process, ask questions and give feedback.
+      ko: 직접 만든 게임과 앱을 소개하고 피드백을 주고받는 한국어 메이커 커뮤니티 개발. 다른 제작자가 구현 과정을 따라가며 질문할 수 있도록 작품 소개에 제작기와 AI 프롬프트를 함께 게시하는 기능 구현.
+    - en: Designed a wiki template for papers, code, articles and videos. Claude Code or Codex preserves the originals, links related summaries and answers questions using only the collected sources, with citations.
+      ko: 논문과 코드 저장소, 기사, 영상을 주제별로 연결하는 위키 템플릿 설계. Claude Code나 Codex로 원문을 보존하면서 요약 문서를 만들고, 수집한 자료에 근거해 출처와 함께 답변.
   visual:
-    - en: Issue 198   /   21 Dec 2026
-      ko: 제198호   /   2026.12.21
-    - en: 16 news items
-      ko: 뉴스 16건
-    - en: 2 repositories
-      ko: 저장소 2건
-    - en: 7 papers
-      ko: 논문 7건
-    - en: Collect
-      ko: 수집
-    - en: Rank
-      ko: 선별과 평가
-    - en: Publish
-      ko: 요약 발행
+    - en: Jarangter
+      ko: 자랑터
+    - en: AI Wiki
+      ko: AI Wiki
+    - en: Next.js / Supabase / Tailwind CSS / Vercel
+      ko: Next.js / Supabase / Tailwind CSS / Vercel
+    - en: Python / Claude Code / Codex / GitHub Pages
+      ko: Python / Claude Code / Codex / GitHub Pages
   links:
     - label:
-        en: AI Daybook
-        ko: AI Daybook
-      href: https://sguys99.github.io/global-ai-news/
+        en: Website
+        ko: 웹사이트
+      href: https://jarangter.co.kr/
     - label:
-        en: AI Wiki
-        ko: AI Wiki
+        en: Website
+        ko: 웹사이트
       href: https://sguys99.github.io/ai-wiki/
-    - label:
-        en: LinkDigest
-        ko: 링크 다이제스트
-      href: https://github.com/sguys99/link-digest
-    - label:
-        en: Euro digest
-        ko: 유로 다이제스트
-      href: https://sguys99.github.io/euro-digest/
     - label:
         en: Contents
         ko: 목차
@@ -2213,48 +2199,34 @@ p30:
 
 p31:
   title:
-    en: Side projects
-    ko: 사이드 프로젝트
+    en: Personal projects
+    ko: 개인 프로젝트
   caption:
-    en: Development and learning
-    ko: 개발과 학습
+    en: 03–04 / 12
+    ko: 03–04 / 12
   body:
-    - en: Built a shared workspace for MCP servers. A common specification, guardrails and local Inspector support development and testing.
-      ko: MCP 서버를 같은 규격으로 개발하고 검증할 수 있도록 공통 가드레일과 로컬 Inspector를 한 저장소에 구성
-    - en: In progress. Scores AI contracts against seven criteria and estimates staffing and risk.
-      ko: 개발 중. AI 사업 수주 여부를 7개 기준으로 평가하고 투입 인력과 위험 추정.
-    - en: Helps children run Python in a browser with quests and an AI tutor.
-      ko: 초등학생이 AI 튜터와 퀘스트를 풀고 브라우저에서 파이썬을 실행하는 학습 도구
-    - en: Online edition of the handbook for startup technology leaders.
-      ko: 스타트업 기술 책임자를 위한 핸드북 웹 버전
+    - en: Built a daily digest of Korean and international AI news, models, open source projects and papers. A language model selects, summarizes and ranks the items. Each edition costs at most $0.10 to produce.
+      ko: 국내외 AI 뉴스와 새로 공개된 모델, 오픈소스, 논문을 모아 매일 브리핑 발행. 언어 모델로 읽을거리를 선별하고 요약해 중요도순으로 정리. 발행 비용은 회당 0.10달러 이하.
+    - en: Created a Python adventure for elementary school students. Children follow quests across an illustrated map, run Python directly in the browser and ask Pybaem, an AI snake tutor, for help.
+      ko: 초등학생이 그림책 속 지도를 탐험하며 파이썬을 배우는 학습 사이트 개발. 퀘스트마다 브라우저에서 직접 코드를 실행해 결과를 확인하고, 막히는 부분은 AI 튜터 파이뱀에게 물어보는 방식.
   visual:
-    - en: Local test   /   starter server
-      ko: 로컬 테스트   /   starter 서버
-    - en: Local Inspector / Input “Hello, MCP!” → output “Hello, MCP!” (11 characters)
-      ko: 로컬 Inspector / 입력 “안녕하세요, MCP!” → 반환 “안녕하세요, MCP!”(11자)
-    - en: Select tool
-      ko: 도구 선택
-    - en: Call echo
-      ko: echo 호출
-    - en: Check result
-      ko: 반환값 검증
+    - en: AI Daybook
+      ko: AI Daybook
+    - en: pyRoad
+      ko: pyRoad
+    - en: TypeScript / Next.js / Claude API / GitHub Actions
+      ko: TypeScript / Next.js / Claude API / GitHub Actions
+    - en: Next.js / Pyodide / Supabase / Claude API
+      ko: Next.js / Pyodide / Supabase / Claude API
   links:
     - label:
-        en: MCP Connectors
-        ko: MCP Connectors
-      href: https://github.com/sguys99/mcp-connectors
+        en: Website
+        ko: 웹사이트
+      href: https://sguys99.github.io/global-ai-news/
     - label:
-        en: Oathkeeper
-        ko: Oathkeeper
-      href: https://github.com/sguys99/oathkeeper
-    - label:
-        en: pyRoad
-        ko: pyRoad
+        en: Website
+        ko: 웹사이트
       href: https://pyroad.vercel.app/
-    - label:
-        en: The Startup CTO's Handbook
-        ko: The Startup CTO's Handbook
-      href: https://sguys99.github.io/Startup-CTO-Handbook/
     - label:
         en: Contents
         ko: 목차
@@ -2262,46 +2234,34 @@ p31:
 
 p32:
   title:
-    en: Side projects
-    ko: 사이드 프로젝트
+    en: Personal projects
+    ko: 개인 프로젝트
   caption:
-    en: Communities, games and daily life
-    ko: 커뮤니티와 게임, 생활 앱
+    en: 05–06 / 12
+    ko: 05–06 / 12
   body:
-    - en: Built Jarangter so makers can share games and apps, explain their process, and get feedback.
-      ko: 제작자가 앱과 게임을 소개하고 제작 과정을 공유하며 의견을 주고받는 자랑터 개발
-    - en: Suggests three nearby restaurants or lets coworkers vote on lunch.
-      ko: 직장 근처 식당 세 곳을 추천하거나 동료 투표로 점심 메뉴 결정
-    - en: Choose a Seoul office, hire a team and raise funding in monthly turns.
-      ko: 서울에서 사무실을 고르고 매달 채용과 투자 유치를 결정하는 창업 시뮬레이션
-    - en: Race from Songpa to Gangnam along real Seoul roads and compare times.
-      ko: 서울의 실제 도로망에서 송파와 강남 사이의 경로를 선택하고 기록 경쟁
+    - en: Designed a turn-based simulation in which founders aim for a ₩1 trillion valuation. Players choose a Seoul district, hire and raise funds each month, then review when and why cash ran low.
+      ko: 서울에서 기업 가치 1조 원에 도전하는 턴제 창업 게임 설계. 사무실 입지를 고르고 매달 채용과 투자 유치를 결정하는 구조. 게임이 끝나면 현금이 부족했던 시점과 당시 결정을 되짚어 주는 회고 보고서 제공.
+    - en: Built a lunch planner for office teams. It narrows nearby restaurants down to three suggestions for a quick decision. When colleagues want to choose together, they can vote on the options.
+      ko: 동료들과 점심 먹을 곳을 정하는 웹 앱 개발. 빠르게 결정하고 싶을 때는 회사 근처 식당 세 곳을 추천하고, 여러 사람의 의견을 모을 때는 후보 식당을 놓고 투표하는 기능 제공.
   visual:
-    - en: Commute Racer post
-      ko: 출근길 게시물
-    - en: Game overview
-      ko: 작품 소개
-    - en: Middle omitted
-      ko: 중간 생략
-    - en: Development notes
-      ko: 제작기
+    - en: Seoul Founder
+      ko: 서울 창업가
+    - en: LunchMate
+      ko: 런치메이트
+    - en: Next.js / Three.js / Zustand / Supabase
+      ko: Next.js / Three.js / Zustand / Supabase
+    - en: TypeScript / Next.js / Supabase / Tailwind CSS
+      ko: TypeScript / Next.js / Supabase / Tailwind CSS
   links:
     - label:
-        en: Jarangter
-        ko: 자랑터
-      href: https://jarangter.co.kr/
-    - label:
-        en: LunchMate
-        ko: 런치메이트
-      href: https://lunchmate-kr.vercel.app/
-    - label:
-        en: Seoul Founder
-        ko: 서울 창업가
+        en: Website
+        ko: 웹사이트
       href: https://www.seoulfounders.com/
     - label:
-        en: Commute Racer
-        ko: 출근길
-      href: https://commute-racer.vercel.app/
+        en: Website
+        ko: 웹사이트
+      href: https://lunchmate-kr.vercel.app/
     - label:
         en: Contents
         ko: 목차
@@ -2309,50 +2269,34 @@ p32:
 
 p33:
   title:
-    en: Research and intellectual property
-    ko: 연구와 지식재산
+    en: Personal projects
+    ko: 개인 프로젝트
   caption:
-    en: Grid frequency control work led to a patent filing, a simulator and a field study
-    ko: 전력계통 주파수 조정용 에너지저장장치(ESS) 제어 연구에서 나온 특허 출원과 프로그램, 실증 논문
+    en: 07–08 / 12
+    ko: 07–08 / 12
   body:
-    - en: Filed a patent application for a frequency control system.
-      ko: 주파수 제어시스템 특허 출원
-    - en: Registered an ESS control algorithm simulator built in MATLAB Simulink.
-      ko: MATLAB Simulink 기반 ESS 제어알고리즘 시뮬레이션 프로그램 등록
-    - en: Coauthored a paper on ESS demonstrations for primary frequency control in the KEPCO Journal on Electric Power and Energy.
-      ko: 1차 주파수 제어용 ESS 실증 사례 논문 공저. KEPCO Journal on Electric Power and Energy 게재.
-    - en: LOTTE Fine Chemical report on the AI roadmap and generative AI proofs of concept.
-      ko: 롯데정밀화학 AI 과제 로드맵 수립과 생성형 AI PoC 수행사례 보고서
-    - en: Coauthored an Energies paper on industrial boiler diagnostics using t-SNE, an autoencoder and LightGBM.
-      ko: t-SNE와 Autoencoder, LightGBM을 이용한 산업용 보일러 진단 논문 공저. Energies 게재.
+    - en: Built a 3D browser game on Seoul’s real road network. Players race from Songpa to Gangnam to get to work on time, choosing turns at intersections and comparing their times across different routes.
+      ko: 서울의 실제 도로망을 바탕으로 만든 3D 브라우저 레이싱 게임. 송파에서 강남까지 늦지 않고 출근하는 것이 목표. 교차로마다 직접 길을 고르고 경로를 바꿔 가며 도착 기록을 겨루는 방식.
+    - en: Created a daily Korean briefing on overnight European football. Readers can compare original reports from Korea and abroad on the same story, or hide scores until they have watched the match.
+      ko: 밤사이 열린 유럽 축구 경기를 아침마다 한국어로 정리해 발행. 같은 사건을 다룬 국내외 기사를 한데 묶어 원문을 비교할 수 있도록 구성. 경기를 나중에 볼 독자를 위해 점수 숨김 기능 제공.
   visual:
-    - en: All projects
-      ko: 전체 프로젝트 합계
-    - en: Patents
-      ko: 특허
-    - en: 7 registered
-      ko: 등록 7건
-    - en: 8 filed
-      ko: 출원 8건
-    - en: Software
-      ko: 프로그램
-    - en: 8 registered
-      ko: 등록 8건
-    - en: 2 pending
-      ko: 등록 진행 중 2건
-    - en: 3 papers
-      ko: 논문 3편
-    - en: 19 reports listed
-      ko: 주요 보고서 19건
+    - en: Commute Racer
+      ko: 출근길
+    - en: Euro digest
+      ko: 유로 다이제스트
+    - en: Next.js / Three.js / React Three Fiber / WebGL
+      ko: Next.js / Three.js / React Three Fiber / WebGL
+    - en: TypeScript / Next.js / Claude API / GitHub Pages
+      ko: TypeScript / Next.js / Claude API / GitHub Pages
   links:
     - label:
-        en: 2018  /  Paper
-        ko: 2018  /  논문
-      href: https://doi.org/10.18770/KEPCO.2018.04.02.107
+        en: Website
+        ko: 웹사이트
+      href: https://commute-racer.vercel.app/
     - label:
-        en: 2026  /  Paper
-        ko: 2026  /  논문
-      href: https://doi.org/10.3390/en19040874
+        en: Website
+        ko: 웹사이트
+      href: https://sguys99.github.io/euro-digest/
     - label:
         en: Contents
         ko: 목차
@@ -2360,38 +2304,34 @@ p33:
 
 p34:
   title:
-    en: Teaching and background
-    ko: 지식 공유와 이력
+    en: Personal projects
+    ko: 개인 프로젝트
   caption:
-    en: Teaching AI application design and advising researchers on industrial diagnostics
-    ko: 연구자와 컨설턴트를 위한 AI 교육, 산업용 보일러 진단 모델 개발과 배포 자문
+    en: 09–10 / 12
+    ko: 09–10 / 12
   body:
-    - en: Taught LLMs, agents and harness engineering to undergraduate and master’s researchers at Incheon National University.
-      ko: 인천대학교 공학교육센터에서 학부와 석사 과정 연구원 대상 LLM, 에이전트, Harness Engineering 강의
-    - en: Designed and taught the AI curriculum for consultants at PwC Consulting.
-      ko: PwC 컨설팅에서 컨설턴트 대상 AI 교육 과정 기획과 강의
-    - en: Advised the Department of Safety Engineering at Incheon National University on vector databases, RAG and agent workflows. Developed a boiler anomaly detection model and built its deployment environment with FastAPI and AWS EC2.
-      ko: 인천대학교 안전공학과에서 벡터 DB와 RAG, 에이전트 워크플로우 설계 자문. 산업용 보일러 이상탐지 모델 개발과 FastAPI, AWS EC2 기반 배포 환경 구축.
-    - en: Learning Git & GitHub with Python Code, Youngjin.com
-      ko: 파이썬 코드로 배우는 Git&Github, 영진닷컴
-    - en: M.S. in Electrical Engineering, KAIST. Focus on control optimization.
-      ko: KAIST 전기 및 전자공학 공학석사. 세부전공 제어 최적화.
-    - en: President’s Award for Excellence, Big Data & AI Competition, Korea East-West Power.
-      ko: 한국동서발전 빅데이터 AI 경진대회 사장표창(우수상)
+    - en: Developing a LangGraph agent that scores enterprise AI requests against seven criteria. It recommends whether to pursue each deal and lists similar past projects, staffing estimates and risks.
+      ko: 기업 고객의 AI 개발 의뢰를 검토하는 에이전트 개발 중. 의뢰 내용을 일곱 가지 기준으로 평가해 수주 여부를 제안하고, 유사 프로젝트와 예상 투입 인력, 위험 요인을 함께 제시.
+    - en: Built a service that saves articles and YouTube videos from a phone’s share menu. A language model extracts the key points for a weekly email. Readers can search their library and track unread links.
+      ko: 휴대폰 공유 메뉴로 저장한 기사와 유튜브 영상을 모아 매주 이메일로 보내는 서비스 개발. 언어 모델로 링크마다 한 줄 요약과 핵심 내용을 추출하고, 대시보드에서 읽지 않은 자료를 따로 검색하는 기능 구현.
   visual:
-    - en: 2026  /  University lectures
-      ko: 2026  /  대학 강의
-    - en: 2025  /  Corporate training
-      ko: 2025  /  기업 교육
-    - en: 2020–2026  /  Technical advisory
-      ko: 2020–2026  /  기술 자문
-    - en: 2022  /  Book
-      ko: 2022  /  저서
-    - en: 2008  /  Education
-      ko: 2008  /  학력
-    - en: 2020  /  Award
-      ko: 2020  /  수상
+    - en: Oathkeeper
+      ko: Oathkeeper
+    - en: LinkDigest
+      ko: 링크 다이제스트
+    - en: Python / LangGraph / FastAPI / Pinecone / PostgreSQL
+      ko: Python / LangGraph / FastAPI / Pinecone / PostgreSQL
+    - en: Next.js / Supabase / Resend / Tailwind CSS
+      ko: Next.js / Supabase / Resend / Tailwind CSS
   links:
+    - label:
+        en: GitHub
+        ko: GitHub
+      href: https://github.com/sguys99/oathkeeper
+    - label:
+        en: GitHub
+        ko: GitHub
+      href: https://github.com/sguys99/link-digest
     - label:
         en: Contents
         ko: 목차
@@ -2399,45 +2339,49 @@ p34:
 
 p35:
   title:
-    en: Contact
-    ko: 연락처
+    en: Personal projects
+    ko: 개인 프로젝트
   caption:
-    en: Project case studies, code and professional profile
-    ko: 프로젝트 상세와 이력서, 개발 코드, 경력 프로필
+    en: 11–12 / 12
+    ko: 11–12 / 12
   body:
-    - en: Kwang Myung Yu / AI Engineer
-      ko: 유광명 / AI Engineer
-    - en: Director, R&D Group, GenON
-      ko: GenON R&D그룹 Director
-    - en: Lead development of the GenP humanoid robot as Product Owner (PO).
-      ko: 휴머노이드 로봇 GenP 제품 총괄(PO).
+    - en: Built a shared repository for internal MCP servers. Claude Code generates a server from its specification. Developers inspect tool inputs and outputs locally and test how a model calls each tool in chat.
+      ko: 사내 시스템용 MCP 서버를 개발하고 검증하는 공통 저장소 구축. Claude Code로 명세에 따라 서버를 생성한 뒤 로컬 Inspector에서 도구의 입출력을 확인하고, 채팅 화면에서 모델의 도구 호출을 시험.
+    - en: Translated Zach Goldberg’s guide for startup CTOs into Korean and built a web edition. A script turns Markdown chapters into pages with a table of contents, full-text search and a dark reading mode.
+      ko: Zach Goldberg가 쓴 스타트업 CTO 실무 안내서를 한국어로 번역해 웹 전자책으로 제작했습니다. 장별 번역 원고를 웹 문서로 변환하고, 목차 탐색과 본문 전체 검색, 다크 모드를 지원합니다.
   visual:
-    - en: sguys99.github.io
-      ko: sguys99.github.io
-    - en: github.com/sguys99
-      ko: github.com/sguys99
-    - en: linkedin.com/in/kmyu99
-      ko: linkedin.com/in/kmyu99
-    - en: Detailed case studies with system diagrams and a downloadable CV
-      ko: 시스템 구성도와 프로젝트별 상세 설명, 이력서 PDF
-    - en: Source repositories for personal projects and development tools
-      ko: 사이드 프로젝트와 개발 도구의 소스 저장소
-    - en: Professional experience and direct messages
-      ko: 경력 프로필과 메시지
+    - en: MCP Connectors
+      ko: MCP Connectors
+    - en: The Startup CTO's Handbook
+      ko: The Startup CTO's Handbook
+    - en: Python / FastMCP / Next.js / TypeScript / Docker
+      ko: Python / FastMCP / Next.js / TypeScript / Docker
+    - en: Markdown / Node.js / marked / Pagefind
+      ko: Markdown / Node.js / marked / Pagefind
   links:
-    - label:
-        en: Website
-        ko: 웹사이트
-      href: https://sguys99.github.io/
     - label:
         en: GitHub
         ko: GitHub
-      href: https://github.com/sguys99
+      href: https://github.com/sguys99/mcp-connectors
     - label:
-        en: LinkedIn
-        ko: LinkedIn
-      href: https://www.linkedin.com/in/kmyu99/
+        en: Website
+        ko: 웹사이트
+      href: https://sguys99.github.io/Startup-CTO-Handbook/
     - label:
         en: Contents
         ko: 목차
       href: '#p02'
+
+p36:
+  title:
+    en: Thank you
+    ko: Thank you
+  caption:
+    en: Kwang Myung Yu
+    ko: 유광명
+  body:
+    - en: Thank you
+      ko: Thank you
+  visual:
+    - en: Kwang Myung Yu
+      ko: 유광명
